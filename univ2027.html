@@ -753,166 +753,6 @@
       .school-block { break-inside: avoid; }
       .doc-check { appearance: none; border: 1px solid #555; }
     }
-
-    .interview-guide-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 22px;
-    }
-    .interview-card {
-      border: 1px solid var(--line);
-      border-top: 4px solid var(--exam);
-      border-radius: 8px;
-      background: #fff;
-      padding: 22px 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-    .interview-card.yonsei { border-top-color: #1e4e8c; }
-    .interview-card.snu { border-top-color: #0f3c78; }
-    .interview-card-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid #edf0f3;
-    }
-    .interview-card-head h3 {
-      margin: 4px 0 0;
-      font-size: 21px;
-      line-height: 1.25;
-    }
-    .interview-sub {
-      margin: 4px 0 0;
-      color: var(--muted);
-      font-size: 13px;
-    }
-    .interview-dday {
-      padding: 5px 10px;
-      border-radius: 5px;
-      background: #fff2e6;
-      border: 1px solid #f0be93;
-      color: #9a4708;
-      font-size: 12px;
-      font-weight: 850;
-      white-space: nowrap;
-    }
-    .hotel-banner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px 12px;
-      padding: 11px 14px;
-      border-radius: 6px;
-      background: #f3f7fb;
-      border-left: 4px solid var(--apply);
-      font-size: 13px;
-    }
-    .hotel-banner strong {
-      color: var(--ink);
-      font-size: 15px;
-    }
-    .hotel-tag {
-      display: inline-block;
-      padding: 2px 7px;
-      border-radius: 4px;
-      background: var(--apply);
-      color: #fff;
-      font-size: 11px;
-      font-weight: 800;
-      margin-right: 6px;
-    }
-    .urgent-box {
-      padding: 12px 14px;
-      border-radius: 6px;
-      background: #fff5f2;
-      border: 1px solid #f1b9af;
-      border-left: 4px solid var(--alert);
-      color: #7b2418;
-      font-size: 13px;
-      line-height: 1.5;
-    }
-    .urgent-box strong {
-      color: #9e2a1b;
-      font-weight: 850;
-    }
-    .info-kv {
-      display: grid;
-      grid-template-columns: 106px minmax(0, 1fr);
-      gap: 7px 12px;
-      margin: 0;
-      font-size: 13px;
-    }
-    .info-kv dt {
-      color: var(--muted);
-      font-weight: 800;
-    }
-    .info-kv dd {
-      margin: 0;
-      color: var(--ink);
-      font-weight: 600;
-    }
-    .guide-subhead {
-      margin: 0 0 8px;
-      font-size: 14px;
-      font-weight: 850;
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-    .step-flow {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      border-top: 1px solid #edf0f3;
-    }
-    .step-flow li {
-      display: grid;
-      grid-template-columns: 92px minmax(0, 1fr);
-      gap: 10px;
-      padding: 8px 0;
-      border-bottom: 1px solid #edf0f3;
-      font-size: 12.5px;
-      line-height: 1.5;
-    }
-    .step-stage {
-      font-weight: 850;
-      color: #1e4e8c;
-    }
-    .caution-list {
-      margin: 0;
-      padding-left: 18px;
-      font-size: 12.5px;
-      line-height: 1.55;
-      color: #2c3744;
-    }
-    .caution-list li + li { margin-top: 5px; }
-    .caution-list strong { color: var(--ink); }
-    .caution-list .warn { color: var(--alert); font-weight: 800; }
-    .common-tip-bar {
-      margin-top: 18px;
-      padding: 13px 16px;
-      border-radius: 6px;
-      background: #fff8e8;
-      border: 1px solid #ecd9a8;
-      color: #5c4308;
-      font-size: 13px;
-      line-height: 1.55;
-    }
-    @media (max-width: 980px) {
-      .interview-guide-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 700px) {
-      .interview-card { padding: 18px 16px; }
-      .info-kv { grid-template-columns: 92px minmax(0, 1fr); font-size: 14px; }
-      .step-flow li { grid-template-columns: 1fr; gap: 2px; font-size: 14px; }
-      .caution-list { font-size: 14px; }
-      .urgent-box, .hotel-banner, .common-tip-bar { font-size: 14px; }
-    }
   </style>
 </head>
 <body>
@@ -920,37 +760,36 @@
     <header class="masthead">
       <div>
         <p class="eyebrow">2027학년도 수시 최종 지원 현황</p>
-        <h1>최종 지원 열 장, 현재 진행 현황</h1>
-        <p class="subtitle">확정 전형의 경쟁률, 전형별 합격·면접 진행 상황, 남은 발표와 등록 일정을 한 화면에 정리</p>
+        <h1>최종 지원 열 장, 현재 결과와 남은 일정</h1>
+        <p class="subtitle">현재까지 나온 전형 결과와 향후 남은 최종 발표·문서등록·충원·후속 절차를 한 화면에 정리</p>
       </div>
       <div class="mast-meta">
         진행 현황 업데이트
-        <strong>2026. 11. 22.</strong>
+        <strong>2026. 11. 28.</strong>
       </div>
     </header>
 
     <section class="decision-band confirmed" aria-labelledby="decision-title">
-      <h2 id="decision-title">현재 전형 진행 현황 (2026. 11. 22. 기준)</h2>
+      <h2 id="decision-title">현재 결과 및 향후 남은 절차 (2026. 11. 28. 기준)</h2>
       <ul>
-        <li><strong>서울대</strong>: 일반전형(첨단융합학부) <strong>1차 합격(11.20)</strong>하여 <strong>11.23(월) 10:00~11.24(화) 18:00 2단계 전형료(20,000원) 납부</strong> 후 <strong>11.27(금) 오전 16조 면접 및 구술고사(관악 18동 102호, 07:20~07:50 입실 마감)에 참석 예정</strong>입니다. (면접 전날 11.26 숙소: <strong>아늑 시그니처 서울 구로</strong>)</li>
-        <li><strong>연세대</strong>: 학생부종합 활동우수형(기계공학부) <strong>1차 합격(11.16)</strong>하여 <strong>11.22(일) 오후 자연계열 현장 녹화 면접(언어연구교육원, 12:30 입실 완료)에 참석 예정</strong>입니다. (면접 전날 11.21 숙소: <strong>롯데시티호텔 마포</strong>)</li>
-        <li><strong>KAIST</strong>: Early Admission 학교장추천전형 <strong>최초합격(10.12) 및 등록 완료(11.6)</strong>했습니다. (2027.1.15까지 최종합격자 추가서류 제출 예정)</li>
-        <li><strong>GIST</strong>: 수시 일반전형(반도체공학과) <strong>1차 합격(10.15)했으나 면접(10.22~23)에 불참</strong>하여 전형을 마무리했습니다.</li>
-        <li><strong>남은 주요 일정</strong>: <strong>연세대 면접(11.22)</strong> → <strong>서울대 2단계 전형료 납부(11.23~24) 및 오전 16조 면접(11.27 07:50 입실)</strong> → 각 대학 <strong>최종 합격자 발표(12.18)</strong>가 예정되어 있습니다.</li>
+        <li><strong>최초합격·등록 완료 (1곳)</strong>: <strong>KAIST</strong> Early Admission 학교장추천전형 최종 합격 및 등록을 완료했습니다. (남은 절차: <strong>2027.1.15</strong>까지 최종합격자 추가서류 제출)</li>
+        <li><strong>면접 완료 · 최종 발표 대기 (2곳)</strong>: <strong>서울대</strong>(첨단융합학부)·<strong>연세대</strong>(기계공학부) 1차 합격 후 면접 응시를 모두 완료했습니다. (<strong>12.18(금) 최종 합격자 발표 대기</strong>)</li>
+        <li><strong>서류·교과 최종 발표 대기 (6곳)</strong>: <strong>POSTECH · 고려대 · 성균관대 · 한양대 · UNIST · DGIST</strong> 모두 <strong>12.18(금) 최종 합격자 발표</strong>를 기다리고 있습니다.</li>
+        <li><strong>전형 종료 (1곳)</strong>: <strong>GIST</strong>(반도체공학과)는 1차 합격 후 면접 불참으로 전형이 종료되었습니다.</li>
+        <li><strong>향후 남은 주요 일정</strong>: <strong>12.18(금) 최종 합격자 발표(8곳)</strong> → <strong>12.21(월)~12.23(수) 합격자 문서등록</strong> → <strong>12.24(목)~12.30(수) 충원 발표·등록</strong> → <strong>2027.1.15(금) KAIST 추가서류</strong> → <strong>2027.2월 등록금 납부·원본서류 제출</strong></li>
       </ul>
     </section>
 
     <section class="summary-strip" aria-label="지원 현황 요약">
       <div class="stat"><span class="stat-label">전체 지원</span><strong>10장</strong></div>
-      <div class="stat"><span class="stat-label">최초합격·등록 완료</span><strong class="result">KAIST</strong></div>
-      <div class="stat"><span class="stat-label">1차 합격 현황</span><strong class="general">서울대·연세대(면접) · GIST(불참)</strong></div>
-      <div class="stat"><span class="stat-label">최종 발표 대기</span><strong class="science">8곳 (12.18 발표)</strong></div>
+      <div class="stat"><span class="stat-label">최초합격·등록 완료</span><strong class="result">KAIST (1곳)</strong></div>
+      <div class="stat"><span class="stat-label">면접 완료 · 최종 대기</span><strong class="general">서울대 · 연세대 (2곳)</strong></div>
+      <div class="stat"><span class="stat-label">최종 발표 대기</span><strong class="science">총 8곳 (12.18 발표)</strong></div>
     </section>
 
     <div class="toolbar-wrap">
       <nav class="toolbar" aria-label="일정 유형 필터">
         <button class="filter-btn active" data-filter="all" type="button">전체</button>
-        <button class="filter-btn" data-filter="exam" type="button">면접</button>
         <button class="filter-btn" data-filter="result" type="button">합격 발표</button>
         <button class="filter-btn" data-filter="register" type="button">등록</button>
         <button class="filter-btn" data-filter="extra" type="button">충원·후속서류</button>
@@ -970,173 +809,11 @@
         <div id="nextDeadlines" class="next-deadlines"></div>
       </section>
 
-      <section class="band" aria-labelledby="interview-guide-title">
-        <div class="section-head">
-          <div>
-            <h2 id="interview-guide-title">1차 합격 대학 면접 안내문 및 숙소·준비 가이드</h2>
-            <p>서울대(11.20 발표)·연세대(11.16 발표) 1단계 합격자 공식 면접 안내문 전문과 전날 숙소 정보를 통합 정리했습니다.</p>
-          </div>
-        </div>
-
-        <div class="interview-guide-grid">
-          <!-- 연세대 면접 안내 카드 -->
-          <article class="interview-card yonsei" aria-labelledby="yonsei-guide-title">
-            <div class="interview-card-head">
-              <div>
-                <span class="status-pill interview">1차 합격 (11.16) · 면접 1순위 일정</span>
-                <h3 id="yonsei-guide-title">연세대학교 활동우수형 면접시험 안내</h3>
-                <p class="interview-sub">학생부종합[활동우수형] · 자연계열(오후) 공과대학 기계공학부</p>
-              </div>
-              <span class="interview-dday">11. 22.(일) 12:30 입실 마감</span>
-            </div>
-
-            <div class="hotel-banner">
-              <div>
-                <span class="hotel-tag">전날 숙소 · 11.21(토)</span>
-                <strong>롯데시티호텔 마포</strong>
-              </div>
-              <a class="competition-source" href="seoul.html">서울 일정·이동 가이드 보기 ↗</a>
-            </div>
-
-            <div class="urgent-box">
-              <strong>⚠️ 입실 시각 엄수 (12:00부터 입실 ~ 12:30 입실 완료)</strong><br>
-              입실 완료시각(<strong>12:30</strong>) 이후로는 고사장 건물(<strong>언어연구교육원</strong>)에 절대 출입할 수 없으며, 고사장 건물 입장 후에는 면접이 끝날 때까지 외부출입(재입장)이 불가합니다.
-            </div>
-
-            <dl class="info-kv">
-              <dt>면접 일시</dt>
-              <dd><strong>2026. 11. 22.(일) 13:00부터 약 5시간 소요</strong> (면접 후 개별 퇴실)</dd>
-              <dt>입실 시각</dt>
-              <dd><strong>12:00 ~ 12:30 입실 완료</strong> (12:30 이후 건물 출입 절대 불가)</dd>
-              <dt>입실 장소</dt>
-              <dd><strong>연세대학교 [언어연구교육원]</strong> (공과대학·치과대학 고사장)</dd>
-              <dt>면접 방식</dt>
-              <dd><strong>현장 녹화 면접</strong> (스마트패드 활용 · 문항 숙지 8분 / 답변 2~5분)</dd>
-              <dt>필수 준비물</dt>
-              <dd><strong>연세대 활동우수형 수험표</strong>(수능 수험표 불가) + <strong>실물 신분증</strong>(주민등록증, 운전면허증, 여권, 청소년증, 발급신청확인서, 사진·생년월일·학교장직인 학생증 / <span class="warn">모바일 신분증 불가</span>)</dd>
-              <dt>필기구</dt>
-              <dd>면접 고사장 비치 필기구만 사용 (<strong>개인 지참 필기구 사용 금지</strong>)</dd>
-            </dl>
-
-            <div>
-              <h4 class="guide-subhead">현장 녹화 면접 진행 순서</h4>
-              <ol class="step-flow">
-                <li>
-                  <span class="step-stage">1. 최초 대기실</span>
-                  <span>입실 후 본인 이름·사진·수험번호 및 좌석·중간대기실·고사장이 기재된 <strong>수험생용 명찰</strong> 착용 → 안내위원 지시에 따라 <strong>모든 전자·통신기기 전원 종료 후 제출</strong> 및 지정 좌석 대기 (다과·음료 섭취 및 화장실 이용은 최초 대기실에서만 가능)</span>
-                </li>
-                <li>
-                  <span class="step-stage">2. 중간 대기실</span>
-                  <span>안내위원 호명에 따라 모든 소지품을 지참하고 중간 대기실로 이동 (<strong>중간 대기실·면접 고사장에서는 화장실 이용 불가</strong>)</span>
-                </li>
-                <li>
-                  <span class="step-stage">3. 면접 고사장</span>
-                  <span>명찰 QR코드 스캔 후 스마트패드 안내에 따라 <strong>테스트 녹화</strong> 진행 → <strong>면접 문항 확인 및 숙지 [8분]</strong> (문제지 전체 문항 확인, 배부된 연습지 1매 앞·뒷면만 메모 가능) → 스마트패드를 보며 <strong>면접 답변 녹화 [최소 2분 ~ 최대 5분]</strong> (문제지·연습지 참고 가능) → 녹화 영상·음성 확인 후 연습지 하단 서명·제출</span>
-                </li>
-                <li>
-                  <span class="step-stage">4. 퇴실</span>
-                  <span>지정 장소에서 수험생용 명찰 반납 및 제출한 전자·통신기기 회수 후 개별 귀가</span>
-                </li>
-              </ol>
-            </div>
-
-            <div>
-              <h4 class="guide-subhead">복장 · 답변 · 교통 핵심 유의사항</h4>
-              <ul class="caution-list">
-                <li><strong>복장 (블라인드 면접)</strong>: 교복·유니폼 등 출신학교 유추 복장 금지. <strong>가급적 단추가 없는 복장</strong> 착용, 후드티 및 귀걸이·목걸이·반지·손목밴드 등 장신구 자제, 면접 중 모자·귀마개·이어플러그 착용 금지.</li>
-                <li><strong>전자기기 및 스마트안경 검사</strong>: 휴대폰·태블릿·노트북·스마트워치·스마트안경·스마트반지·초소형카메라·이어폰·전자시계·전자사전·전자계산기·전자담배 등 일체 전원 OFF 후 최초 대기실 제출 (<span class="warn">소지 시 부정행위 결격 처리</span>). <strong>안경 착용 응시자 전원 스마트안경 착용 여부 전수검사</strong> 및 필요 시 금속탐지기 검사 실시.</li>
-                <li><strong>면접 답변 유의사항</strong>: 지원자 성명·수험번호·학교명 등 개인정보나 부모(친인척 포함) 실명·사회적/경제적 지위(직종·직업·직장·직위명 등) 언급·암시 시 <strong>불합격 처리</strong>. <span class="warn">녹화 시 자기소개·지원동기 없이 면접 문항에 대한 답변만 한국어로 진행</span>.</li>
-                <li><strong>대중교통·택시 접근 ([언어연구교육원])</strong>:
-                  <strong>버스</strong>는 <code>이대후문</code> 또는 <code>이대부중</code> 정류장 하차 후 <strong>도보 약 15분</strong> (2호선 신촌역→연대정문 버스환승→이대후문 하차 / 3호선 경복궁역 1번출구→버스환승). ※ 2호선 신촌역에서 고사장까지는 상당한 시간이 소요되므로 충분한 여유를 두고 출발.<br>
-                  <strong>택시</strong>는 성산로 <code>이대부속 이화금란중학교</code>(연대정문→광화문 방향) 앞 또는 건너편 <code>하늬솔빌딩</code>(광화문→연대 방향) 앞 하차 후 <strong>도보 약 10분</strong>.</li>
-                <li><strong>자가용·주차</strong>: 차량 진입은 북문·동문 권장 (면접장소 차량 진입 금지). 주차는 <strong>백양누리 주차장에서만 가능(고사장까지 도보 20분 소요)</strong>, 출차 시 수험표 제시하면 주차비 면제.</li>
-              </ul>
-            </div>
-          </article>
-
-          <!-- 서울대 면접 안내 카드 -->
-          <article class="interview-card snu" aria-labelledby="snu-guide-title">
-            <div class="interview-card-head">
-              <div>
-                <span class="status-pill interview">1차 합격 (11.20) · 오전 16조 확정</span>
-                <h3 id="snu-guide-title">서울대학교 첨단융합학부 면접 및 구술고사 안내</h3>
-                <p class="interview-sub">수시모집 일반전형 · 첨단융합학부 · <strong>오전 16조 (관악 18동 102호)</strong></p>
-              </div>
-              <span class="interview-dday">11. 27.(금) 07:50 입실 마감</span>
-            </div>
-
-            <div class="hotel-banner">
-              <div>
-                <span class="hotel-tag">전날 숙소 · 11.26(목)</span>
-                <strong>아늑 시그니처 서울 구로</strong>
-              </div>
-              <span style="color:var(--muted);font-size:12px">11.26(목) 숙박 · 11.27(금) 07:20~07:50 관악 18동 입실</span>
-            </div>
-
-            <div class="urgent-box">
-              <strong>🚨 [필수 1] 2단계 전형료 납부: 11. 23.(월) 10:00 ~ 11. 24.(화) 18:00</strong> (20,000원 · 원서접수 사이트 납부, 미납 시 응시 절대 불가)<br>
-              <strong>⚠️ [필수 2] 면접 대기실 입실 마감: 11. 27.(금) 오전 07:20부터 ~ 07:50까지 반드시 입실 완료</strong> (관악 18동 102호)
-            </div>
-
-            <dl class="info-kv">
-              <dt>면접 일시</dt>
-              <dd><strong>2026. 11. 27.(금) 오전 07:20 입실 시작 ~ 07:50 입실 마감</strong><br><span style="color:var(--muted);font-size:12px">※ 마지막 면접자 기준 최종 종료는 오후 13:10경 (상황에 따라 지연 가능, 조 내 개인 순서 비공개)</span></dd>
-              <dt>면접조·대기실</dt>
-              <dd><strong>오전 16조 · 서울대학교 관악 18동 102호</strong> <span style="color:var(--muted);font-size:12px">(오전 11~16조: 18동 102호 / 오전 1~10조: 18동 101호)</span></dd>
-              <dt>고사 시간</dt>
-              <dd><strong>45분 답변 준비 + 15분 면접</strong> (대기실 입실 후 종료 시까지 출입 제한)</dd>
-              <dt>필수 준비물</dt>
-              <dd><strong>수험표 출력본</strong>(원서접수 사이트 출력) + <strong>신분증</strong>(주민등록증, 운전면허증, 여권, 청소년증, 주민센터 임시신분증, 사진·생년월일·학교장직인 카드형 학생증)</dd>
-              <dt>필기구·가운</dt>
-              <dd><strong>개인 필기도구 사용 불가</strong> (답변준비실 제공 필기구·연습용지만 사용) · <strong>일회용 면접 가운 제공</strong></dd>
-            </dl>
-
-            <div>
-              <h4 class="guide-subhead">첨단융합학부 면접 및 구술고사 진행 순서</h4>
-              <ol class="step-flow">
-                <li>
-                  <span class="step-stage">1. 건물 입장</span>
-                  <span><strong>07:20 ~ 07:50</strong> · 관악 18동 건물 입구에서 <strong>수험표와 신분증을 미리 꺼내 진행요원에게 확인</strong>받은 후 입장 (학부모 등 수험생 외 건물 출입 일체 불가)</span>
-                </li>
-                <li>
-                  <span class="step-stage">2. 대기실 입실</span>
-                  <span><strong>관악 18동 102호 (오전 11~16조 대기실)</strong> 입실 · 수험번호 및 본인 확인 후 <strong>면접번호표</strong> 수령 → 모든 전자기기 포함 <strong>개인 소지품(가방, 외투 포함) 지정 장소 보관</strong> (화장실은 대기실 입실 중에만 진행요원 허락하에 이용 가능)</span>
-                </li>
-                <li>
-                  <span class="step-stage">3. 답변준비실</span>
-                  <span>인솔 요원 설명 후 답변준비실로 이동 → 주어진 문항에 대해 <strong>45분간 답변 준비</strong> (<strong>제공되는 필기구와 연습용지만 사용</strong>, 개인 필기구 절대 사용 불가)</span>
-                </li>
-                <li>
-                  <span class="step-stage">4. 면접실·퇴실</span>
-                  <span>답변 준비 종료 후 <strong>문제지와 연습용지를 들고</strong> 인솔요원 안내에 따라 면접실 이동 → <strong>면접번호를 면접위원에게 알린 뒤 15분간 면접 실시</strong> (이름 등 개인 신분 노출 및 발언 금지 사항 엄수) → <strong>문제지와 연습용지 반납</strong> 후 안내에 따라 퇴실</span>
-                </li>
-              </ol>
-            </div>
-
-            <div>
-              <h4 class="guide-subhead">복장 · 소지품 · 발언 금지 · 오시는 길</h4>
-              <ul class="caution-list">
-                <li><strong>복장 및 전자기기·가방 보관</strong>: 교복·체육복·제복 착용 금지. <strong>가급적 단추가 있는 옷, 뿔테안경, 액세서리(반지·귀걸이·피어싱·목걸이·팔찌·머리핀) 착용 및 네일아트는 피할 것</strong>. 휴대전화·스마트기기(<span class="warn">스마트워치·스마트안경·스마트링·스마트밴드·초소형카메라/이어폰은 소지만으로 부정행위</span>)·블루투스/LCD/LED 시계 등 <strong>모든 전자기기와 개인 소지품(가방·외투 포함)은 지정 장소에 보관</strong>(큰 가방·노트북 반입 자제). <strong>전 수험생 귀·손 육안 검사 및 스마트안경 검사 실시</strong>.</li>
-                <li><strong>수험생 발언 금지 사항 ([붙임] 필독)</strong>: ① 성명·학교명·재단명·출신지역·가정환경 및 부모(친인척) 직종·직업·직장·직위명 등 인적사항, ② <strong>학생부 기재 불가 항목</strong>(TOEIC/TOEFL/TEPS/HSK/JLPT 등 공인어학성적, 교내·외 대회 참여·수상실적, 교외 표창·감사·공로상, 인증시험, 모의고사·학력평가 성적·백분위, 학회 논문 투고·발표, 도서출간, 특허 등 지식재산권, 해외 어학연수·봉사, 장학생·장학금, 특정 대학명·기관명·상호명·강사명, 자격증 취득 사실) <strong>면접 중 발언 절대 금지</strong>.</li>
-                <li><strong>오시는 길 (네비게이션: ‘서울대학교 첨단융합학부’ / 관악 18동)</strong>:<br>
-                  <strong>대중교통</strong>: 지하철 2호선 <strong>서울대입구역 3번 출구에서 5513번 버스 탑승 → ‘공대입구’ 하차</strong> 후 도보 이동.<br>
-                  <strong>승용차</strong>: <strong>글로벌공학교육센터(38동) 인근에서 하차 후 차량 즉시 이동</strong> (38동 안쪽은 차량 진입·회차 불가하며 도보로 18동까지 이동 / 대기실 근처 주차 공간 없음, 학부모 대기실 미운영).</li>
-                <li><strong>면접응시확인서 발급</strong>: <code>2026. 12. 1.(화) 14:00 ~ 12. 17.(목)</code> (서울대 홈페이지 &gt; 입학 &gt; 대학 &gt; 공지사항에서 출력).</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-
-        <div class="common-tip-bar">
-          <strong>💡 서울대(11.27 오전 16조)·연세대(11.22 오후) 면접 공통 준비 포인트:</strong> 두 대학 모두 <strong>① 개인 필기도구 사용 전면 금지</strong>(고사장 제공 필기구·연습지만 사용), <strong>② 단추가 없는 상의(교복·후드티 제외) 및 장신구 미착용</strong>, <strong>③ 안경 착용자 전원 스마트안경 전수검사 실시(뿔테안경 지양)</strong>, <strong>④ 해당 대학 전용 수험표 출력본 + 실물 신분증 지참</strong>, <strong>⑤ 면접 중 성명·학교명·부모 직업 및 학생부 기재금지 스펙 발언 절대 금지</strong>를 공통으로 적용합니다.
-        </div>
-      </section>
-
       <section class="band" aria-labelledby="competition-title">
         <div class="section-head">
           <div>
-            <h2 id="competition-title">2027학년도 최종 경쟁률</h2>
-            <p>모집인원, 최종 지원인원, 모집단위 경쟁률을 지원 전형 기준으로 표시합니다.</p>
+            <h2 id="competition-title">2027학년도 최종 경쟁률 및 현재 결과</h2>
+            <p>지원 전형별 최종 경쟁률과 현재까지 확정된 진행 결과를 함께 표시합니다.</p>
           </div>
         </div>
         <div id="competitionOverview" class="competition-overview"></div>
@@ -1156,18 +833,17 @@
       <section class="band" aria-labelledby="timeline-title">
         <div class="section-head">
           <div>
-            <h2 id="timeline-title">대학별 타임라인</h2>
-            <p>원서·서류 접수 이후의 면접, 발표, 등록, 충원 일정만 표시합니다.</p>
+            <h2 id="timeline-title">향후 남은 대학별 타임라인</h2>
+            <p>향후 남은 최종 발표, 문서등록, 충원, 등록금 납부 및 후속 서류 일정만 표시합니다.</p>
           </div>
           <div class="legend" aria-label="일정 색상 범례">
-            <span class="legend-item"><span class="swatch exam"></span>면접</span>
             <span class="legend-item"><span class="swatch result"></span>발표</span>
             <span class="legend-item"><span class="swatch register"></span>등록</span>
             <span class="legend-item"><span class="swatch extra"></span>충원·후속</span>
           </div>
         </div>
         <div class="chart-shell">
-          <svg id="timeline" role="img" aria-label="2027학년도 수시 지원 일정 간트 차트"></svg>
+          <svg id="timeline" role="img" aria-label="2027학년도 수시 남은 일정 간트 차트"></svg>
         </div>
         <p class="chart-note">모바일에서는 차트를 좌우로 움직여 확인하세요. 선택한 유형에 맞춰 날짜 축이 자동으로 줄어듭니다.</p>
       </section>
@@ -1175,8 +851,8 @@
       <section class="band" aria-labelledby="detail-title">
         <div class="section-head">
           <div>
-            <h2 id="detail-title">학교별 제출 실행표</h2>
-            <p>체크 상태는 이 브라우저에 저장됩니다.</p>
+            <h2 id="detail-title">학교별 결과 및 남은 절차</h2>
+            <p>향후 남은 일정과 확인·제출 항목만 정리했습니다. 체크 상태는 이 브라우저에 저장됩니다.</p>
           </div>
         </div>
         <div id="schoolDetails"></div>
@@ -1184,10 +860,9 @@
     </main>
 
     <footer>
-      <p><strong>기준 자료:</strong> 수시컨설팅 최종 지원안, 각 대학 2027학년도 수시 모집요강, 진학어플라이·유웨이어플라이 최종 경쟁률, 서울대 2027학년도 수시 일반전형 1단계 합격자 안내문(2026.11.20), 연세대 2027학년도 수시 활동우수형 자연계열(오후) 면접시험 안내문.</p>
-      <p>수능최저 적용 여부와 조건은 지원한 모집단위·전형 기준입니다. 탐구 산정 방식과 필수 응시영역까지 함께 확인하세요.</p>
-      <p>학교생활기록부 온라인 제공에 동의하는 국내 고교 재학생을 기본 상황으로 정리했습니다. ‘해당자’ 서류는 본인의 지원자격과 학생부 온라인 제공 가능 여부에 따라 달라집니다.</p>
-      <p>면접 참석 전 반드시 각 대학 입학처 및 모집단위 홈페이지의 최신 공지사항과 수험표·신분증 지참 여부를 다시 확인하세요.</p>
+      <p><strong>기준 자료:</strong> 각 대학 2027학년도 수시 모집요강, 진학어플라이·유웨이어플라이 최종 경쟁률, 1단계 합격자 안내문 및 현재 전형 결과(2026.11.28 기준).</p>
+      <p>수능최저 적용 여부와 조건은 지원한 모집단위·전형 기준입니다.</p>
+      <p>최종 합격 발표 및 문서등록·등록금 납부 전 반드시 각 대학 입학처 홈페이지의 공식 공지사항과 마감 시각을 다시 확인하세요.</p>
     </footer>
   </div>
 
@@ -1196,64 +871,48 @@
       {
         id: "snu", school: "서울대", group: "general", program: "일반전형 · 첨단융합학부",
         source: "https://admission.snu.ac.kr/",
-        status: { kind: "interview", label: "1차 합격 · 오전 16조 면접" },
-        alert: "11.20(금) 1단계 합격 완료! 11.23(월) 10:00 ~ 11.24(화) 18:00에 원서접수 사이트(진학사)에서 2단계 전형료(20,000원)를 반드시 납부해야 합니다. 전날(11.26 목) 숙소는 아늑 시그니처 서울 구로이며, 11.27(금) 오전 16조로 관악 18동 102호 대기실에 07:20~07:50까지 반드시 입실해야 합니다(45분 답변 준비 + 15분 면접).",
+        status: { kind: "waiting", label: "면접 완료 · 최종 대기 (12.18)" },
+        alert: "1차 합격 후 11.27(금) 첨단융합학부 면접 및 구술고사를 완료했습니다. 12.18(금) 18:00 이후 최종 합격자 발표를 기다리고 있습니다.",
         csat: { required: false, condition: "수능최저 미적용", detail: "학생부종합 일반전형 · 첨단융합학부 기준" },
         competition: { seats: "98", applicants: "580", ratio: "5.92 : 1", label: "서울대 공식 최종", url: "https://admission.snu.ac.kr/undergraduate/notice?bbsidx=175151&md=v" },
         events: [
-          { kind: "apply", title: "입학지원서 접수", start: "2026-09-07T10:00", end: "2026-09-09T18:00", date: "9.7(월) 10:00 ~ 9.9(수) 18:00" },
-          { kind: "apply", title: "해당자 서류 온라인 제출", start: "2026-09-07T10:00", end: "2026-09-10T18:00", date: "9.7(월) 10:00 ~ 9.10(목) 18:00" },
-          { kind: "result", title: "1단계 합격자 발표", start: "2026-11-20T18:00", end: "2026-11-20T18:00", date: "11.20(금) 18:00 이후", done: true, badge: { text: "1차 합격", kind: "pass" } },
-          { kind: "register", title: "2단계 전형료 납부 (20,000원)", start: "2026-11-23T10:00", end: "2026-11-24T18:00", date: "11.23(월) 10:00 ~ 11.24(화) 18:00", note: "원서접수 사이트(진학사)에서만 납부 가능 · 미납 시 면접 응시 절대 불가", highlight: true, badge: { text: "필수 납부", kind: "attend" } },
-          { kind: "extra", title: "서울대 면접 전날 숙박", start: "2026-11-26T15:00", end: "2026-11-26T23:59", date: "11.26(목) 전날 숙박", note: "숙소: 아늑 시그니처 서울 구로", highlight: true },
-          { kind: "exam", title: "면접 및 구술고사 (오전 16조 · 관악 18동 102호)", start: "2026-11-27T07:20", end: "2026-11-27T13:10", date: "11.27(금) 07:50 입실 마감", note: "07:20~07:50 관악 18동 102호 입실 완료 · 45분 답변 준비 + 15분 면접(개인 필기구 불가) · 마지막 면접자 기준 13:10경 종료", highlight: true, badge: { text: "오전 16조", kind: "attend" } },
-          { kind: "extra", title: "면접응시확인서 발급 가능", start: "2026-12-01T14:00", end: "2026-12-17T23:59", date: "12.1(화) 14:00 ~ 12.17(목)", note: "서울대 홈페이지 > 입학 > 대학 > 공지사항" },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T18:00", end: "2026-12-18T18:00", date: "12.18(금) 18:00 이후" },
+          { kind: "extra", title: "면접응시확인서 발급", start: "2026-12-01T14:00", end: "2026-12-17T23:59", date: "12.1(화) 14:00 ~ 12.17(목)", note: "필요 시 서울대 홈페이지 > 입학 > 대학 > 공지사항에서 출력" },
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T18:00", end: "2026-12-18T18:00", date: "12.18(금) 18:00 이후", highlight: true },
           { kind: "register", title: "합격자 문서등록", start: "2026-12-21T09:00", end: "2026-12-23T16:00", date: "12.21(월) 09:00 ~ 12.23(수) 16:00", note: "예치금 납부 없이 온라인 문서등록" },
           { kind: "extra", title: "1·2차 충원 발표 및 등록", start: "2026-12-24T14:00", end: "2026-12-29T16:00", date: "12.24(목) 14:00 ~ 12.29(화) 16:00", note: "1차 12.24 14:00(등록 ~12.25 16:00) · 2차(최종) 12.28 14:00(등록 ~12.29 16:00)" },
           { kind: "register", title: "등록금 납부", start: "2027-02-10T09:00", end: "2027-02-12T16:00", date: "2027.2.10(수) 09:00 ~ 2.12(금) 16:00" },
           { kind: "extra", title: "해당자 원본서류 제출", start: "2027-02-19T10:00", end: "2027-02-26T18:00", date: "2027.2.19(금) 10:00 ~ 2.26(금) 18:00" }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.9 18:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.9 18:00", defaultDone: true },
-          { name: "지원자격·학생부 대체 서류", method: "해당자만 온라인 업로드", deadline: "9.10 18:00", optional: true },
-          { name: "첨단융합학부 면접조·대기실 확인 완료", method: "오전 16조 · 서울대 관악 18동 102호 (07:20~07:50 입실)", deadline: "11.20 확인 완료", defaultDone: true },
-          { name: "2단계 전형료 납부 (20,000원)", method: "원서 접수 사이트(진학사) 납부 · 미납 시 응시 불가", deadline: "11.24 18:00" },
-          { name: "전날 숙소 체크인 (아늑 시그니처 서울 구로)", method: "11.26 숙박 · 서울대입구역 3번출구→5513번 공대입구 또는 38동 자차 하차 동선 확인", deadline: "11.26" },
-          { name: "수험표 출력본 및 신분증 지참 (개인 필기구 금지)", method: "07:50까지 18동 102호 입실 · 가방·외투·전자기기 보관 · 단추 없는 옷", deadline: "11.27 07:50 입실" },
-          { name: "업로드 서류 원본", method: "해당 최종합격자만 제출", deadline: "2027.2.26 18:00", optional: true }
+          { name: "면접응시확인서 출력", method: "필요 시 서울대 입학 공지사항에서 발급", deadline: "12.1 ~ 12.17", optional: true },
+          { name: "최종 합격 여부 확인 및 합격증 출력", method: "admission.snu.ac.kr 조회 (개별 통지 없음)", deadline: "12.18 18:00 이후" },
+          { name: "합격자 온라인 문서등록", method: "합격 시 온라인 등록 (예치금 없음)", deadline: "12.23 16:00" },
+          { name: "등록금 납부", method: "최종 진학 확정 시 납부", deadline: "2027.2.12 16:00" },
+          { name: "업로드 서류 원본 제출", method: "해당 최종합격자만 제출", deadline: "2027.2.26 18:00", optional: true }
         ],
-        note: "오전 16조 대기실은 관악 18동 102호이며 07:50까지 반드시 입실해야 합니다(45분 답변 준비 + 15분 면접, 제공 필기구·연습지만 사용). 가방·외투 포함 모든 소지품과 전자기기는 지정 장소에 보관하며, 발언 금지 사항을 엄수하세요."
+        note: "12.18(금) 18:00 이후 입학본부 홈페이지에서 최종 합격 여부를 확인하세요. 합격증은 기한 내 본인이 직접 출력해야 합니다."
       },
       {
         id: "yonsei", school: "연세대", group: "general", program: "학생부종합 활동우수형 · 기계공학부",
         source: "https://admission.yonsei.ac.kr/seoul/",
-        status: { kind: "interview", label: "1차 합격 · 면접 참석 예정" },
-        alert: "11.16(월) 1단계 합격 완료! 면접 전날(11.21 토) 숙소는 롯데시티호텔 마포이며, 11.22(일) 12:00~12:30까지 연세대 [언어연구교육원]에 입실 완료해야 합니다(12:30 이후 절대 출입 불가 · 13:00부터 약 5시간 현장 녹화 면접).",
+        status: { kind: "waiting", label: "면접 완료 · 최종 대기 (12.18)" },
+        alert: "1차 합격 후 11.22(일) 활동우수형 자연계열 면접을 완료했습니다. 12.18(금) 18:00 최종 합격자 발표를 기다리고 있습니다.",
         csat: { required: true, condition: "수학 포함 2개 등급 합 5 이내", detail: "국어·수학·과탐 중 2개(수학 필수) · 영어 3등급 이내 · 한국사 4등급 이내 · 수학은 미적분/기하, 탐구는 과탐 개별 과목 등급 반영" },
         competition: { seats: "23", applicants: "272", ratio: "11.83 : 1", label: "진학 최종", url: "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080811.html" },
         academic: { score: "97.2364", grade: "1.29" },
         events: [
-          { kind: "apply", title: "입학지원서 접수", start: "2026-09-07T10:00", end: "2026-09-09T17:00", date: "9.7(월) 10:00 ~ 9.9(수) 17:00" },
-          { kind: "apply", title: "해당자 서류 온라인 제출", start: "2026-09-07T10:00", end: "2026-09-10T17:00", date: "9.7(월) 10:00 ~ 9.10(목) 17:00" },
-          { kind: "result", title: "1단계 합격자 발표", start: "2026-11-16T17:00", end: "2026-11-16T17:00", date: "11.16(월) 17:00", done: true, badge: { text: "1차 합격", kind: "pass" } },
-          { kind: "extra", title: "연세대 면접 전날 숙박", start: "2026-11-21T15:00", end: "2026-11-21T23:59", date: "11.21(토) 전날 숙박", note: "숙소: 롯데시티호텔 마포", highlight: true },
-          { kind: "exam", title: "자연계열 현장 녹화 면접 (언어연구교육원)", start: "2026-11-22T12:00", end: "2026-11-22T18:00", date: "11.22(일) 12:30 입실 완료", note: "12:00~12:30 입실(이후 출입 절대 불가) · 13:00~ 약 5시간(문항숙지 8분, 답변 2~5분) · 면접 후 개별 퇴실", highlight: true, badge: { text: "참석 예정", kind: "attend" } },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T18:00", end: "2026-12-18T18:00", date: "12.18(금) 18:00" },
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T18:00", end: "2026-12-18T18:00", date: "12.18(금) 18:00", highlight: true },
           { kind: "register", title: "합격자 문서등록", start: "2026-12-21T10:00", end: "2026-12-23T16:00", date: "12.21(월) 10:00 ~ 12.23(수) 16:00" },
           { kind: "extra", title: "충원 발표 및 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.24(목) ~ 12.30(수) 16:00" },
           { kind: "register", title: "등록금 납부", start: "2027-02-10T00:00", end: "2027-02-12T16:00", date: "2027.2.10(수) ~ 2.12(금) 16:00" }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.9 17:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.9 17:00", defaultDone: true },
-          { name: "지원자격·학생부 대체 서류", method: "해당자만 온라인 업로드", deadline: "9.10 17:00", optional: true },
-          { name: "전날 숙소 체크인 (롯데시티호텔 마포)", method: "면접 전날 숙박 및 언어연구교육원(이대후문) 이동 동선 확인", deadline: "11.21" },
-          { name: "활동우수형 수험표 및 실물 신분증 지참", method: "수능 수험표·모바일 신분증 불가 · 개인 필기구 금지 · 단추 없는 복장", deadline: "11.22 12:30 입실" },
-          { name: "업로드 서류 원본", method: "해당 최종합격자만 제출", deadline: "2027.2.5", optional: true }
+          { name: "최종 합격 여부 확인", method: "연세대 입학처 홈페이지 조회", deadline: "12.18 18:00" },
+          { name: "합격자 문서등록", method: "합격 시 온라인 문서등록", deadline: "12.23 16:00" },
+          { name: "업로드 서류 원본 제출", method: "해당 최종합격자만 제출", deadline: "2027.2.5", optional: true },
+          { name: "등록금 납부", method: "최종 진학 확정 시 납부", deadline: "2027.2.12 16:00" }
         ],
-        note: "11.22(일) 12:30 이후 언어연구교육원 절대 출입 불가. 개인 필기구 사용이 금지되며(고사장 비치 필기구 사용), 녹화 답변 시 자기소개·지원동기·개인정보 언급을 절대 금합니다."
+        note: "12.18(금) 18:00 최종 합격자 발표 후 합격 시 문서등록 기간(12.21~12.23)을 확인하세요."
       },
       {
         id: "postech", school: "POSTECH", group: "general", program: "기회균형 지역인재전형 · 단일계열",
@@ -1262,19 +921,15 @@
         csat: { required: false, condition: "수능최저 미적용", detail: "기회균형 지역인재전형 기준 · POSTECH은 일반전형Ⅱ에만 수능최저 적용" },
         competition: { seats: "20", applicants: "126", ratio: "6.30 : 1", label: "유웨이 최종", url: "https://ratio.uwayapply.com/Sl5KfExgMCZhaUpmJSY6Jko3ZlRm" },
         events: [
-          { kind: "apply", title: "입학지원서 및 온라인 서류", start: "2026-09-08T10:00", end: "2026-09-10T18:00", date: "9.8(화) 10:00 ~ 9.10(목) 18:00" },
-          { kind: "apply", title: "지원자격 원본서류 발송", start: "2026-09-08T00:00", end: "2026-09-10T23:59", date: "9.10(목) 국내우편 소인까지", note: "지역인재 지원자격 증빙 해당" },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T10:00", end: "2026-12-18T10:00", date: "12.18(금) 10:00" },
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T10:00", end: "2026-12-18T10:00", date: "12.18(금) 10:00", highlight: true },
           { kind: "register", title: "합격자 등록", start: "2026-12-21T00:00", end: "2026-12-23T16:00", date: "12.21(월) ~ 12.23(수) 16:00" },
           { kind: "extra", title: "충원 합격 통보·등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.24(목) ~ 12.30(수) 16:00" }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.10 18:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.10 18:00", defaultDone: true },
-          { name: "기회균형 지역인재 지원자격 확인서", method: "요강 양식 작성 후 제출", deadline: "9.10", defaultDone: true },
-          { name: "지역인재 지원자격 증빙 원본", method: "등기우편, 요강 지정 서류", deadline: "9.10 우편소인", defaultDone: true }
+          { name: "최종 합격 여부 확인", method: "POSTECH 입학처 홈페이지 조회", deadline: "12.18 10:00" },
+          { name: "합격자 등록", method: "합격 시 온라인 등록", deadline: "12.23 16:00" }
         ],
-        note: "기회균형 지역인재전형은 서류평가 100%로 별도 면접 일정이 없습니다. 지원자격 원본의 종류는 원서접수 전 요강 표와 반드시 대조하세요."
+        note: "서류평가 100% 전형으로 12.18(금) 10:00 최종 합격자 발표를 기다리고 있습니다."
       },
       {
         id: "korea", school: "고려대", group: "general", program: "학생부교과 학교추천전형 · 기계공학부",
@@ -1284,23 +939,19 @@
         competition: { seats: "21", applicants: "139", ratio: "6.62 : 1", label: "유웨이 최종", url: "https://ratio.uwayapply.com/Sl5KOGB9YTlKZiUmOiZKN2ZUZg==" },
         academic: { score: "88.8902", grade: "1.31" },
         events: [
-          { kind: "apply", title: "입학지원서 접수", start: "2026-09-07T10:00", end: "2026-09-09T17:00", date: "9.7(월) 10:00 ~ 9.9(수) 17:00" },
-          { kind: "apply", title: "해당자 온라인 서류", start: "2026-09-07T10:00", end: "2026-09-09T18:00", date: "9.7(월) 10:00 ~ 9.9(수) 18:00" },
-          { kind: "apply", title: "학교 추천대상자 입력·확인", start: "2026-09-14T09:00", end: "2026-09-18T18:00", date: "9.14(월) 09:00 ~ 9.18(금) 18:00", note: "고교 담당교사 처리" },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T17:00", end: "2026-12-18T17:00", date: "12.18(금) 17:00" },
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T17:00", end: "2026-12-18T17:00", date: "12.18(금) 17:00", highlight: true },
           { kind: "register", title: "합격자 문서등록", start: "2026-12-21T10:00", end: "2026-12-23T14:00", date: "12.21(월) 10:00 ~ 12.23(수) 14:00" },
           { kind: "extra", title: "1~6차 충원 및 등록", start: "2026-12-23T21:00", end: "2026-12-30T10:00", date: "12.23(수) 21:00 ~ 12.30(수) 10:00" },
           { kind: "register", title: "등록금 납부", start: "2027-02-15T00:00", end: "2027-02-16T23:59", date: "2027.2.15(월) ~ 2.16(화)" },
           { kind: "extra", title: "해당자 원본서류 제출", start: "2027-02-17T00:00", end: "2027-02-19T23:59", date: "2027.2.19(금)까지" }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.9 17:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.9 17:00", defaultDone: true },
-          { name: "학교 추천대상자 명단", method: "고교 담당교사가 입력·확인", deadline: "9.18 18:00", defaultDone: true },
-          { name: "지원자격 관련 원본", method: "해당자만 우편 제출", deadline: "9.10 국내우편 소인", optional: true },
-          { name: "업로드 서류 원본", method: "해당 최종합격자만 제출", deadline: "2027.2.19", optional: true }
+          { name: "최종 합격 여부 확인", method: "고려대 입학처 홈페이지 조회", deadline: "12.18 17:00" },
+          { name: "합격자 문서등록", method: "합격 시 온라인 문서등록", deadline: "12.23 14:00" },
+          { name: "등록금 납부", method: "최종 진학 확정 시 납부", deadline: "2027.2.16" },
+          { name: "업로드 서류 원본 제출", method: "해당 최종합격자만 제출", deadline: "2027.2.19", optional: true }
         ],
-        note: "국내 고교 재학생은 통상 지원자 개인이 별도로 제출할 자격서류가 없습니다. 학교의 추천대상자 입력 완료 여부를 꼭 확인하세요."
+        note: "12.18(금) 17:00 최종 합격자 발표 후 합격 시 문서등록(12.23 14:00 마감) 일정을 확인하세요."
       },
       {
         id: "skku", school: "성균관대", group: "general", program: "학생부종합 융합인재 · 지능형소프트웨어학과 (5명)",
@@ -1310,19 +961,17 @@
         competition: { seats: "5", applicants: "125", ratio: "25.00 : 1", label: "진학 최종", url: "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10920591.html" },
         academic: { score: "788.72", grade: "1.40" },
         events: [
-          { kind: "apply", title: "입학지원서 접수", start: "2026-09-08T10:00", end: "2026-09-11T18:00", date: "9.8(화) 10:00 ~ 9.11(금) 18:00" },
-          { kind: "apply", title: "해당자 서류 온라인 제출", start: "2026-09-08T10:00", end: "2026-09-12T14:00", date: "9.8(화) 10:00 ~ 9.12(토) 14:00" },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금) 이전" },
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금) 이전", highlight: true },
           { kind: "register", title: "합격자 문서등록", start: "2026-12-21T10:00", end: "2026-12-23T16:00", date: "12.21(월) 10:00 ~ 12.23(수) 16:00" },
           { kind: "extra", title: "충원 발표 및 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.24(목) ~ 12.30(수) 16:00" },
           { kind: "register", title: "등록금 납부", start: "2027-02-10T00:00", end: "2027-02-12T16:00", date: "2027.2.10(수) ~ 2.12(금) 16:00" }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.11 18:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.11 18:00", defaultDone: true },
-          { name: "학생부 대체·지원자격 서류", method: "해당자만 온라인 업로드", deadline: "9.12 14:00", optional: true }
+          { name: "최종 합격 여부 확인", method: "성균관대 입학처 홈페이지 조회", deadline: "12.18 이전" },
+          { name: "합격자 문서등록", method: "합격 시 온라인 문서등록", deadline: "12.23 16:00" },
+          { name: "등록금 납부", method: "최종 진학 확정 시 납부", deadline: "2027.2.12 16:00" }
         ],
-        note: "국내 고교 재학생의 탐구인재·융합인재 지원은 별도 자기소개서가 없고, 통상 제출서류도 없습니다."
+        note: "12.18(금) 이전 최종 합격자 발표 예정입니다."
       },
       {
         id: "hanyang", school: "한양대", group: "general", program: "학생부교과 추천형 · 기계공학부",
@@ -1332,49 +981,30 @@
         competition: { seats: "17", applicants: "160", ratio: "9.41 : 1", label: "진학 최종", url: "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11640591.html" },
         academic: { score: "889.435", grade: "1.29" },
         events: [
-          { kind: "apply", title: "입학지원서 접수", start: "2026-09-08T10:00", end: "2026-09-11T18:00", date: "9.8(화) 10:00 ~ 9.11(금) 18:00" },
-          { kind: "apply", title: "해당자 PDF 서류 업로드", start: "2026-09-08T10:00", end: "2026-09-14T23:59", date: "9.8(화) ~ 9.14(월)", note: "일반 국내고 재학생은 통상 해당 없음" },
-          { kind: "apply", title: "학교 추천대상자 입력", start: "2026-09-14T00:00", end: "2026-09-18T23:59", date: "9.14(월) ~ 9.18(금)", note: "고교 담당교사 처리" },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금) 예정" },
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금) 예정", highlight: true },
           { kind: "register", title: "합격자 문서등록", start: "2026-12-21T00:00", end: "2026-12-23T16:00", date: "12.21(월) ~ 12.23(수) 16:00" },
           { kind: "extra", title: "충원 발표 및 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.24(목) ~ 12.30(수) 16:00" },
           { kind: "register", title: "등록금 납부", start: "2027-02-10T00:00", end: "2027-02-12T23:59", date: "2027.2.10(수) ~ 2.12(금)" }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.11 18:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.11 18:00", defaultDone: true },
-          { name: "학교 추천대상자 명단", method: "고교 담당교사가 입력", deadline: "9.18", defaultDone: true },
-          { name: "학생부 대체·지원자격 서류", method: "해당자만 PDF 업로드", deadline: "9.14", optional: true }
+          { name: "최종 합격 여부 확인", method: "한양대 입학처 홈페이지 조회", deadline: "12.18 예정" },
+          { name: "합격자 문서등록", method: "합격 시 온라인 문서등록", deadline: "12.23 16:00" },
+          { name: "등록금 납부", method: "최종 진학 확정 시 납부", deadline: "2027.2.12" }
         ],
-        note: "학생부교과 추천형은 학생부 외 별도 자기소개서가 없습니다. 추천대상자 입력 완료 여부를 학교에 확인하세요."
+        note: "12.18(금) 최종 합격자 발표를 기다리고 있습니다."
       },
       {
         id: "kaist", school: "KAIST", group: "science", program: "Early Admission 학교장추천전형",
         source: "https://admission.kaist.ac.kr/",
         status: { kind: "registered", label: "최초합격 · 등록 완료" },
-        alert: "10.12(월) 최초합격 발표 후 등록프로그램 참가 및 합격자 등록(11.6)까지 모두 완료했습니다. 2027.1.15까지 최종합격자 추가서류 제출 일정만 남아 있습니다.",
+        alert: "최초합격 및 등록을 완료했습니다. 향후 2027.1.15(금) 18:00까지 최종합격자 추가서류 제출 일정이 남아 있습니다.",
         csat: { required: false, condition: "수능최저 미적용", detail: "Early Admission 학교장추천전형 기준" },
         competition: { seats: "85", applicants: "1,514", ratio: "17.81 : 1", label: "KAIST 최종", url: "https://admission.kaist.ac.kr/undergraduate/admission/rsub/2027" },
         events: [
-          { kind: "apply", title: "지원서·자소서·독서이력·서류", start: "2026-09-01T09:00", end: "2026-09-09T18:00", date: "9.1(화) ~ 9.9(수) 18:00" },
-          { kind: "apply", title: "교사추천서 입력", start: "2026-09-10T09:00", end: "2026-09-18T18:00", date: "9.10(목) ~ 9.18(금) 18:00", note: "선택 최대 2건, 제출 시 담임교사 추천 필수" },
-          { kind: "apply", title: "학교장추천 대상자 입력", start: "2026-09-14T09:00", end: "2026-09-18T18:00", date: "9.14(월) ~ 9.18(금) 18:00", note: "고교 담당교사 처리" },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-10-12T10:00", end: "2026-10-12T10:00", date: "10.12(월) 10:00", done: true, badge: { text: "최초합격", kind: "pass" } },
-          { kind: "register", title: "등록프로그램", start: "2026-10-29T00:00", end: "2026-11-04T23:59", date: "10.29(목) ~ 11.4(수) 중 지정 1일", done: true, badge: { text: "참가 완료", kind: "pass" } },
-          { kind: "register", title: "합격자 등록", start: "2026-10-29T00:00", end: "2026-11-06T18:00", date: "10.29(목) ~ 11.6(금) 18:00", done: true, badge: { text: "등록 완료", kind: "pass" } },
-          { kind: "extra", title: "최종합격자 추가서류", start: "2027-01-12T00:00", end: "2027-01-15T18:00", date: "2027.1.12(화) ~ 1.15(금) 18:00 도착" }
+          { kind: "extra", title: "최종합격자 추가서류 제출", start: "2027-01-12T00:00", end: "2027-01-15T18:00", date: "2027.1.12(화) ~ 1.15(금) 18:00 도착", highlight: true }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 입력", deadline: "9.9 18:00", defaultDone: true },
-          { name: "자기소개서 4문항", method: "온라인 입력", deadline: "9.9 18:00", defaultDone: true },
-          { name: "독서이력", method: "온라인 입력", deadline: "9.9 18:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 활용 동의 필수", deadline: "9.9 18:00", defaultDone: true },
-          { name: "학교장추천 대상자 명단", method: "고교 담당교사가 입력", deadline: "9.18 18:00", defaultDone: true },
-          { name: "교사추천서", method: "선택, 최대 2건", deadline: "9.18 18:00", optional: true, defaultDone: true },
-          { name: "자소서 증빙자료", method: "선택, 총 3건·건당 3쪽", deadline: "9.9 18:00", optional: true },
-          { name: "6월 모의평가 성적표", method: "선택, PDF 업로드", deadline: "9.9 18:00", optional: true },
-          { name: "등록프로그램 참가 및 합격자 등록", method: "온라인 등록 완료", deadline: "11.6 18:00", defaultDone: true },
-          { name: "최종 학기 포함 학생부 등 원본", method: "최종합격자 제출", deadline: "2027.1.15 18:00 도착" }
+          { name: "최종 학기 포함 학생부 등 원본 제출", method: "최종합격자 등기우편·방문 제출 (도착 기준)", deadline: "2027.1.15 18:00" }
         ],
         note: "최초합격 및 등록을 완료했습니다. 2027년 1월 최종 학기 포함 학생부 등 추가서류 제출 기한을 챙기세요."
       },
@@ -1385,44 +1015,27 @@
         csat: { required: false, condition: "수능최저 미적용", detail: "수시 일반전형 · 이공계열(무학과) 기준" },
         competition: { seats: "355", applicants: "8,219", ratio: "23.15 : 1", label: "유웨이 최종", url: "https://ratio.uwayapply.com/Sl5KMCYlVzpKXiUmOiZKN2ZUZg==" },
         events: [
-          { kind: "apply", title: "입학지원서 접수", start: "2026-09-03T09:00", end: "2026-09-10T18:00", date: "9.3(목) 09:00 ~ 9.10(목) 18:00" },
-          { kind: "apply", title: "자소서·해당자 서류", start: "2026-09-03T09:00", end: "2026-09-11T18:00", date: "9.3(목) 09:00 ~ 9.11(금) 18:00" },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금)까지" },
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금)까지", highlight: true },
           { kind: "register", title: "합격자 문서등록", start: "2026-12-21T00:00", end: "2026-12-23T16:00", date: "12.21(월) ~ 12.23(수) 16:00" },
           { kind: "extra", title: "충원 합격 통보", start: "2026-12-24T00:00", end: "2026-12-29T18:00", date: "12.24(목) ~ 12.29(화) 18:00" },
           { kind: "extra", title: "충원 합격자 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.30(수) 16:00까지" }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.10 18:00", defaultDone: true },
-          { name: "자기소개서", method: "온라인 입력", deadline: "9.11 18:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.10 18:00", defaultDone: true },
-          { name: "학생부 대체·지원자격 서류", method: "해당자만 온라인 제출", deadline: "9.11 18:00", optional: true }
+          { name: "최종 합격 여부 확인", method: "UNIST 입학처 홈페이지 조회", deadline: "12.18까지" },
+          { name: "합격자 문서등록", method: "합격 시 온라인 문서등록", deadline: "12.23 16:00" }
         ],
-        note: "이공계열 무학과 지원안입니다. 별도 면접 없이 서류평가로 선발합니다."
+        note: "서류평가 전형으로 12.18(금) 최종 합격자 발표를 기다리고 있습니다."
       },
       {
         id: "gist", school: "GIST", group: "science", program: "수시 일반전형 · 반도체공학과",
         source: "https://www.gist.ac.kr/uadm/",
-        status: { kind: "withdrawn", label: "1차 합격 · 면접 불참" },
-        alert: "10.15(목) 1단계 합격했으나 10.22~10.23 면접평가에 참석하지 않아 이후 전형이 종료되었습니다.",
+        status: { kind: "withdrawn", label: "1차 합격 · 면접 불참 (종료)" },
+        alert: "1차 합격 후 면접에 불참하여 전형이 종료되었습니다. 향후 남은 일정이 없습니다.",
         csat: { required: false, condition: "수능최저 미적용", detail: "수시 일반전형 · 반도체공학과 기준" },
         competition: { seats: "25", applicants: "289", ratio: "11.56 : 1", label: "유웨이 최종", url: "https://ratio.uwayapply.com/Sl5KbzBlbyZlbyVlb3JlSl4lJjomSjdmVGY=" },
-        events: [
-          { kind: "apply", title: "원서·자소서·추천서·서류", start: "2026-09-07T09:00", end: "2026-09-11T18:00", date: "9.7(월) 09:00 ~ 9.11(금) 18:00" },
-          { kind: "result", title: "1단계 합격자 발표", start: "2026-10-15T18:00", end: "2026-10-15T18:00", date: "10.15(목) 18:00", done: true, badge: { text: "1차 합격", kind: "pass" } },
-          { kind: "exam", title: "면접평가", start: "2026-10-22T00:00", end: "2026-10-23T23:59", date: "10.22(목) ~ 10.23(금)", note: "면접 미응시로 전형 종료", inactive: true, badge: { text: "불참", kind: "skip" } },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T18:00", end: "2026-12-18T18:00", date: "12.18(금) 18:00", inactive: true },
-          { kind: "register", title: "합격자 등록", start: "2026-12-21T00:00", end: "2026-12-23T23:59", date: "12.21(월) ~ 12.23(수)", inactive: true },
-          { kind: "extra", title: "충원 발표 및 등록", start: "2026-12-24T00:00", end: "2026-12-30T22:00", date: "12.24(목) ~ 12.30(수) 22:00", inactive: true }
-        ],
-        docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.11 18:00", defaultDone: true },
-          { name: "자기소개서", method: "온라인 입력", deadline: "9.11 18:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.11 18:00", defaultDone: true },
-          { name: "교사추천서", method: "추천인이 온라인 입력", deadline: "9.11 18:00", defaultDone: true },
-          { name: "수험표와 신분증", method: "면접 불참 (전형 종료)", deadline: "10.22~10.23", optional: true }
-        ],
-        note: "1단계(서류) 합격 후 면접에 불참하여 전형이 마무리되었습니다."
+        events: [],
+        docs: [],
+        note: "1단계(서류) 합격 후 면접 불참으로 전형이 마무리되었습니다."
       },
       {
         id: "dgist", school: "DGIST", group: "science", program: "수시 학교장추천전형 · 반도체공학과 (12명)",
@@ -1431,26 +1044,21 @@
         csat: { required: false, condition: "수능최저 미적용", detail: "수시 학교장추천전형 · 반도체공학과 기준" },
         competition: { seats: "12", applicants: "107", ratio: "8.92 : 1", label: "유웨이 최종", url: "https://ratio.uwayapply.com/Sl5KMCYlclZKXiUmOiZKN2ZUZg==" },
         events: [
-          { kind: "apply", title: "원서·자소서·학생부", start: "2026-09-03T09:00", end: "2026-09-10T18:00", date: "9.3(목) 09:00 ~ 9.10(목) 18:00" },
-          { kind: "apply", title: "학교추천·교사추천 입력", start: "2026-09-03T09:00", end: "2026-09-16T18:00", date: "9.3(목) ~ 9.16(수) 18:00", note: "고교·추천인 입력 완료 확인" },
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금)" },
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금)", highlight: true },
           { kind: "register", title: "합격자 등록", start: "2026-12-21T09:00", end: "2026-12-23T16:00", date: "12.21(월) 09:00 ~ 12.23(수) 16:00" },
           { kind: "extra", title: "충원 발표 및 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.24(목) ~ 12.30(수) 16:00" }
         ],
         docs: [
-          { name: "입학지원서", method: "온라인 원서접수", deadline: "9.10 18:00", defaultDone: true },
-          { name: "자기소개서", method: "온라인 입력", deadline: "9.10 18:00", defaultDone: true },
-          { name: "학교생활기록부", method: "NEIS 온라인 제공 동의", deadline: "9.10 18:00", defaultDone: true },
-          { name: "학교장추천 대상자 확인", method: "고교 담당교사 처리", deadline: "9.16 18:00", defaultDone: true },
-          { name: "교사추천서", method: "추천인이 온라인 입력", deadline: "9.16 18:00", defaultDone: true }
+          { name: "최종 합격 여부 확인", method: "DGIST 입학처 홈페이지 조회", deadline: "12.18" },
+          { name: "합격자 등록", method: "합격 시 온라인 등록", deadline: "12.23 16:00" }
         ],
-        note: "학교장추천전형 반도체공학과는 별도 면접 없이 서류평가 100%로 선발합니다. 학교추천과 교사추천 입력 완료 여부를 확인하세요."
+        note: "서류평가 100% 전형으로 12.18(금) 최종 합격자 발표를 기다리고 있습니다."
       }
     ];
 
-    const kindNames = { apply: "원서·서류", exam: "면접", result: "발표", register: "등록", extra: "충원·후속" };
-    const kindColors = { apply: "#2368b5", exam: "#d16a1d", result: "#188160", register: "#7652a6", extra: "#596675" };
-    const scheduleKinds = new Set(["exam", "result", "register", "extra"]);
+    const kindNames = { result: "발표", register: "등록", extra: "충원·후속" };
+    const kindColors = { result: "#188160", register: "#7652a6", extra: "#596675" };
+    const scheduleKinds = new Set(["result", "register", "extra"]);
     let activeFilter = "all";
 
     const parseDate = value => new Date(value);
@@ -1541,10 +1149,10 @@
               <span class="schedule-date">${escapeHtml(e.date)}</span>
               ${e.note ? `<span class="schedule-note">${escapeHtml(e.note)}</span>` : ""}
             </li>`;
-          }).join("") : '<li class="schedule-item"><span class="schedule-title">선택한 유형의 일정이 없습니다.</span></li>';
+          }).join("") : `<li class="schedule-item"><span class="schedule-title" style="color:var(--muted)">${s.events.length ? "선택한 유형의 남은 일정이 없습니다." : "남은 일정이 없습니다."}</span></li>`;
 
-          const docs = s.docs.map((d, index) => {
-            const key = `apply2027:${s.id}:${index}`;
+          const docs = s.docs.length ? s.docs.map((d, index) => {
+            const key = `apply2027v2:${s.id}:${index}`;
             const saved = localStorage.getItem(key);
             const checked = saved === null ? Boolean(d.defaultDone) : saved === "1";
             return `<li class="document-item${checked ? " done" : ""}">
@@ -1552,7 +1160,7 @@
               <div><div class="doc-name">${escapeHtml(d.name)}${d.optional ? " (해당자/선택)" : ""}</div><div class="doc-meta">${escapeHtml(d.method)}</div></div>
               <span class="doc-deadline">${escapeHtml(d.deadline)}</span>
             </li>`;
-          }).join("");
+          }).join("") : '<li class="document-item"><span class="doc-meta" style="grid-column:1 / -1">남은 제출·확인 항목이 없습니다.</span></li>';
 
           const statusHtml = s.status ? `<span class="status-pill ${s.status.kind}">${escapeHtml(s.status.label)}</span>` : "";
           const alertClass = s.status ? `school-alert ${s.status.kind}` : "school-alert";
@@ -1584,11 +1192,11 @@
             <div class="school-content">
               ${s.alert ? `<div class="${alertClass}">${escapeHtml(s.alert)}</div>` : ""}
               <div>
-                <h4 class="content-title">일정</h4>
+                <h4 class="content-title">남은 일정</h4>
                 <ul class="schedule-list">${eventHtml}</ul>
               </div>
               <div>
-                <h4 class="content-title">제출·확인 목록</h4>
+                <h4 class="content-title">남은 확인·제출 목록</h4>
                 <ul class="document-list">${docs}</ul>
                 <p class="plain-note">${escapeHtml(s.note)}</p>
               </div>
@@ -1688,7 +1296,7 @@
 
     document.querySelectorAll(".filter-btn").forEach(btn => btn.addEventListener("click", () => setFilter(btn.dataset.filter)));
     document.getElementById("resetChecks").addEventListener("click", () => {
-      Object.keys(localStorage).filter(key => key.startsWith("apply2027:")).forEach(key => localStorage.removeItem(key));
+      Object.keys(localStorage).filter(key => key.startsWith("apply2027")).forEach(key => localStorage.removeItem(key));
       renderDetails();
     });
     window.addEventListener("resize", () => renderTimeline());
