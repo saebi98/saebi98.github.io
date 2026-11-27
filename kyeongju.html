@@ -1,0 +1,1484 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <title>2026 경주 가족여행 완벽 가이드 | 11.28(토)~11.29(일) 유아르 펜션 1박 2일</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --primary: #0f766e;
+      --primary-light: #f0fdfa;
+      --primary-border: #99f6e4;
+      --autumn: #9a3412;
+      --autumn-light: #fff7ed;
+      --autumn-border: #fed7aa;
+      --accent: #be123c;
+      --accent-light: #fff1f2;
+      --blue: #0284c7;
+      --blue-light: #e0f2fe;
+      --amber: #d97706;
+      --amber-light: #fef3c7;
+      --purple: #6d28d9;
+      --purple-light: #f5f3ff;
+      --shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      line-height: 1.6;
+      font-size: 15px;
+      padding-bottom: 84px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button, input { font: inherit; }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(135deg, #1c1917 0%, #7c2d12 52%, #115e59 100%);
+      color: #ffffff;
+      padding: 24px 18px 20px;
+    }
+    .hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .top-links {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .badge-dday {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(251, 191, 36, 0.22);
+      border: 1px solid rgba(252, 211, 77, 0.55);
+      color: #fde68a;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .site-nav {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .site-nav a {
+      color: #e2e8f0;
+      font-size: 12px;
+      background: rgba(255, 255, 255, 0.13);
+      padding: 4px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .site-nav a:hover { background: rgba(255, 255, 255, 0.24); color: #fff; }
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.3;
+    }
+    .hero p {
+      margin: 0 0 14px;
+      color: #e7e5e4;
+      font-size: 14px;
+    }
+    .hero-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .chip {
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #f8fafc;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .chip.done {
+      background: rgba(16, 185, 129, 0.25);
+      border-color: #34d399;
+      color: #a7f3d0;
+    }
+    .chip.meat {
+      background: rgba(244, 63, 94, 0.25);
+      border-color: #fda4af;
+      color: #ffe4e6;
+    }
+
+    /* Sticky Category Filter Bar */
+    .cat-bar-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+    }
+    .cat-bar {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      overflow-x: auto;
+      scrollbar-width: none;
+      gap: 6px;
+      padding: 10px 14px;
+    }
+    .cat-bar::-webkit-scrollbar { display: none; }
+    .cat-btn {
+      flex: 0 0 auto;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      font-size: 13.5px;
+      font-weight: 800;
+      color: #334155;
+      background: #f8fafc;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .cat-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .cat-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+      box-shadow: 0 2px 8px rgba(15, 118, 110, 0.28);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 18px 14px;
+    }
+    .progress-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .prog-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+    }
+    .prog-card .step-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .prog-card .step-title {
+      font-size: 15px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: #0f172a;
+    }
+    .prog-card .step-sub {
+      font-size: 12.5px;
+      color: #475569;
+    }
+    .prog-card.done { border-left: 4px solid #10b981; background: #f0fdf4; }
+    .prog-card.meat { border-left: 4px solid #e11d48; background: #fff1f2; }
+    .prog-card.autumn { border-left: 4px solid #d97706; background: #fffbeb; }
+    .prog-card.blue { border-left: 4px solid #0284c7; background: #f0f9ff; }
+
+    .cat-section {
+      display: none;
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid var(--line);
+      padding: 22px 20px;
+      margin-bottom: 20px;
+      scroll-margin-top: 68px;
+    }
+    .cat-section.active {
+      display: block;
+      animation: fadeIn 0.18s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid #f1f5f9;
+    }
+    .section-title {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .status-pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .status-pill.confirmed { background: #dcfce7; color: #166534; }
+    .status-pill.selecting { background: #fef3c7; color: #92400e; }
+    .status-pill.guide { background: #e0f2fe; color: #075985; }
+    .status-pill.meat { background: #ffe4e6; color: #9f1239; }
+
+    .sub-h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 22px 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .sub-h3:first-of-type { margin-top: 4px; }
+
+    /* Route Boxes */
+    .route-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .route-box {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      background: #f8fafc;
+    }
+    .route-box.outbound { border-top: 4px solid var(--primary); }
+    .route-box.inbound { border-top: 4px solid var(--blue); }
+    .route-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .outbound .route-badge { background: var(--primary-light); color: var(--primary); }
+    .inbound .route-badge { background: var(--blue-light); color: var(--blue); }
+    .route-flow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 8px 0 12px;
+    }
+    .place-code {
+      font-size: 20px;
+      font-weight: 900;
+      color: #0f172a;
+      line-height: 1.15;
+    }
+    .place-sub { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .route-time { font-size: 16px; font-weight: 800; color: var(--primary); margin-top: 2px; }
+    .inbound .route-time { color: var(--blue); }
+    .route-arrow {
+      flex: 1;
+      text-align: center;
+      padding: 0 10px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .route-arrow .line {
+      height: 2px;
+      background: #cbd5e1;
+      margin: 4px 0;
+    }
+    .route-meta {
+      font-size: 13px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin-top: 10px;
+    }
+    .route-meta div { margin: 4px 0; }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      margin-top: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 500px;
+    }
+    th, td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #334155;
+    }
+    tr:last-child td { border-bottom: none; }
+
+    /* Alert Boxes */
+    .alert {
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      margin-top: 12px;
+      line-height: 1.55;
+    }
+    .alert-amber { background: var(--amber-light); border-left: 4px solid var(--amber); color: #78350f; }
+    .alert-teal { background: var(--primary-light); border-left: 4px solid var(--primary); color: #134e4a; }
+    .alert-rose { background: var(--accent-light); border-left: 4px solid var(--accent); color: #881337; }
+    .alert-blue { background: var(--blue-light); border-left: 4px solid var(--blue); color: #0c4a6e; }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .cards-grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .info-card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .info-card.rank-1 { border: 2px solid var(--primary); background: #fafffe; }
+    .info-card.highlight-rose { border: 2px solid #fda4af; background: #fffafb; }
+    .info-card.highlight-amber { border: 2px solid #fcd34d; background: #fffdf5; }
+    .card-tag {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+      background: #f1f5f9;
+      color: #334155;
+      width: fit-content;
+    }
+    .rank-1 .card-tag { background: var(--primary); color: #fff; }
+    .highlight-rose .card-tag { background: var(--accent); color: #fff; }
+    .highlight-amber .card-tag { background: var(--amber); color: #fff; }
+    .info-card h3 {
+      margin: 0 0 6px;
+      font-size: 16px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .info-card p {
+      margin: 4px 0 8px;
+      font-size: 13.5px;
+      color: #475569;
+    }
+    .info-card ul {
+      margin: 6px 0 12px;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: #334155;
+    }
+    .info-card li { margin-bottom: 4px; }
+    .card-actions {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--line);
+    }
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 7px;
+      background: #f1f5f9;
+      color: #1e293b;
+      text-decoration: none;
+    }
+    .btn-link.primary { background: var(--primary-light); color: var(--primary); border: 1px solid var(--primary-border); }
+    .btn-link.rose { background: var(--accent-light); color: var(--accent); border: 1px solid #fecdd3; }
+    .btn-link.naver { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+    .btn-link:hover { opacity: 0.9; text-decoration: none; }
+
+    /* Interactive Route Map */
+    .map-container {
+      border: 1.5px solid var(--line);
+      border-radius: 14px;
+      background: #ffffff;
+      padding: 16px;
+      margin: 10px 0 16px;
+    }
+    .map-svg-scroll {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      background: #fcfdfd;
+      -webkit-overflow-scrolling: touch;
+    }
+    .map-svg {
+      display: block;
+      width: 100%;
+      min-width: 780px;
+      height: auto;
+      user-select: none;
+    }
+    .map-node { cursor: pointer; }
+    .map-node:hover circle { stroke-width: 5px; }
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin-top: 12px;
+      padding: 10px 12px;
+      background: #f8fafc;
+      border-radius: 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .legend-line { width: 22px; height: 5px; border-radius: 3px; display: inline-block; }
+    .st-info-bar {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13.5px;
+    }
+
+    /* Day Tabs & Timeline */
+    .day-tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+    .day-tabs::-webkit-scrollbar { display: none; }
+    .day-tab {
+      flex: 0 0 auto;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: #f8fafc;
+      color: #475569;
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+    }
+    .day-tab.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    .day-panel { display: none; }
+    .day-panel.active { display: block; }
+
+    .day-banner {
+      background: linear-gradient(90deg, #fff7ed 0%, #f0fdfa 100%);
+      border-left: 4px solid var(--autumn);
+      padding: 12px 16px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+    .day-banner.day2-banner {
+      background: linear-gradient(90deg, #f0fdfa 0%, #e0f2fe 100%);
+      border-left: 4px solid var(--primary);
+    }
+    .day-banner h3 { margin: 0 0 4px; font-size: 16.5px; color: #0f172a; }
+    .day-banner p { margin: 0; font-size: 13.5px; color: #334155; }
+
+    .timeline {
+      position: relative;
+      padding-left: 18px;
+      border-left: 2px solid #cbd5e1;
+      margin-left: 6px;
+    }
+    .tl-item {
+      position: relative;
+      margin-bottom: 14px;
+      background: #f8fafc;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .tl-item::before {
+      content: "";
+      position: absolute;
+      left: -24px;
+      top: 16px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 2px var(--primary);
+    }
+    .tl-item.meal { background: #fffbeb; border-color: #fde68a; }
+    .tl-item.meal::before { background: var(--amber); box-shadow: 0 0 0 2px var(--amber); }
+    .tl-item.meat { background: #fff1f2; border-color: #fecdd3; }
+    .tl-item.meat::before { background: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+    .tl-item.pool { background: #eff6ff; border-color: #bfdbfe; }
+    .tl-item.pool::before { background: var(--blue); box-shadow: 0 0 0 2px var(--blue); }
+    .tl-time {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--primary);
+      display: inline-block;
+      margin-bottom: 2px;
+    }
+    .tl-item.meal .tl-time { color: var(--amber); }
+    .tl-item.meat .tl-time { color: var(--accent); }
+    .tl-item.pool .tl-time { color: var(--blue); }
+    .tl-title {
+      font-size: 15px;
+      font-weight: 800;
+      margin: 0 0 4px;
+      color: #0f172a;
+    }
+    .tl-desc {
+      margin: 0;
+      font-size: 13.5px;
+      color: #475569;
+    }
+
+    /* Checklists */
+    .check-group-title {
+      font-size: 15px;
+      font-weight: 800;
+      margin: 16px 0 8px;
+      color: #0f172a;
+    }
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #f8fafc;
+      cursor: pointer;
+      font-size: 13.5px;
+      transition: all 0.15s;
+    }
+    .check-item input {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--primary);
+      flex: 0 0 auto;
+    }
+    .check-item.checked {
+      background: #f1f5f9;
+      color: #94a3b8;
+      text-decoration: line-through;
+    }
+
+    /* Mobile Bottom Quick Tab Bar */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 120;
+      background: rgba(255, 255, 255, 0.98);
+      border-top: 1px solid var(--line);
+      box-shadow: 0 -2px 12px rgba(15, 23, 42, 0.08);
+      display: none;
+      justify-content: space-around;
+      padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+    }
+    .b-btn {
+      background: none;
+      border: none;
+      padding: 4px 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #64748b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .b-btn .icon { font-size: 17px; line-height: 1; }
+    .b-btn.active { color: var(--primary); background: var(--primary-light); }
+
+    footer {
+      max-width: 1100px;
+      margin: 10px auto 0;
+      padding: 14px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 860px) {
+      .progress-grid { grid-template-columns: repeat(2, 1fr); }
+      .route-grid, .cards-grid, .cards-grid-3, .check-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 21px; }
+      .cat-section { padding: 18px 14px; }
+      .bottom-nav { display: flex; }
+      .progress-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .prog-card { padding: 11px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO HEADER -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="top-links">
+        <span class="badge-dday" id="dday-badge">🍁 11.28(토)~11.29(일) 경주 1박 2일</span>
+        <nav class="site-nav" aria-label="가족 페이지 이동">
+          <a href="index.html">🎓 KAIST 2027</a>
+          <a href="seoul.html">🏙️ 서울 여행</a>
+          <a href="tokyo.html">🇯🇵 도쿄 여행</a>
+          <a href="vacation.html">🏖️ 연말 캘린더</a>
+        </nav>
+      </div>
+      <h1>🍂 2026 경주 가족 힐링 여행 가이드</h1>
+      <p>구미 옥계 출발 · 참품한우 바베큐 &amp; 경주 유아르 풀빌라 1박 2일 (11.28 토 ~ 11.29 일)</p>
+      <div class="hero-chips">
+        <span class="chip done">🏡 유아르 펜션 (15:00 입실 / 11:00 퇴실)</span>
+        <span class="chip meat">🥩 저녁: 구미 참품한우 실내 바베큐</span>
+        <span class="chip">🚗 자차 약 1시간 20분</span>
+        <span class="chip">🏊 프라이빗 실내 온수풀</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- STICKY CATEGORY FILTER BAR -->
+  <div class="cat-bar-wrap">
+    <div class="cat-bar" role="tablist" aria-label="섹션 필터">
+      <button class="cat-btn active" data-cat="all">📑 전체보기</button>
+      <button class="cat-btn" data-cat="drive">🚗 이동·참품한우</button>
+      <button class="cat-btn" data-cat="pension">🏡 유아르 펜션</button>
+      <button class="cat-btn" data-cat="map">🗺️ 경주 동선도</button>
+      <button class="cat-btn" data-cat="itinerary">🗓️ 1박 2일 일정</button>
+      <button class="cat-btn" data-cat="food">🍽️ 맛집·카페</button>
+      <button class="cat-btn" data-cat="checklist">☑️ 체크리스트</button>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- 4-STEP SUMMARY CARDS -->
+    <section class="progress-grid" aria-label="여행 핵심 요약">
+      <div class="prog-card meat">
+        <div class="step-label">STEP 1 · 11.28(토) 오전</div>
+        <div class="step-title">🥩 참품한우 픽업</div>
+        <div class="step-sub">칠곡 가산 판매장 (09:00 오픈)<br>아이스박스 보냉 필수!</div>
+      </div>
+      <div class="prog-card autumn">
+        <div class="step-label">STEP 2 · 11.28(토) 점심</div>
+        <div class="step-title">🏛️ 황리단길 · 대릉원</div>
+        <div class="step-sub">개운한 한식 점심 &amp; 산책 후<br>하나로마트 부재료 장보기</div>
+      </div>
+      <div class="prog-card done">
+        <div class="step-label">STEP 3 · 11.28(토) 15:00</div>
+        <div class="step-title">🏡 유아르 풀빌라 힐링</div>
+        <div class="step-sub">대형 실내 온수풀 물놀이<br>+ 프라이빗 한우 바베큐</div>
+      </div>
+      <div class="prog-card blue">
+        <div class="step-label">STEP 4 · 11.29(일)</div>
+        <div class="step-title">🌊 보문호수 · 불국사</div>
+        <div class="step-sub">11:00 퇴실 → 보문 아점·카페<br>→ 불국사/엑스포 후 구미 복귀</div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         1. 이동 경로 & 참품한우 장보기 (DRIVE)
+         ========================================================= -->
+    <section class="cat-section active" data-section="drive" id="sec-drive">
+      <div class="section-header">
+        <h2 class="section-title">🚗 구미 옥계 ↔ 경주 이동 동선 &amp; 참품한우 장보기</h2>
+        <span class="status-pill meat">고속도로 길목 경유 최적 동선</span>
+      </div>
+
+      <div class="route-grid">
+        <div class="route-box outbound">
+          <span class="route-badge">가는 길 · 11.28(토) 오전</span>
+          <div class="route-flow">
+            <div>
+              <div class="place-code">구미 옥계</div>
+              <div class="place-sub">09:30 출발</div>
+              <div class="route-time">→ 참품한우 경유</div>
+            </div>
+            <div class="route-arrow">
+              <div>총 약 1시간 35분</div>
+              <div class="line"></div>
+              <div>가산IC → 경주IC</div>
+            </div>
+            <div style="text-align:right;">
+              <div class="place-code">경주 황리단길</div>
+              <div class="place-sub">11:40 도착</div>
+              <div class="route-time">점심 &amp; 산책</div>
+            </div>
+          </div>
+          <div class="route-meta">
+            <div><b>1구간:</b> 구미 옥계 → <b>참품한우 판매장(칠곡 가산)</b> (약 15~20분)</div>
+            <div><b>2구간:</b> 가산IC(중앙고속) → 금호JC → 경주IC (약 1시간 15~20분)</div>
+            <div><b>Tip:</b> 12시 전에 황리단길 인근 공영주차장 도착하면 주차가 훨씬 수월합니다.</div>
+          </div>
+        </div>
+
+        <div class="route-box inbound">
+          <span class="route-badge">오는 길 · 11.29(일) 오후</span>
+          <div class="route-flow">
+            <div>
+              <div class="place-code">경주 보문·불국사</div>
+              <div class="place-sub">15:30 출발 권장</div>
+              <div class="route-time">여유로운 복귀</div>
+            </div>
+            <div class="route-arrow">
+              <div>약 1시간 20분</div>
+              <div class="line"></div>
+              <div>경주IC → 구미IC</div>
+            </div>
+            <div style="text-align:right;">
+              <div class="place-code">구미 옥계</div>
+              <div class="place-sub">16:50 도착</div>
+              <div class="route-time">일요일 정체 전</div>
+            </div>
+          </div>
+          <div class="route-meta">
+            <div><b>추천 경로:</b> 보문단지/불국사 → 경주IC(또는 건천IC) → 경부고속도로 → 구미</div>
+            <div><b>Tip:</b> 일요일 오후 5시 이후 대구·영천 구간 정체가 생길 수 있어 15:30 출발이 쾌적합니다.</div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-h3">🥩 참품한우 구매 &amp; 신선도 유지 가이드</h3>
+      <div class="cards-grid">
+        <div class="info-card highlight-rose">
+          <div>
+            <span class="card-tag">저녁 메인 · 출발 길목</span>
+            <h3>참품한우 본사 판매장 (칠곡 가산)</h3>
+            <p>경북 17개 축협 연합 광역 한우 브랜드 직영 판매장. 구미 옥계에서 가산IC 방면으로 내려가는 길목에 딱 위치해 있어 동선 낭비가 전혀 없습니다.</p>
+            <ul>
+              <li><b>주소:</b> 경북 칠곡군 가산면 경북대로 1701-3 (석우리)</li>
+              <li><b>판매장 영업시간:</b> 매일 09:00 ~ 21:00 (전화: 054-971-6633)</li>
+              <li><b>추천 부위:</b> 구이용 꽃등심 + 살치살/안심/채끝 조합 (4인 가족 기준 800g~1kg + 된장찌개용 국거리 약간)</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EC%B0%B8%ED%92%88%ED%95%9C%EC%9A%B0%20%EA%B0%80%EC%82%B0" target="_blank" rel="noopener">🟢 네이버 지도 (참품한우)</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div>
+            <span class="card-tag">신선도 &amp; 부재료 장보기 팁</span>
+            <h3>보냉 보관 + 경주 입실 직전 마트 경유</h3>
+            <p>오전 10시에 고기를 사고 오후 3시에 펜션에 입실하므로 약 5시간 동안 차량에 보관해야 합니다.</p>
+            <ul>
+              <li><b>보냉 필수:</b> 집에서 <b>하드 아이스박스 + 얼린 아이스팩 2~3개</b> 챙기기 (판매장 보냉백 추가 요청 가능)</li>
+              <li><b>채소·음료는 경주에서:</b> 쌈채소·버섯·마늘·쌈장·소금·햇반·라면·음료는 입실 직전 <b>천북농협 하나로마트</b>(유아르 펜션 차로 6분)에서 사면 신선하고 짐도 가볍습니다.</li>
+              <li><b>구미 출발 전 준비:</b> 평소 먹는 김치, 참기름, 와인/주류 등 취향 품목만 집에서 챙기기</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EC%B2%9C%EB%B6%81%EB%86%8D%ED%98%91%20%ED%95%98%EB%82%98%EB%A1%9C%EB%A7%88%ED%8A%B8" target="_blank" rel="noopener">🟢 천북농협 하나로마트</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. 숙소: 경주 유아르 펜션 (PENSION)
+         ========================================================= -->
+    <section class="cat-section active" data-section="pension" id="sec-pension">
+      <div class="section-header">
+        <h2 class="section-title">🏡 숙소 안내: 경주 유아르 풀빌라 (유아르 펜션)</h2>
+        <span class="status-pill confirmed">11.28(토) 15:00 입실 · 11.29(일) 11:00 퇴실</span>
+      </div>
+
+      <div class="cards-grid">
+        <div class="info-card rank-1">
+          <div>
+            <span class="card-tag">숙소 기본 정보</span>
+            <h3>경주 유아르 풀빌라 (UUAR Poolvilla)</h3>
+            <p>보문관광단지에서 차로 8~10분 거리의 한적한 천북면 물천리에 위치한 신축급 프리미엄 프라이빗 풀빌라입니다.</p>
+            <ul>
+              <li><b>주소:</b> 경북 경주시 천북면 목실길 27-61 (물천리 998-2 일대)</li>
+              <li><b>입실 / 퇴실:</b> <b>15:00 입실</b> / <b>11:00 퇴실</b> (연장 시 시간당 2만원, 최대 13시)</li>
+              <li><b>주차:</b> 객실 바로 앞 단독 주차 가능 (짐·아이스박스 옮기기 매우 편리!)</li>
+              <li><b>편의 가전:</b> 다이슨 드라이어, 스탠바이미/빔프로젝터, 객실 정수기 등 구비</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EC%9C%A0%EC%95%84%EB%A5%B4%20%ED%92%80%EB%B9%8C%EB%9D%BC" target="_blank" rel="noopener">🟢 네이버 지도 (유아르 풀빌라)</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div>
+            <span class="card-tag">100% 즐기기 포인트</span>
+            <h3>🏊 대형 실내 온수풀 · 🥩 개별 실내 바베큐</h3>
+            <p>11월 말 쌀쌀한 날씨에도 외부 찬바람 걱정 없이 숙소 안에서 물놀이부터 한우 바베큐까지 한 번에 즐기는 것이 유아르 펜션의 가장 큰 매력입니다.</p>
+            <ul>
+              <li><b>실내 온수풀:</b> 약 5~6m 규모의 넉넉한 개별 수영장 (기본 미온수 제공 여부 및 고온수 추가 신청은 입실 전날 숙소에 미리 확인!)</li>
+              <li><b>실내 개별 바베큐:</b> 거실·수영장과 동선이 이어지는 프라이빗 공간. 바베큐 그릴/자이글 이용 요금 및 사전 신청 여부를 체크인 전 확인하세요.</li>
+              <li><b>자쿠지 힐링:</b> (해당 객실의 경우) 물놀이 후나 저녁 식사 후 따뜻한 자쿠지에서 피로 풀기 최고!</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <span class="btn-link primary">💡 15:00 정각 입실 강력 추천!</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="alert alert-teal">
+        <b>💡 일정 설계 핵심 원칙:</b> 유아르 펜션은 숙소 자체의 힐링 가치가 매우 높은 풀빌라입니다. 1일차 오후에 무리하게 여러 관광지를 돌기보다 <b>15:00에 맞춰 입실</b>해 온수풀과 한우 바베큐를 여유롭게 즐기고, 보문호수·불국사 권역 관광은 <b>2일차 퇴실 후</b>에 묶어 움직이는 것이 가장 만족도가 높습니다!
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. 경주 여행 한눈에 보는 동선도 (MAP)
+         ========================================================= -->
+    <section class="cat-section active" data-section="map" id="sec-map">
+      <div class="section-header">
+        <h2 class="section-title">🗺️ 1박 2일 경주 핵심 동선도</h2>
+        <span class="status-pill guide">각 장소를 클릭하면 상세 팁과 지도 링크가 열립니다</span>
+      </div>
+
+      <div class="map-container">
+        <div class="map-svg-scroll">
+          <svg class="map-svg" viewBox="0 0 920 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="구미 옥계에서 경주 유아르 펜션 1박 2일 동선도">
+            <!-- Background zones -->
+            <rect x="16" y="16" width="235" height="308" rx="14" fill="#fff1f2" stroke="#fecdd3" stroke-width="1.5"/>
+            <text x="32" y="42" font-size="13" font-weight="800" fill="#be123c">구미 · 칠곡 권역 (출발 &amp; 한우)</text>
+
+            <rect x="270" y="16" width="215" height="308" rx="14" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+            <text x="286" y="42" font-size="13" font-weight="800" fill="#b45309">경주 시내 (1일차 점심·산책)</text>
+
+            <rect x="504" y="16" width="400" height="308" rx="14" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+            <text x="520" y="42" font-size="13" font-weight="800" fill="#0f766e">보문단지 · 천북 · 불국사 (숙소 &amp; 2일차)</text>
+
+            <!-- Day 1 Route Line (Solid Coral/Teal) -->
+            <path d="M 85 120 L 185 180 L 375 150 L 585 130 L 710 95" fill="none" stroke="#be123c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Day 2 Route Line (Dashed Teal/Blue) -->
+            <path d="M 710 95 L 620 200 L 795 245" fill="none" stroke="#0284c7" stroke-width="5" stroke-dasharray="10,7" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- Optional Night Route -->
+            <path d="M 710 95 Q 535 235 375 255" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-dasharray="5,5" opacity="0.75"/>
+
+            <!-- Time Labels on edges -->
+            <rect x="96" y="138" width="66" height="20" rx="6" fill="#fff" stroke="#fecdd3"/>
+            <text x="129" y="152" font-size="11" font-weight="700" fill="#be123c" text-anchor="middle">차 18분</text>
+
+            <rect x="242" y="152" width="76" height="20" rx="6" fill="#fff" stroke="#fecdd3"/>
+            <text x="280" y="166" font-size="11" font-weight="700" fill="#be123c" text-anchor="middle">고속 1h20m</text>
+
+            <rect x="448" y="128" width="66" height="20" rx="6" fill="#fff" stroke="#fecdd3"/>
+            <text x="481" y="142" font-size="11" font-weight="700" fill="#be123c" text-anchor="middle">차 15분</text>
+
+            <rect x="618" y="96" width="60" height="20" rx="6" fill="#fff" stroke="#99f6e4"/>
+            <text x="648" y="110" font-size="11" font-weight="700" fill="#0f766e" text-anchor="middle">차 8분</text>
+
+            <rect x="682" y="212" width="64" height="20" rx="6" fill="#fff" stroke="#bae6fd"/>
+            <text x="714" y="226" font-size="11" font-weight="700" fill="#0284c7" text-anchor="middle">차 12분</text>
+
+            <!-- Nodes -->
+            <g class="map-node" data-spot="gumi">
+              <circle cx="85" cy="120" r="15" fill="#1e293b" stroke="#fff" stroke-width="3"/>
+              <text x="85" y="124" font-size="12" text-anchor="middle" fill="#fff">🏠</text>
+              <text x="85" y="94" font-size="13" font-weight="800" fill="#0f172a" text-anchor="middle">구미 옥계</text>
+              <text x="85" y="150" font-size="11" fill="#475569" text-anchor="middle">09:30 출발</text>
+            </g>
+
+            <g class="map-node" data-spot="hanwoo">
+              <circle cx="185" cy="180" r="16" fill="#be123c" stroke="#fff" stroke-width="3"/>
+              <text x="185" y="185" font-size="13" text-anchor="middle" fill="#fff">🥩</text>
+              <text x="185" y="213" font-size="13" font-weight="800" fill="#9f1239" text-anchor="middle">참품한우(가산)</text>
+              <text x="185" y="228" font-size="11" fill="#64748b" text-anchor="middle">09:50 한우 구매</text>
+            </g>
+
+            <g class="map-node" data-spot="hwangnidan">
+              <circle cx="375" cy="150" r="16" fill="#d97706" stroke="#fff" stroke-width="3"/>
+              <text x="375" y="155" font-size="13" text-anchor="middle" fill="#fff">🏛️</text>
+              <text x="375" y="122" font-size="13" font-weight="800" fill="#92400e" text-anchor="middle">황리단길 · 대릉원</text>
+              <text x="375" y="182" font-size="11" fill="#64748b" text-anchor="middle">1일차 점심 &amp; 산책</text>
+            </g>
+
+            <g class="map-node" data-spot="donggung">
+              <circle cx="375" cy="255" r="13" fill="#7c3aed" stroke="#fff" stroke-width="3"/>
+              <text x="375" y="259" font-size="11" text-anchor="middle" fill="#fff">🌙</text>
+              <text x="375" y="284" font-size="12.5" font-weight="800" fill="#5b21b6" text-anchor="middle">동궁과 월지 (선택)</text>
+              <text x="375" y="299" font-size="11" fill="#64748b" text-anchor="middle">야경 / 박물관</text>
+            </g>
+
+            <g class="map-node" data-spot="mart">
+              <circle cx="585" cy="130" r="13" fill="#0f766e" stroke="#fff" stroke-width="3"/>
+              <text x="585" y="134" font-size="11" text-anchor="middle" fill="#fff">🛒</text>
+              <text x="585" y="106" font-size="12" font-weight="800" fill="#115e59" text-anchor="middle">천북 하나로마트</text>
+              <text x="585" y="158" font-size="11" fill="#64748b" text-anchor="middle">14:30 부재료</text>
+            </g>
+
+            <g class="map-node" data-spot="uuar">
+              <circle cx="710" cy="95" r="18" fill="#0f766e" stroke="#fff" stroke-width="3.5"/>
+              <text x="710" y="100" font-size="14" text-anchor="middle" fill="#fff">🏡</text>
+              <text x="785" y="92" font-size="14" font-weight="900" fill="#0f766e">유아르 풀빌라</text>
+              <text x="785" y="108" font-size="11.5" font-weight="700" fill="#475569">15:00 입실 · 온수풀·BBQ</text>
+            </g>
+
+            <g class="map-node" data-spot="bomun">
+              <circle cx="620" cy="200" r="16" fill="#0284c7" stroke="#fff" stroke-width="3"/>
+              <text x="620" y="205" font-size="13" text-anchor="middle" fill="#fff">☕</text>
+              <text x="620" y="233" font-size="13" font-weight="800" fill="#0369a1" text-anchor="middle">보문호수 · 카페</text>
+              <text x="620" y="248" font-size="11" fill="#64748b" text-anchor="middle">2일차 아점 &amp; 호수뷰</text>
+            </g>
+
+            <g class="map-node" data-spot="bulguksa">
+              <circle cx="795" cy="245" r="16" fill="#0284c7" stroke="#fff" stroke-width="3"/>
+              <text x="795" y="250" font-size="13" text-anchor="middle" fill="#fff">🍁</text>
+              <text x="795" y="278" font-size="13" font-weight="800" fill="#0369a1" text-anchor="middle">불국사 / 경주엑스포</text>
+              <text x="795" y="293" font-size="11" fill="#64748b" text-anchor="middle">2일차 오후 코스 후 복귀</text>
+            </g>
+          </svg>
+        </div>
+
+        <div class="map-legend">
+          <span class="legend-item"><span class="legend-line" style="background:#be123c;"></span>1일차 (토) 이동 동선</span>
+          <span class="legend-item"><span class="legend-line" style="background:#0284c7;"></span>2일차 (일) 보문·불국사 동선</span>
+          <span class="legend-item"><span class="legend-line" style="background:#7c3aed;"></span>선택 야경/실내 코스</span>
+        </div>
+
+        <div class="st-info-bar" id="spot-info-bar">
+          <div id="spot-info-text">
+            <strong style="color:#0f172a;font-size:14.5px;">🏡 경주 유아르 풀빌라 (천북면 물천리)</strong><br>
+            <span style="color:#334155;">위 지도에서 각 지점(참품한우, 황리단길, 보문호수, 불국사 등)을 클릭하면 상세 정보와 네이버 지도 링크가 표시됩니다!</span>
+          </div>
+          <a class="btn-link naver" id="spot-info-link" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EC%9C%A0%EC%95%84%EB%A5%B4%20%ED%92%80%EB%B9%8C%EB%9D%BC" target="_blank" rel="noopener">🟢 네이버 지도 열기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. 1박 2일 상세 일정 (ITINERARY)
+         ========================================================= -->
+    <section class="cat-section active" data-section="itinerary" id="sec-itinerary">
+      <div class="section-header">
+        <h2 class="section-title">🗓️ 1박 2일 추천 타임테이블</h2>
+        <span class="status-pill confirmed">여유·힐링 중심 최적 동선</span>
+      </div>
+
+      <div class="day-tabs" role="tablist">
+        <button class="day-tab active" data-day="all">📅 1박 2일 전체</button>
+        <button class="day-tab" data-day="day1">🍁 1일차 (11.28 토)</button>
+        <button class="day-tab" data-day="day2">🌊 2일차 (11.29 일)</button>
+      </div>
+
+      <!-- DAY 1 -->
+      <div class="day-panel active" id="panel-day1">
+        <div class="day-banner">
+          <h3>🍁 1일차 · 11월 28일 (토) — 참품한우 픽업 · 황리단길 산책 · 유아르 풀빌라 &amp; 한우 바베큐</h3>
+          <p>오전에 한우를 사고 경주 시내에서 가볍게 점심·산책한 뒤, 15:00 정각 입실로 풀빌라를 100% 만끽하는 날!</p>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item">
+            <span class="tl-time">09:30</span>
+            <h4 class="tl-title">🚗 구미 옥계 출발</h4>
+            <p class="tl-desc">아이스박스(아이스팩 2~3개)와 수영복을 트렁크에 싣고 칠곡 가산 방면으로 여유롭게 출발합니다.</p>
+          </div>
+
+          <div class="tl-item meat">
+            <span class="tl-time">09:50 ~ 10:20</span>
+            <h4 class="tl-title">🥩 참품한우 판매장(칠곡 가산) 한우 구매</h4>
+            <p class="tl-desc">저녁 바베큐용 구이 한우(꽃등심·살치살·안심·채끝 등) 픽업 후 아이스박스에 밀봉 보관! 구매 직후 바로 인근 가산IC로 고속도로 진입합니다.</p>
+          </div>
+
+          <div class="tl-item meal">
+            <span class="tl-time">11:45 ~ 13:10</span>
+            <h4 class="tl-title">🍽️ 경주 황리단길 도착 &amp; 가족 점심 식사</h4>
+            <p class="tl-desc"><b>주차:</b> 서라벌문화회관 주차장 또는 대릉원 공영주차장 추천.<br>
+            <b>추천 메뉴:</b> 저녁이 한우 구이이므로 점심은 개운한 한식 추천 → <b>향화정</b>(꼬막비빔밥·육회비빔밥) / <b>취향가옥</b>(소갈비찜·육전밀면) / <b>수경사</b>(연잎밥·들깨면 한상).</p>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-time">13:10 ~ 14:20</span>
+            <h4 class="tl-title">🏛️ 대릉원 · 황리단길 늦가을 산책 &amp; 간식</h4>
+            <p class="tl-desc">대릉원 천마총·돌담길 산책하며 가족 사진 촬영! 황리단길에서 <b>황남빵 / 십원빵 / 커피</b>를 가볍게 즐긴 뒤 보문 방면으로 이동합니다.</p>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-time">14:30 ~ 14:50</span>
+            <h4 class="tl-title">🛒 천북농협 하나로마트 (바베큐 부재료 장보기)</h4>
+            <p class="tl-desc">유아르 펜션에서 차로 6분 거리! 상추·깻잎·버섯·마늘·쌈장·소금·햇반·라면·음료·아침용 우유/과일 등 신선한 부재료만 알차게 구매합니다.</p>
+          </div>
+
+          <div class="tl-item pool">
+            <span class="tl-time">15:00 ~ 17:30</span>
+            <h4 class="tl-title">🏡 경주 유아르 펜션 체크인 &amp; 프라이빗 온수풀 물놀이</h4>
+            <p class="tl-desc">객실 앞 단독 주차 후 한우는 냉장고에 바로 보관! 약 5~6m 대형 실내 온수풀에서 가족끼리 오붓하게 수영과 물놀이, 자쿠지 휴식을 즐깁니다.</p>
+          </div>
+
+          <div class="tl-item meat">
+            <span class="tl-time">18:00 ~ 20:30</span>
+            <h4 class="tl-title">🔥 구미 참품한우 프라이빗 실내 바베큐 만찬</h4>
+            <p class="tl-desc">11월 말 밤공기 걱정 없는 쾌적한 실내 개별 바베큐장에서 참품한우 직화 구이 파티! 마무리로 얼큰한 라면이나 된장찌개, 낮에 사 온 황남빵으로 디저트까지 완벽하게!</p>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-time">20:30 ~</span>
+            <h4 class="tl-title">🌙 자유 힐링 타임 (숙소 영화감상 or 동궁과 월지 야경)</h4>
+            <p class="tl-desc"><b>옵션 A (추천):</b> 객실 스탠바이미/빔프로젝터로 가족 영화 감상 &amp; 야간 자쿠지.<br>
+            <b>옵션 B (운전 가능 시):</b> 차로 18분 거리 <b>동궁과 월지(안압지)</b> 또는 <b>월정교</b> 야경 드라이브 (22:00까지 조명 운영).</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAY 2 -->
+      <div class="day-panel active" id="panel-day2" style="margin-top:20px;">
+        <div class="day-banner day2-banner">
+          <h3>🌊 2일차 · 11월 29일 (일) — 여유로운 퇴실 · 보문단지 아점 &amp; 호수뷰 카페 · 불국사/엑스포</h3>
+          <p>11:00 체크아웃 후 보문단지~불국사 권역을 여유롭게 즐기고, 일요일 정체 전에 구미로 안전하게 복귀합니다.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item pool">
+            <span class="tl-time">09:00 ~ 11:00</span>
+            <h4 class="tl-title">☀️ 여유로운 기상 · 모닝 커피 &amp; 11:00 체크아웃</h4>
+            <p class="tl-desc">아침에 간단히 커피·과일·토스트로 속을 깨우고, 짐 정리 후 11:00 정각에 여유롭게 체크아웃합니다.</p>
+          </div>
+
+          <div class="tl-item meal">
+            <span class="tl-time">11:10 ~ 12:20</span>
+            <h4 class="tl-title">🍲 보문단지 든든한 아점(한식) 식사</h4>
+            <p class="tl-desc">숙소에서 차로 8~10분 거리 보문단지 초입! 전날 고기를 든든히 먹었으니 속 편하고 개운한 메뉴 추천:<br>
+            • <b>맷돌순두부:</b> 매일 갈아 만든 고소한 국산콩 순두부찌개·하얀 순두부<br>
+            • <b>조돌칼국수(조조칼국수) 보문점:</b> 시원한 동죽 조개 칼국수 &amp; 낙지파전<br>
+            • <b>함양집 보불로점:</b> 경주 명물 한우물회 &amp; 전통 비빔밥 (테이블링 원격 줄서기 추천)</p>
+          </div>
+
+          <div class="tl-item meal">
+            <span class="tl-time">12:30 ~ 13:40</span>
+            <h4 class="tl-title">☕ 보문호수 산책 &amp; 호수뷰 대형 베이커리 카페</h4>
+            <p class="tl-desc"><b>아덴(ADEN)</b>(보문호수 바로 앞 탁 트인 호수뷰) 또는 <b>어마무시 보문점</b> / <b>브레스커피웍스</b>에서 커피와 디저트를 즐기고, 보문호수 수변 데크를 가볍게 산책합니다.</p>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-time">13:50 ~ 15:20</span>
+            <h4 class="tl-title">🍁 2일차 오후 메인 코스 (날씨·취향별 택 1)</h4>
+            <p class="tl-desc">
+              <b>• 코스 A — 불국사 (차로 12분):</b> 늦가을 고즈넉한 유네스코 세계유산 산책, 다보탑·석가탑 관람.<br>
+              <b>• 코스 B — 경주엑스포대공원 (차로 5분):</b> 날씨가 쌀쌀할 때 강력 추천! 82m 경주타워 전망대 + 솔거미술관 통창 뷰 + 실내 전시.<br>
+              <b>• 코스 C — 국립경주박물관 (차로 15분, 무료):</b> 신라 금관·에밀레종 관람. 경주IC 방면 길목이라 복귀 동선 최적!
+            </p>
+          </div>
+
+          <div class="tl-item">
+            <span class="tl-time">15:30 ~ 16:50</span>
+            <h4 class="tl-title">🏠 경주 출발 → 구미 옥계 안전 복귀</h4>
+            <p class="tl-desc">일요일 저녁 고속도로 정체가 시작되기 전 여유롭게 출발해 오후 5시 전후로 구미 집에 도착합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. 경주 추천 맛집 & 카페 (FOOD)
+         ========================================================= -->
+    <section class="cat-section active" data-section="food" id="sec-food">
+      <div class="section-header">
+        <h2 class="section-title">🍽️ 동선별 경주 가족 맛집 &amp; 대형 카페</h2>
+        <span class="status-pill selecting">저녁 참품한우와 조화로운 메뉴 엄선</span>
+      </div>
+
+      <h3 class="sub-h3">🏛️ 1일차 점심 — 황리단길 · 대릉원 권역 (택 1)</h3>
+      <div class="cards-grid-3">
+        <div class="info-card rank-1">
+          <div>
+            <span class="card-tag">1순위 추천 · 호불호 ZERO</span>
+            <h3>향화정 (황리단길)</h3>
+            <p>정갈한 한옥 분위기에서 즐기는 황리단길 대표 한식당.</p>
+            <ul>
+              <li><b>대표:</b> 꼬막무침 비빔밥, 경주 육회 비빔밥, 해물파전</li>
+              <li><b>팁:</b> 11:45 도착 후 매장 앞 키오스크 대기 등록!</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%ED%96%A5%ED%99%94%EC%A0%95" target="_blank" rel="noopener">🟢 네이버 지도</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div>
+            <span class="card-tag">원격 줄서기 가능</span>
+            <h3>취향가옥 (황리단길)</h3>
+            <p>부모님과 자녀 모두 만족하는 부드러운 한식 퓨전 메뉴.</p>
+            <ul>
+              <li><b>대표:</b> 압력솥 소갈비찜, 육전 밀면, 육회 물회</li>
+              <li><b>팁:</b> 캐치테이블 앱으로 이동 중 원격 웨이팅 가능!</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EC%B7%A8%ED%96%A5%EA%B0%80%EC%98%A5" target="_blank" rel="noopener">🟢 네이버 지도</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div>
+            <span class="card-tag">차분한 한옥 한상</span>
+            <h3>수경사 (황리단길)</h3>
+            <p>연못 조경과 고즈넉한 한옥에서 즐기는 깔끔한 한상 차림.</p>
+            <ul>
+              <li><b>대표:</b> 소불고기·연잎밥·통들깨면 한상 세트</li>
+              <li><b>팁:</b> 저녁 한우 전 부담 없는 건강한 점심으로 추천</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EC%88%98%EA%B2%BD%EC%82%AC" target="_blank" rel="noopener">🟢 네이버 지도</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-h3">🍲 2일차 아점 — 보문단지 · 불국사 권역 (유아르 펜션 차 8~10분)</h3>
+      <div class="cards-grid">
+        <div class="info-card highlight-amber">
+          <div>
+            <span class="card-tag">속 편한 아점 1순위</span>
+            <h3>맷돌순두부 / 조돌칼국수 보문점</h3>
+            <p>전날 한우 바베큐 후 다음 날 아침·점심으로 가장 만족도가 높은 국물 요리 투톱입니다.</p>
+            <ul>
+              <li><b>맷돌순두부:</b> 매일 새벽 국내산 콩으로 갈아낸 몽글몽글 순두부찌개 &amp; 하얀 순두부 (08:00 오픈)</li>
+              <li><b>조돌칼국수(조조칼국수):</b> 맑고 시원한 동죽 조개 칼국수 &amp; 바삭한 낙지파전</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EB%A7%B7%EB%8F%8C%EC%88%9C%EB%91%90%EB%B6%80" target="_blank" rel="noopener">🟢 맷돌순두부</a>
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EC%A1%B0%EB%8F%8C%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%B3%B4%EB%AC%B8%EC%A0%90" target="_blank" rel="noopener">🟢 조돌칼국수</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div>
+            <span class="card-tag">경주 명물 · 푸짐한 한식</span>
+            <h3>함양집 보불로점 / 정수가성</h3>
+            <p>경주다운 별미나 푸짐한 한정식 한상을 원할 때 추천하는 보문~불국사 길목 대표 맛집입니다.</p>
+            <ul>
+              <li><b>함양집 (보불로점):</b> 4대째 이어온 한우물회 &amp; 전통 비빔밥 (주말 테이블링 앱 원격 대기 필수)</li>
+              <li><b>정수가성:</b> 넓은 한옥 정원에서 즐기는 연잎 한정식·간장게장·석쇠불고기</li>
+            </ul>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%ED%95%A8%EC%96%91%EC%A7%91%20%EB%B3%B4%EB%B6%88%EB%A1%9C%EC%A0%90" target="_blank" rel="noopener">🟢 함양집 보불로점</a>
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EC%A0%95%EC%88%98%EA%B0%80%EC%84%B1" target="_blank" rel="noopener">🟢 정수가성</a>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="sub-h3">☕ 2일차 보문호수 대형 카페 (주차 편리)</h3>
+      <div class="cards-grid-3">
+        <div class="info-card rank-1">
+          <div>
+            <span class="card-tag">보문호수 랜드마크 뷰</span>
+            <h3>아덴 (ADEN)</h3>
+            <p>보문호수 바로 앞 한옥+모던 대형 베이커리 카페. 통창 너머 호수 전망이 압권입니다.</p>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EC%95%84%EB%8D%B4" target="_blank" rel="noopener">🟢 네이버 지도</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div>
+            <span class="card-tag">티라미수 맛집 · 포토존</span>
+            <h3>어마무시 (보문점)</h3>
+            <p>숲머리길 인근의 넓고 감각적인 대형 카페. 다양한 티라미수와 넓은 주차장이 장점입니다.</p>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EC%96%B4%EB%A7%88%EB%AC%B4%EC%8B%9C%20%EB%B3%B4%EB%AC%B8%EC%A0%90" target="_blank" rel="noopener">🟢 네이버 지도</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div>
+            <span class="card-tag">불국사 가는 길목</span>
+            <h3>브레스커피웍스</h3>
+            <p>보문단지와 불국사 사이에 위치해 자연 뷰를 보며 쉬다가 바로 불국사로 넘어가기 좋습니다.</p>
+          </div>
+          <div class="card-actions">
+            <a class="btn-link naver" href="https://map.naver.com/p/search/%EA%B2%BD%EC%A3%BC%20%EB%B8%8C%EB%A0%88%EC%8A%A4%EC%BB%A4%ED%94%BC%EC%9B%8D%EC%8A%A4" target="_blank" rel="noopener">🟢 네이버 지도</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. 체크리스트 (CHECKLIST)
+         ========================================================= -->
+    <section class="cat-section active" data-section="checklist" id="sec-checklist">
+      <div class="section-header">
+        <h2 class="section-title">☑️ 경주 1박 2일 준비 &amp; 바베큐 장보기 체크리스트</h2>
+        <span class="status-pill confirmed">터치 시 자동 저장됩니다</span>
+      </div>
+
+      <div class="alert alert-blue" style="margin-top:0;margin-bottom:14px;">
+        <b>💡 체크리스트 팁:</b> 아래 항목을 터치하면 현재 브라우저에 자동 저장됩니다. 금요일 저녁 짐 쌀 때와 토요일 아침 출발 전 한 번씩 확인해 보세요!
+      </div>
+
+      <div class="check-group-title">🥩 1. 참품한우 바베큐 &amp; 장보기 필수품</div>
+      <div class="check-grid" id="bbq-list"></div>
+
+      <div class="check-group-title">🏊 2. 유아르 풀빌라(온수풀) &amp; 11월 말 경주 여행 준비물</div>
+      <div class="check-grid" id="trip-list"></div>
+    </section>
+
+  </main>
+
+  <!-- MOBILE BOTTOM QUICK NAVIGATION -->
+  <nav class="bottom-nav" aria-label="모바일 하단 빠른 메뉴">
+    <button class="b-btn active" data-cat="all"><span class="icon">📑</span><span>전체</span></button>
+    <button class="b-btn" data-cat="drive"><span class="icon">🚗</span><span>이동·한우</span></button>
+    <button class="b-btn" data-cat="pension"><span class="icon">🏡</span><span>유아르</span></button>
+    <button class="b-btn" data-cat="map"><span class="icon">🗺️</span><span>동선도</span></button>
+    <button class="b-btn" data-cat="itinerary"><span class="icon">🗓️</span><span>일정</span></button>
+    <button class="b-btn" data-cat="food"><span class="icon">🍽️</span><span>맛집</span></button>
+    <button class="b-btn" data-cat="checklist"><span class="icon">☑️</span><span>체크</span></button>
+  </nav>
+
+  <footer>
+    2026 경주 가족 힐링 여행 가이드 (11.28~11.29) · 구미 옥계 → 참품한우 → 경주 유아르 풀빌라 · 즐겁고 따뜻한 가족 여행 되세요!
+  </footer>
+
+  <script>
+    // 1. D-Day Calculation (Target: 2026-11-28)
+    (function() {
+      const target = new Date('2026-11-28T00:00:00+09:00');
+      const now = new Date();
+      const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const diff = Math.ceil((target - today) / (1000 * 60 * 60 * 24));
+      const badge = document.getElementById('dday-badge');
+      if (diff > 0) {
+        badge.textContent = `🍁 11.28(토) 경주 출발 · D-${diff}`;
+      } else if (diff === 0) {
+        badge.textContent = `🎉 오늘 경주 출발! (1일차 · 유아르 펜션)`;
+      } else if (diff === -1) {
+        badge.textContent = `🌊 경주 2일차! 보문호수 & 불국사`;
+      } else {
+        badge.textContent = `🍁 2026.11.28~11.29 경주 가족여행`;
+      }
+    })();
+
+    // 2. Category Filtering (Top Bar & Mobile Bottom Bar Sync)
+    const catButtons = document.querySelectorAll('[data-cat]');
+    const catSections = document.querySelectorAll('.cat-section');
+
+    function selectCategory(cat) {
+      catButtons.forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.cat === cat);
+      });
+      catSections.forEach(sec => {
+        if (cat === 'all') {
+          sec.classList.add('active');
+        } else {
+          sec.classList.toggle('active', sec.dataset.section === cat);
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    catButtons.forEach(btn => {
+      btn.addEventListener('click', () => selectCategory(btn.dataset.cat));
+    });
+
+    // 3. Day Tabs Switching
+    const dayTabs = document.querySelectorAll('.day-tab');
+    const dayPanels = document.querySelectorAll('.day-panel');
+    dayTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        dayTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const target = tab.dataset.day;
+        if (target === 'all') {
+          dayPanels.forEach(p => p.classList.add('active'));
+        } else {
+          dayPanels.forEach(p => {
+            p.classList.toggle('active', p.id === `panel-${target}`);
+          });
+        }
+      });
+    });
+
+    // 4. Interactive Map Node Click
+    const spotData = {
+      gumi: {
+        title: '🏠 구미 옥계 출발 (11.28 토 09:30)',
+        desc: '아이스박스(아이스팩 2~3개)와 수영복을 챙겨 칠곡 가산 참품한우로 출발! 약 18분 소요됩니다.',
+        query: '구미 옥계동'
+      },
+      hanwoo: {
+        title: '🥩 참품한우 본사 판매장 (칠곡군 가산면 경북대로 1701-3)',
+        desc: '매일 09:00~21:00 영업 (054-971-6633). 구이용 한우(꽃등심·살치살·안심 등) 픽업 후 바로 인근 가산IC로 고속도로 진입!',
+        query: '참품한우 가산'
+      },
+      hwangnidan: {
+        title: '🏛️ 황리단길 & 대릉원 (1일차 11:45~14:20)',
+        desc: '서라벌문화회관/대릉원 공영주차장 주차 → 점심(향화정·취향가옥·수경사) → 대릉원 산책 & 황남빵·커피 테이크아웃!',
+        query: '경주 황리단길'
+      },
+      donggung: {
+        title: '🌙 동궁과 월지(안압지) · 국립경주박물관 (선택 코스)',
+        desc: '1일차 저녁 식사 후 야경 드라이브(22:00까지 조명) 또는 2일차 오후 무료 실내 관람 코스로 추천!',
+        query: '경주 동궁과 월지'
+      },
+      mart: {
+        title: '🛒 천북농협 하나로마트 (유아르 펜션 차로 6분)',
+        desc: '14:30 경유 추천! 쌈채소, 버섯, 마늘, 쌈장, 햇반, 라면, 음료, 과일 등 바베큐 부재료를 신선하게 구입하세요.',
+        query: '천북농협 하나로마트'
+      },
+      uuar: {
+        title: '🏡 경주 유아르 풀빌라 (천북면 목실길 27-61 · 15:00 입실 / 11:00 퇴실)',
+        desc: '객실 앞 단독 주차 · 5~6m 대형 실내 온수풀 · 프라이빗 실내 개별 바베큐장! 15:00 정각 입실해 풀빌라 힐링 & 참품한우 만찬!',
+        query: '경주 유아르 풀빌라'
+      },
+      bomun: {
+        title: '☕ 보문호수 & 보문단지 맛집·카페 (2일차 11:10~13:40)',
+        desc: '퇴실 후 차로 8분! 아점(맷돌순두부·조돌칼국수·함양집) → 호수뷰 대형 카페(아덴·어마무시) & 보문호수 수변 산책!',
+        query: '경주 아덴 카페'
+      },
+      bulguksa: {
+        title: '🍁 불국사 또는 경주엑스포대공원 (2일차 13:50~15:20)',
+        desc: '맑으면 불국사 늦가을 산책, 쌀쌀하면 경주엑스포대공원(경주타워 전망대 + 솔거미술관) 관람 후 15:30 구미로 출발!',
+        query: '경주 불국사'
+      }
+    };
+
+    const spotInfoText = document.getElementById('spot-info-text');
+    const spotInfoLink = document.getElementById('spot-info-link');
+    document.querySelectorAll('.map-node').forEach(node => {
+      node.addEventListener('click', () => {
+        const key = node.dataset.spot;
+        const info = spotData[key];
+        if (info && spotInfoText && spotInfoLink) {
+          spotInfoText.innerHTML = `<strong style="color:#0f172a;font-size:14.5px;">${info.title}</strong><br><span style="color:#334155;">${info.desc}</span>`;
+          spotInfoLink.href = `https://map.naver.com/p/search/${encodeURIComponent(info.query)}`;
+        }
+      });
+    });
+
+    // 5. Interactive Checklists with localStorage
+    const bbqItems = [
+      ['bbq-box', '🧊 하드 아이스박스 & 꽝꽝 얼린 아이스팩 2~3개 (참품한우 5시간 신선 보관용)', false],
+      ['bbq-meat', '🥩 참품한우 판매장 구매 (구이용 꽃등심·살치살·안심·채끝 + 찌개용 국거리)', false],
+      ['bbq-veggie', '🥬 쌈채소·버섯·마늘·청양고추·양파 (경주 천북 하나로마트에서 신선하게 구매)', false],
+      ['bbq-sauce', '🧂 굵은소금/허브솔트, 와사비, 쌈장, 참기름, 집 김치', false],
+      ['bbq-side', '🍜 햇반, 라면/된장찌개 재료, 생수, 음료수, 주류(와인/맥주 등)', false],
+      ['bbq-morning', '🥐 2일차 간단한 모닝 요깃거리 (과일·우유·빵·황남빵 등)', false]
+    ];
+
+    const tripItems = [
+      ['trip-confirm', '📞 입실 전날 유아르 펜션 확인 (온수풀 온도/추가 여부, 실내 바베큐 그릴 신청)', false],
+      ['trip-swim', '🏊 가족 전원 수영복 / 래쉬가드 / 수경 / 방수팩 / 여벌 수건', false],
+      ['trip-clothes', '🧥 11월 말 경주 야외 산책용 따뜻한 외투(패딩/코트), 목도리, 편한 운동화', false],
+      ['trip-pajama', '👕 실내 잠옷 & 개인 세면도구(칫솔·치약·스킨케어)', false],
+      ['trip-charger', '🔋 휴대폰 충전기, 보조배터리, 차량용 충전 케이블', false],
+      ['trip-meds', '💊 소화제, 두통약, 밴드, 멀미약 등 가족 기본 상비약', false]
+    ];
+
+    const STORAGE_KEY = 'kyeongju2026_uuar_checks_v1';
+    let savedChecks = {};
+    try {
+      savedChecks = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (e) {}
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(savedChecks));
+      } catch (e) {}
+    }
+
+    function renderChecklist(containerId, items) {
+      const el = document.getElementById(containerId);
+      if (!el) return;
+      el.innerHTML = items.map(([id, text]) => {
+        const isChecked = !!savedChecks[id];
+        return `
+          <label class="check-item ${isChecked ? 'checked' : ''}">
+            <input type="checkbox" data-id="${id}" ${isChecked ? 'checked' : ''}>
+            <span>${text}</span>
+          </label>
+        `;
+      }).join('');
+
+      el.querySelectorAll('input[type="checkbox"]').forEach(input => {
+        input.addEventListener('change', (e) => {
+          const id = e.target.dataset.id;
+          savedChecks[id] = e.target.checked;
+          e.target.closest('.check-item').classList.toggle('checked', e.target.checked);
+          saveState();
+        });
+      });
+    }
+
+    renderChecklist('bbq-list', bbqItems);
+    renderChecklist('trip-list', tripItems);
+  </script>
+</body>
+</html>
