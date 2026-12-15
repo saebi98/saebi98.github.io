@@ -390,6 +390,10 @@
       border-left-color: #b64b3a;
       background: #fff5f2;
     }
+    .school-csat.met {
+      border-left-color: #188160;
+      background: #eef8f4;
+    }
     .csat-head {
       display: flex;
       align-items: center;
@@ -412,6 +416,53 @@
       color: #9e3424;
       background: #fff;
     }
+    .school-csat.met .csat-badge {
+      border-color: #5db296;
+      color: #0d6b55;
+      background: #fff;
+    }
+    .csat-result {
+      margin: 6px 0 0;
+      color: #0d6b55;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.45;
+    }
+    .csat-board {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+    .csat-card {
+      padding: 14px 12px;
+      border-right: 1px solid var(--line);
+      text-align: center;
+      background: #fff;
+    }
+    .csat-card:last-child { border-right: 0; }
+    .csat-card.top-grade { background: #f2faf7; }
+    .csat-subj { font-size: 12px; font-weight: 800; color: var(--muted); }
+    .csat-opt { font-size: 11px; color: var(--muted); margin-top: 2px; min-height: 17px; }
+    .csat-grade { font-size: 24px; font-weight: 900; margin: 6px 0 4px; color: var(--ink); }
+    .csat-card.top-grade .csat-grade { color: #0d6b55; }
+    .csat-submeta { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .csat-check-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .csat-check-item {
+      padding: 11px 13px;
+      border: 1px solid #b5dfd0;
+      border-left: 4px solid #188160;
+      border-radius: 6px;
+      background: #f2faf7;
+      font-size: 12.5px;
+    }
+    .csat-check-item strong { display: block; color: #0d6b55; font-size: 13.5px; margin-bottom: 3px; }
+    .csat-check-item span { color: #334155; }
     .csat-condition {
       margin: 7px 0 0;
       color: var(--ink);
@@ -636,6 +687,9 @@
       .deadline-item:last-child { grid-column: 1 / -1; }
       .competition-row { grid-template-columns: 90px minmax(220px, 1fr) 70px 84px 102px 88px; }
       .score-row { grid-template-columns: 90px minmax(220px, 1fr) 130px 140px; }
+      .csat-board { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .csat-card { border-bottom: 1px solid var(--line); }
+      .csat-check-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .school-block { grid-template-columns: 190px 1fr; }
       .school-content { grid-template-columns: 1fr; }
     }
@@ -698,6 +752,8 @@
       .score-number.score-points { grid-row: 1; }
       .score-number.score-grade { grid-column: 1 / -1; grid-row: 3; margin-top: 4px; text-align: left; color: #35506c; }
       .score-mobile-label { display: inline; margin-right: 6px; color: var(--muted); font-size: 12px; font-weight: 700; }
+      .csat-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .csat-check-grid { grid-template-columns: 1fr; }
       #timeline { min-width: 980px; }
       .chart-note { font-size: 13px; }
       .group-title { display: block; }
@@ -766,26 +822,27 @@
       <div class="mast-meta">
         <a href="index.html" style="display:inline-flex;align-items:center;gap:5px;padding:6px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:6px;background:var(--soft);color:var(--ink);font-size:13px;font-weight:700;text-decoration:none;">🏠 메인으로</a><br>
         진행 현황 업데이트
-        <strong>2026. 12. 06.</strong>
+        <strong>2026. 12. 16.</strong>
       </div>
     </header>
 
     <section class="decision-band confirmed" aria-labelledby="decision-title">
-      <h2 id="decision-title">현재 결과 및 향후 남은 절차 (2026. 12. 06. 기준)</h2>
+      <h2 id="decision-title">현재 결과 및 향후 남은 절차 (2026. 12. 16. 기준)</h2>
       <ul>
-        <li><strong>최초합격·등록 완료 (1곳)</strong>: <strong>KAIST</strong> Early Admission 학교장추천전형 최종 합격 및 등록을 완료했습니다. (남은 절차: <strong>2027.1.15</strong>까지 최종합격자 추가서류 제출)</li>
-        <li><strong>면접 완료 · 최종 발표 대기 (2곳)</strong>: <strong>서울대</strong>(첨단융합학부)·<strong>연세대</strong>(기계공학부) 1차 합격 후 면접 응시를 모두 완료했습니다. (<strong>12.18(금) 최종 합격자 발표 대기</strong>)</li>
-        <li><strong>서류·교과 최종 발표 대기 (6곳)</strong>: <strong>POSTECH · 고려대 · 성균관대 · 한양대 · UNIST · DGIST</strong> 모두 <strong>12.18(금) 최종 합격자 발표</strong>를 기다리고 있습니다.</li>
+        <li><strong>최초합격 (3곳 · 과기원 3관왕 🎉)</strong>: <strong>KAIST</strong>(학교장추천전형 · 등록 완료, 2027.1.15 추가서류) · <strong>UNIST</strong>(수시 일반전형 이공계열 · 최초합격) · <strong>DGIST</strong>(수시 학교장추천전형 반도체공학과 · 최초합격)</li>
+        <li><strong>2027 수능 성적 확정 · 최저 전원 충족</strong>: 한국사 1 · 수학(미적분) 1 · 영어 1 · 지구과학Ⅰ 2 · 생명과학Ⅰ 3 → 수능최저 적용 4개교(<strong>연세대·고려대·성균관대·한양대</strong>) <strong>모두 충족 완료</strong>!</li>
+        <li><strong>면접 완료 · 최종 발표 대기 (2곳)</strong>: <strong>서울대</strong>(첨단융합학부)·<strong>연세대</strong>(기계공학부 · 최저 충족) 1차 합격 및 면접 완료 (<strong>12.18(금) 최종 합격자 발표 대기</strong>)</li>
+        <li><strong>서류·교과 최종 발표 대기 (4곳)</strong>: <strong>POSTECH · 고려대(최저 충족) · 성균관대(최저 충족) · 한양대(최저 충족)</strong> 모두 <strong>12.18(금) 최종 합격자 발표</strong>를 기다리고 있습니다.</li>
         <li><strong>전형 종료 (1곳)</strong>: <strong>GIST</strong>(반도체공학과)는 1차 합격 후 면접 불참으로 전형이 종료되었습니다.</li>
-        <li><strong>향후 남은 주요 일정</strong>: <strong>12.18(금) 최종 합격자 발표(8곳)</strong> → <strong>12.21(월)~12.23(수) 합격자 문서등록</strong> → <strong>12.23(수) 21:00(고려대)~12.30(수) 충원 발표·등록</strong> → <strong>2027.1.15(금) KAIST 추가서류</strong> → <strong>2027.2월 등록금 납부·원본서류 제출</strong></li>
+        <li><strong>향후 남은 주요 일정</strong>: <strong>12.18(금) 최종 합격자 발표(6곳)</strong> → <strong>12.21(월)~12.23(수) 합격자 문서등록</strong> → <strong>12.23(수) 21:00(고려대)~12.30(수) 충원 발표·등록</strong> → <strong>2027.1.15(금) KAIST 추가서류</strong> → <strong>2027.2월 등록금 납부·원본서류 제출</strong></li>
       </ul>
     </section>
 
     <section class="summary-strip" aria-label="지원 현황 요약">
       <div class="stat"><span class="stat-label">전체 지원</span><strong>10장</strong></div>
-      <div class="stat"><span class="stat-label">최초합격·등록 완료</span><strong class="result">KAIST (1곳)</strong></div>
-      <div class="stat"><span class="stat-label">면접 완료 · 최종 대기</span><strong class="general">서울대 · 연세대 (2곳)</strong></div>
-      <div class="stat"><span class="stat-label">최종 발표 대기</span><strong class="science">총 8곳 (12.18 발표)</strong></div>
+      <div class="stat"><span class="stat-label">최초합격 (3곳)</span><strong class="result">KAIST · UNIST · DGIST</strong></div>
+      <div class="stat"><span class="stat-label">수능최저 적용 4곳</span><strong class="general">전원 충족 (4/4)</strong></div>
+      <div class="stat"><span class="stat-label">12.18 최종 발표 대기</span><strong class="science">6곳 (일반대)</strong></div>
     </section>
 
     <div class="toolbar-wrap">
@@ -819,6 +876,30 @@
         </div>
         <div id="competitionOverview" class="competition-overview"></div>
         <p class="competition-note">2026.9.11 확인. 진학어플라이·유웨이어플라이 최종 경쟁률과 대학 입학처 공식 최종 자료를 기준으로 열 곳 모두 확인했습니다.</p>
+      </section>
+
+      <section class="band" aria-labelledby="csat-title">
+        <div class="section-head">
+          <div>
+            <h2 id="csat-title">2027학년도 수능 성적 및 수능최저 충족 현황</h2>
+            <p>2026.12.11 한국교육과정평가원 성적통지표 기준 · 수능최저 적용 4개 대학 모두 충족</p>
+          </div>
+        </div>
+        <div class="csat-board">
+          <div class="csat-card top-grade"><div class="csat-subj">한국사</div><div class="csat-opt">필수</div><div class="csat-grade">1등급</div><div class="csat-submeta">절대평가</div></div>
+          <div class="csat-card"><div class="csat-subj">국어</div><div class="csat-opt">화법과 작문</div><div class="csat-grade">9등급</div><div class="csat-submeta">표점 51 · 백분위 0</div></div>
+          <div class="csat-card top-grade"><div class="csat-subj">수학</div><div class="csat-opt">미적분</div><div class="csat-grade">1등급</div><div class="csat-submeta">표점 130 · 백분위 98</div></div>
+          <div class="csat-card top-grade"><div class="csat-subj">영어</div><div class="csat-opt">절대평가</div><div class="csat-grade">1등급</div><div class="csat-submeta">절대평가</div></div>
+          <div class="csat-card"><div class="csat-subj">탐구 1</div><div class="csat-opt">생명과학Ⅰ</div><div class="csat-grade">3등급</div><div class="csat-submeta">표점 60 · 백분위 80</div></div>
+          <div class="csat-card top-grade"><div class="csat-subj">탐구 2</div><div class="csat-opt">지구과학Ⅰ</div><div class="csat-grade">2등급</div><div class="csat-submeta">표점 63 · 백분위 91</div></div>
+          <div class="csat-card"><div class="csat-subj">제2외국어</div><div class="csat-opt">아랍어Ⅰ</div><div class="csat-grade">9등급</div><div class="csat-submeta">절대평가</div></div>
+        </div>
+        <div class="csat-check-grid">
+          <div class="csat-check-item"><strong>연세대 · ✅ 충족 (합 3 ≤ 5)</strong><span>수학(미적분) 1 + 지구과학Ⅰ 2 = 3 · 영어 1 · 한국사 1</span></div>
+          <div class="csat-check-item"><strong>고려대 · ✅ 충족 (합 4 ≤ 7)</strong><span>수학 1 + 영어 1 + 지구과학Ⅰ(상위 1과목) 2 = 4 · 한국사 1</span></div>
+          <div class="csat-check-item"><strong>성균관대 · ✅ 충족 (합 4 ≤ 6)</strong><span>수학 1 + 영어 1 + 지구과학Ⅰ(과탐 상위 1) 2 = 4 · 필수영역 응시 완료</span></div>
+          <div class="csat-check-item"><strong>한양대 · ✅ 충족 (합 4 ≤ 7)</strong><span>수학 1 + 영어 1 + 지구과학Ⅰ(상위 1과목) 2 = 4 · 필수영역 응시 완료</span></div>
+        </div>
       </section>
 
       <section class="band" aria-labelledby="score-title">
@@ -861,7 +942,7 @@
     </main>
 
     <footer>
-      <p><strong>기준 자료:</strong> 각 대학 2027학년도 수시 모집요강, 진학어플라이·유웨이어플라이 최종 경쟁률, 1단계 합격자 안내문 및 현재 전형 결과(2026.12.06 기준).</p>
+      <p><strong>기준 자료:</strong> 각 대학 2027학년도 수시 모집요강, 진학어플라이·유웨이어플라이 최종 경쟁률, 2027 수능 성적통지표(2026.12.11) 및 현재 전형 결과(2026.12.16 기준 · UNIST·DGIST 최초합격 반영).</p>
       <p>수능최저 적용 여부와 조건은 지원한 모집단위·전형 기준입니다.</p>
       <p>최종 합격 발표 및 문서등록·등록금 납부 전 반드시 각 대학 입학처 홈페이지의 공식 공지사항과 마감 시각을 다시 확인하세요.</p>
     </footer>
@@ -896,9 +977,9 @@
       {
         id: "yonsei", school: "연세대", group: "general", program: "학생부종합 활동우수형 · 기계공학부",
         source: "https://admission.yonsei.ac.kr/seoul/",
-        status: { kind: "waiting", label: "면접 완료 · 최종 대기 (12.18)" },
-        alert: "1차 합격 후 11.22(일) 활동우수형 자연계열 면접을 완료했습니다. 12.18(금) 18:00 최종 합격자 발표를 기다리고 있습니다.",
-        csat: { required: true, condition: "수학 포함 2개 등급 합 5 이내", detail: "국어·수학·과탐 중 2개(수학 필수) · 영어 3등급 이내 · 한국사 4등급 이내 · 수학은 미적분/기하, 탐구는 과탐 개별 과목 등급 반영" },
+        status: { kind: "waiting", label: "면접 완료 · 최저 충족 (12.18)" },
+        alert: "1차 합격 및 11.22(일) 면접을 완료했고, 2027 수능최저도 충족(합 3 ≤ 5)했습니다. 12.18(금) 18:00 최종 합격자 발표를 기다리고 있습니다.",
+        csat: { required: true, met: true, condition: "수학 포함 2개 등급 합 5 이내", result: "✅ 충족 (합 3 ≤ 5) · 수학(미적분) 1 + 지구과학Ⅰ 2 · 영어 1 · 한국사 1", detail: "국어·수학·과탐 중 2개(수학 필수) · 영어 3등급 이내 · 한국사 4등급 이내 · 수학은 미적분/기하, 탐구는 과탐 개별 과목 등급 반영" },
         competition: { seats: "23", applicants: "272", ratio: "11.83 : 1", label: "진학 최종", url: "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11080811.html" },
         academic: { score: "97.2364", grade: "1.29" },
         events: [
@@ -935,8 +1016,8 @@
       {
         id: "korea", school: "고려대", group: "general", program: "학생부교과 학교추천전형 · 기계공학부",
         source: "https://oku.korea.ac.kr/",
-        status: { kind: "waiting", label: "최종 발표 대기 (12.18)" },
-        csat: { required: true, condition: "국어·수학·영어·탐구 중 3개 합 7 이내", detail: "한국사 4등급 이내 · 탐구는 사회탐구/과학탐구 중 상위 1과목 반영" },
+        status: { kind: "waiting", label: "최저 충족 · 발표 대기 (12.18)" },
+        csat: { required: true, met: true, condition: "국어·수학·영어·탐구 중 3개 합 7 이내", result: "✅ 충족 (합 4 ≤ 7) · 수학 1 + 영어 1 + 지구과학Ⅰ 2 · 한국사 1", detail: "한국사 4등급 이내 · 탐구는 사회탐구/과학탐구 중 상위 1과목 반영" },
         competition: { seats: "21", applicants: "139", ratio: "6.62 : 1", label: "유웨이 최종", url: "https://ratio.uwayapply.com/Sl5KOGB9YTlKZiUmOiZKN2ZUZg==" },
         academic: { score: "88.8902", grade: "1.31" },
         events: [
@@ -957,8 +1038,8 @@
       {
         id: "skku", school: "성균관대", group: "general", program: "학생부종합 융합인재 · 지능형소프트웨어학과 (5명)",
         source: "https://admission.skku.edu/",
-        status: { kind: "waiting", label: "최종 발표 대기 (12.18)" },
-        csat: { required: true, condition: "국어·수학·영어·탐구 중 3개 합 6 이내", detail: "탐구 2과목 평균 · 과탐 1과목 이상 응시 시 탐구 평균과 과탐 상위 1과목 중 우수 등급 반영 · 제2외국어/한문으로 탐구 1과목 대체 가능 · 국어·수학·영어·탐구 2과목·한국사 필수 응시" },
+        status: { kind: "waiting", label: "최저 충족 · 발표 대기 (12.18)" },
+        csat: { required: true, met: true, condition: "국어·수학·영어·탐구 중 3개 합 6 이내", result: "✅ 충족 (합 4 ≤ 6) · 수학 1 + 영어 1 + 지구과학Ⅰ(과탐 상위 1) 2 · 필수영역 응시 완료", detail: "탐구 2과목 평균 · 과탐 1과목 이상 응시 시 탐구 평균과 과탐 상위 1과목 중 우수 등급 반영 · 제2외국어/한문으로 탐구 1과목 대체 가능 · 국어·수학·영어·탐구 2과목·한국사 필수 응시" },
         competition: { seats: "5", applicants: "125", ratio: "25.00 : 1", label: "진학 최종", url: "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio10920591.html" },
         academic: { score: "788.72", grade: "1.40" },
         events: [
@@ -977,8 +1058,8 @@
       {
         id: "hanyang", school: "한양대", group: "general", program: "학생부교과 추천형 · 기계공학부",
         source: "https://go.hanyang.ac.kr/",
-        status: { kind: "waiting", label: "최종 발표 대기 (12.18)" },
-        csat: { required: true, condition: "국어·수학·영어·탐구 중 3개 합 7 이내", detail: "탐구는 상위 1과목 반영 · 국어·수학·영어·탐구 2과목·한국사 필수 응시" },
+        status: { kind: "waiting", label: "최저 충족 · 발표 대기 (12.18)" },
+        csat: { required: true, met: true, condition: "국어·수학·영어·탐구 중 3개 합 7 이내", result: "✅ 충족 (합 4 ≤ 7) · 수학 1 + 영어 1 + 지구과학Ⅰ(상위 1) 2 · 필수영역 응시 완료", detail: "탐구는 상위 1과목 반영 · 국어·수학·영어·탐구 2과목·한국사 필수 응시" },
         competition: { seats: "17", applicants: "160", ratio: "9.41 : 1", label: "진학 최종", url: "https://addon.jinhakapply.com/RatioV1/RatioH/Ratio11640591.html" },
         academic: { score: "889.435", grade: "1.29" },
         events: [
@@ -1012,20 +1093,21 @@
       {
         id: "unist", school: "UNIST", group: "science", program: "수시 일반전형 · 이공계열(무학과)",
         source: "https://adm-u.unist.ac.kr/",
-        status: { kind: "waiting", label: "최종 발표 대기 (12.18)" },
+        status: { kind: "registered", label: "최초합격 (일반전형)" },
+        alert: "🎉 2027학년도 수시 일반전형(이공계열)에 최초합격했습니다! 12.18(금) 타 대학 발표까지 확인 후 최종 진학 대학을 결정하세요. (문서등록: 12.21~12.23 16:00)",
         csat: { required: false, condition: "수능최저 미적용", detail: "수시 일반전형 · 이공계열(무학과) 기준" },
         competition: { seats: "355", applicants: "8,219", ratio: "23.15 : 1", label: "유웨이 최종", url: "https://ratio.uwayapply.com/Sl5KMCYlVzpKXiUmOiZKN2ZUZg==" },
         events: [
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금)까지", highlight: true },
-          { kind: "register", title: "합격자 문서등록", start: "2026-12-21T00:00", end: "2026-12-23T16:00", date: "12.21(월) ~ 12.23(수) 16:00" },
-          { kind: "extra", title: "충원 합격 통보", start: "2026-12-24T00:00", end: "2026-12-29T18:00", date: "12.24(목) ~ 12.29(화) 18:00" },
-          { kind: "extra", title: "충원 합격자 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.30(수) 16:00까지" }
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-11T00:00", end: "2026-12-11T23:59", date: "12.11(금) 확인 완료", done: true, badge: { kind: "pass", text: "최초합격" } },
+          { kind: "register", title: "합격자 문서등록", start: "2026-12-21T00:00", end: "2026-12-23T16:00", date: "12.21(월) ~ 12.23(수) 16:00", highlight: true },
+          { kind: "extra", title: "충원 합격 통보", start: "2026-12-24T00:00", end: "2026-12-29T18:00", date: "12.24(목) ~ 12.29(화) 18:00", inactive: true },
+          { kind: "extra", title: "충원 합격자 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.30(수) 16:00까지", inactive: true }
         ],
         docs: [
-          { name: "최종 합격 여부 확인", method: "UNIST 입학처 홈페이지 조회", deadline: "12.18까지" },
-          { name: "합격자 문서등록", method: "합격 시 온라인 문서등록", deadline: "12.23 16:00" }
+          { name: "최종 합격 여부 확인", method: "UNIST 입학처 홈페이지 조회 (최초합격 확인 완료)", deadline: "확인 완료", defaultDone: true },
+          { name: "합격자 문서등록 (최종 진학 선택 시)", method: "온라인 문서등록 (KAIST 기등록 상태 고려하여 결정)", deadline: "12.23 16:00", optional: true }
         ],
-        note: "서류평가 전형으로 12.18(금) 최종 합격자 발표를 기다리고 있습니다."
+        note: "수시 일반전형(이공계열) 최초합격! KAIST 등록 완료 상태이므로 타 대학 최종 발표 결과까지 확인 후 진학 여부를 결정하세요."
       },
       {
         id: "gist", school: "GIST", group: "science", program: "수시 일반전형 · 반도체공학과",
@@ -1041,19 +1123,20 @@
       {
         id: "dgist", school: "DGIST", group: "science", program: "수시 학교장추천전형 · 반도체공학과 (12명)",
         source: "https://www.dgist.ac.kr/adm/",
-        status: { kind: "waiting", label: "최종 발표 대기 (12.18)" },
+        status: { kind: "registered", label: "최초합격 (학교장추천)" },
+        alert: "🎉 2027학년도 수시 학교장추천전형(반도체공학과)에 최초합격했습니다! 12.18(금) 일반대학 6곳 발표까지 확인 후 최종 진학 대학을 결정하세요. (등록: 12.21 09:00 ~ 12.23 16:00)",
         csat: { required: false, condition: "수능최저 미적용", detail: "수시 학교장추천전형 · 반도체공학과 기준" },
         competition: { seats: "12", applicants: "107", ratio: "8.92 : 1", label: "유웨이 최종", url: "https://ratio.uwayapply.com/Sl5KMCYlclZKXiUmOiZKN2ZUZg==" },
         events: [
-          { kind: "result", title: "최종 합격자 발표", start: "2026-12-18T00:00", end: "2026-12-18T23:59", date: "12.18(금)", highlight: true },
-          { kind: "register", title: "합격자 등록", start: "2026-12-21T09:00", end: "2026-12-23T16:00", date: "12.21(월) 09:00 ~ 12.23(수) 16:00" },
-          { kind: "extra", title: "충원 발표 및 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.24(목) ~ 12.30(수) 16:00" }
+          { kind: "result", title: "최종 합격자 발표", start: "2026-12-16T00:00", end: "2026-12-16T23:59", date: "12.16(수) 확인 완료", done: true, badge: { kind: "pass", text: "최초합격" } },
+          { kind: "register", title: "합격자 등록", start: "2026-12-21T09:00", end: "2026-12-23T16:00", date: "12.21(월) 09:00 ~ 12.23(수) 16:00", highlight: true },
+          { kind: "extra", title: "충원 발표 및 등록", start: "2026-12-24T00:00", end: "2026-12-30T16:00", date: "12.24(목) ~ 12.30(수) 16:00", inactive: true }
         ],
         docs: [
-          { name: "최종 합격 여부 확인", method: "DGIST 입학처 홈페이지 조회", deadline: "12.18" },
-          { name: "합격자 등록", method: "합격 시 온라인 등록", deadline: "12.23 16:00" }
+          { name: "최종 합격 여부 확인", method: "DGIST 입학처 홈페이지 조회 (최초합격 확인 완료)", deadline: "확인 완료", defaultDone: true },
+          { name: "합격자 등록 (최종 진학 선택 시)", method: "온라인 등록 (KAIST 기등록 상태 고려하여 결정)", deadline: "12.23 16:00", optional: true }
         ],
-        note: "서류평가 100% 전형으로 12.18(금) 최종 합격자 발표를 기다리고 있습니다."
+        note: "수시 학교장추천전형(반도체공학과) 최초합격! KAIST 등록 완료 · UNIST 최초합 상태이므로 12.18(금) 일반대학 6곳 발표까지 확인 후 최종 진학 대학을 결정하세요."
       }
     ];
 
@@ -1180,12 +1263,13 @@
                 환산점수 <strong>${escapeHtml(s.academic.score)}</strong><br>
                 환산교과등급 <strong>${escapeHtml(s.academic.grade)}</strong>
               </div>` : ""}
-              <div class="school-csat${s.csat.required ? " required" : ""}">
+              <div class="school-csat${s.csat.met ? " met" : s.csat.required ? " required" : ""}">
                 <div class="csat-head">
                   <span class="csat-title">수능최저</span>
-                  <span class="csat-badge">${s.csat.required ? "적용" : "미적용"}</span>
+                  <span class="csat-badge">${s.csat.met ? "충족" : s.csat.required ? "적용" : "미적용"}</span>
                 </div>
                 <p class="csat-condition">${escapeHtml(s.csat.condition)}</p>
+                ${s.csat.result ? `<p class="csat-result">${escapeHtml(s.csat.result)}</p>` : ""}
                 <p class="csat-detail">${escapeHtml(s.csat.detail)}</p>
               </div>
               <a class="source-link" href="${s.source}" target="_blank" rel="noopener">공식 입학처 확인</a>
