@@ -219,6 +219,9 @@
       grid-template-columns: repeat(3, 1fr);
       gap: 16px;
     }
+    .cards-grid.two-col {
+      grid-template-columns: repeat(2, 1fr);
+    }
     .page-card {
       background: var(--card);
       border: 1px solid var(--line);
@@ -354,7 +357,7 @@
 <header class="hero">
   <div class="hero-inner">
     <div class="hero-top">
-      <span class="today-badge">기준일: 2026. 12. 16. (수)</span>
+      <span class="today-badge">기준일: 2026. 12. 17. (목)</span>
       <span class="hero-sub-badge">saebi98.github.io · 가족 포털</span>
     </div>
     <h1>🏠 2026~2027 가족 일정 &amp; 여행 메인</h1>
@@ -365,25 +368,25 @@
 <main>
   <!-- 지금 바로 확인할 일정 -->
   <section class="quick-strip" aria-label="가까운 핵심 일정">
-    <a class="quick-card amber" href="vacation.html">
-      <span class="quick-date">오늘 발표 · 12.16(수)~18(금)</span>
-      <span class="quick-title">🎒 비평준화 일반고 합격 발표</span>
-      <span class="quick-desc">합격자 발표(오늘) 및 합격자 등록(12.16~18)</span>
+    <a class="quick-card purple" href="snu.html">
+      <span class="quick-date">🎉 최종합격 · 12.21~23 문서등록</span>
+      <span class="quick-title">🎓 서울대 첨단융합학부 합격!</span>
+      <span class="quick-desc">온라인 문서등록·합격증 출력 · 특별시험·기숙사 일정</span>
+    </a>
+    <a class="quick-card amber" href="univ2027.html">
+      <span class="quick-date">내일 발표 · 12.18(금)</span>
+      <span class="quick-title">🏫 수시 3개교 발표 (연세·포스텍·한양)</span>
+      <span class="quick-desc">서울대·KAIST·UNIST·DGIST 4곳 합격 확정</span>
     </a>
     <a class="quick-card teal" href="winter.html">
-      <span class="quick-date">내일 마감(12.17) · 12.21 08:00</span>
+      <span class="quick-date">오늘 마감(12.17) · 12.21 08:00</span>
       <span class="quick-title">❄️ 윈터스쿨 사전 준비</span>
-      <span class="quick-desc">외부현장학습 내일 마감 · 반배치고사(12.21) · 12.31 입소</span>
-    </a>
-    <a class="quick-card purple" href="univ2027.html">
-      <span class="quick-date">D-2 · 12.18(금) 일반대 6곳 발표</span>
-      <span class="quick-title">🏫 KAIST·UNIST·DGIST 3관왕 🎉</span>
-      <span class="quick-desc">과기원 3곳 최초합 · 수능최저 4/4 전원 충족</span>
+      <span class="quick-desc">외부현장학습 오늘 마감 · 반배치고사(12.21) · 12.31 입소</span>
     </a>
     <a class="quick-card rose" href="kaist_2027.html">
-      <span class="quick-date">D-2 · 12.18~21 신청</span>
+      <span class="quick-date">내일부터 · 12.18~21 신청</span>
       <span class="quick-title">🎓 KAIST 영어평가 · 포털 ID</span>
-      <span class="quick-desc">영어능력평가 접수 · 12.24 학번·포털 ID 생성</span>
+      <span class="quick-desc">서울대 진학 확정 시 KAIST 등록포기 절차 확인</span>
     </a>
   </section>
 
@@ -394,9 +397,9 @@
   </div>
   <a class="featured-card" href="vacation.html">
     <div class="featured-body">
-      <span class="pill teal">2026.12.16 ~ 2027.02 잔여 일정 · 최신화</span>
+      <span class="pill teal">2026.12.17 ~ 2027.02 잔여 일정 · 최신화</span>
       <h3 class="featured-title">🏖️ 가족 휴가 계획 &amp; 통합 캘린더</h3>
-      <p class="featured-desc">KAIST 입학 준비, 대입 수시 6개교 발표, 비평준화 고입, 고1 윈터스쿨 잔여 일정을 한 달력에서 비교하고, 직접 휴가를 등록하거나 캘린더 파일(.ics)로 저장할 수 있습니다.</p>
+      <p class="featured-desc">서울대 입학 준비, KAIST·대입 수시, 비평준화 고입, 고1 윈터스쿨 잔여 일정을 한 달력에서 비교하고, 직접 휴가를 등록하거나 캘린더 파일(.ics)로 저장할 수 있습니다.</p>
     </div>
     <span class="featured-cta">캘린더 열기 →</span>
   </a>
@@ -404,9 +407,47 @@
   <!-- 2. 대입 · 입학 · 윈터스쿨 -->
   <div class="sec-head">
     <h2>🎓 대입 · 입학 · 윈터스쿨</h2>
-    <span>2026.12.16 기준 잔여 일정 정리</span>
+    <span>2026.12.17 기준 잔여 일정 정리</span>
   </div>
-  <section class="cards-grid" aria-label="대입 및 학업 일정">
+  <section class="cards-grid two-col" aria-label="대입 및 학업 일정">
+    <a class="page-card" href="snu.html" style="--card-accent:#0f3b8c;">
+      <div>
+        <div class="card-top">
+          <span class="card-icon">🏛️</span>
+          <span class="pill done">🎉 최종합격 · 첨단융합학부</span>
+        </div>
+        <h3>서울대학교 2027 입학 준비</h3>
+        <p>2027수시 합격자 안내 PDF 기반 온라인 문서등록, 신입생 특별시험(TEPS·수학·글쓰기), 기숙사, 등록금 체크리스트입니다.</p>
+        <ul class="meta-list">
+          <li>12.21~23 문서등록·합격증 출력 · 12.29~2.9 특별시험 접수</li>
+          <li>02.01~11 기숙사 · 02.10~12 등록금 · 02.13 특별시험</li>
+        </ul>
+      </div>
+      <div class="card-footer">
+        <span>서울대 일정 보기 →</span>
+        <span class="card-file">snu.html</span>
+      </div>
+    </a>
+
+    <a class="page-card" href="univ2027.html" style="--card-accent:#7c3aed;">
+      <div>
+        <div class="card-top">
+          <span class="card-icon">🏫</span>
+          <span class="pill done">4곳 합격 · 3개교 내일 발표</span>
+        </div>
+        <h3>2027 수시 최종 지원 현황</h3>
+        <p>수시 10장 지원 대학별 현재 전형 결과, 2027 수능 성적·최저 충족 현황, 향후 발표·문서등록 일정입니다.</p>
+        <ul class="meta-list">
+          <li>서울대·KAIST·UNIST·DGIST 합격 · 고려·성대 불합격</li>
+          <li>12.18(금) 연세대·POSTECH·한양대 최종 발표</li>
+        </ul>
+      </div>
+      <div class="card-footer">
+        <span>현황 보기 →</span>
+        <span class="card-file">univ2027.html</span>
+      </div>
+    </a>
+
     <a class="page-card" href="kaist_2027.html" style="--card-accent:#0369a1;">
       <div>
         <div class="card-top">
@@ -414,7 +455,7 @@
           <span class="pill done">최초합격 · 등록 완료</span>
         </div>
         <h3>KAIST 2027 입학 준비</h3>
-        <p>학교장추천전형 국비장학생 등록 완료 후 12월~3월 사이 남은 필수·선택 입학 절차 체크리스트입니다.</p>
+        <p>학교장추천전형 국비장학생 입학 절차 체크리스트입니다. (서울대 진학 확정 시 등록포기 절차 포함)</p>
         <ul class="meta-list">
           <li>12.18~21 영어평가 신청 · 12.24~31 포털 ID</li>
           <li>01.04~17 학생증 · 01.15 추가서류 도착 마감</li>
@@ -423,25 +464,6 @@
       <div class="card-footer">
         <span>일정 보기 →</span>
         <span class="card-file">kaist_2027.html</span>
-      </div>
-    </a>
-
-    <a class="page-card" href="univ2027.html" style="--card-accent:#7c3aed;">
-      <div>
-        <div class="card-top">
-          <span class="card-icon">🏫</span>
-          <span class="pill wait">과기원 3곳 최초합 · 6개교 대기</span>
-        </div>
-        <h3>2027 수시 최종 지원 현황</h3>
-        <p>수시 10장 지원 대학별 현재 전형 결과, 2027 수능 성적·최저 충족 현황, 향후 발표·문서등록·충원 일정입니다.</p>
-        <ul class="meta-list">
-          <li>KAIST 등록 · UNIST·DGIST 최초합 · 최저 4/4 충족</li>
-          <li>12.18(금) 일반대 6개교 최종 발표 · 12.21~23 문서등록</li>
-        </ul>
-      </div>
-      <div class="card-footer">
-        <span>현황 보기 →</span>
-        <span class="card-file">univ2027.html</span>
       </div>
     </a>
 
@@ -454,7 +476,7 @@
         <h3>고1 QUETTA 윈터스쿨</h3>
         <p>강남대성기숙 QUETTA 고1 과정(12.31~01.30) 남은 준비 일정, 준비물 체크리스트 및 주간 시간표입니다.</p>
         <ul class="meta-list">
-          <li>내일(12.17) 외부현장학습 마감 · 12.21 08:00 반배치고사</li>
+          <li>오늘(12.17) 외부현장학습 마감 · 12.21 08:00 반배치고사</li>
           <li>01.05 저녁 픽업 → 01.06 졸업식 후 복귀</li>
         </ul>
       </div>
@@ -531,8 +553,8 @@
 </main>
 
 <footer>
-  <div><strong>2026~2027 가족 통합 포털</strong> · 총 7개 페이지 연결</div>
-  <div>최종 업데이트: 2026. 12. 16.</div>
+  <div><strong>2026~2027 가족 통합 포털</strong> · 총 8개 페이지 연결</div>
+  <div>최종 업데이트: 2026. 12. 17.</div>
 </footer>
 
 </body>
