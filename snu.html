@@ -88,7 +88,7 @@ input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{o
     <p class="sub">수시모집 일반전형 · 첨단융합학부</p>
     <div class="header-meta">
       <span class="tag win">🎉 2026.12.17 최종합격</span>
-      <span class="tag">기준일 2026.12.17</span>
+      <span class="tag">기준일 2026.12.20</span>
       <span class="tag">2027수시 합격자 안내 PDF 기준</span>
     </div>
   </div>
@@ -102,8 +102,8 @@ input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{o
   </nav>
 
   <section class="focus">
-    <strong>가장 급한 필수 일정 (2026.12.17 기준)</strong>
-    <p><b>① 온라인 문서등록 &amp; 합격증 출력:</b> <b>12월 21일(월) 09:00 ~ 12월 23일(수) 16:00</b> (합격증은 이 기간에만 출력 가능 · 추후 불가!)</p>
+    <strong>가장 급한 필수 일정 (2026.12.20 기준)</strong>
+    <p><b>① 내일 시작! 온라인 문서등록 &amp; 합격증 출력:</b> <b>12월 21일(월) 09:00 ~ 12월 23일(수) 16:00</b> (합격증은 이 기간에만 출력 가능 · 추후 불가!)</p>
     <p><b>② 신입생 특별시험 [영어(TEPS)·수학] 접수:</b> <b>12월 29일(화) 10:00 ~ 2027.2.9.(화) 23:59</b> (첨단융합학부는 영어·수학 모두 필수 응시 · 동일 고사장 선택)</p>
     <p><b>③ 이중등록 주의:</b> 수시 합격자는 1개 대학에만 등록해야 하므로, 서울대 진학 확정 시 기존 KAIST 등록포기 절차도 함께 진행하세요.</p>
     <a href="https://admission.snu.ac.kr/" target="_blank" rel="noopener">서울대 입학본부 ↗</a> &nbsp;·&nbsp;
@@ -491,7 +491,7 @@ document.querySelector('#calendar').addEventListener('click',()=>{
   tasks.forEach(t=>lines.push(
     'BEGIN:VEVENT',
     `UID:${t.id}@snu-prep-2027`,
-    `DTSTAMP:20261217T000000Z`,
+    `DTSTAMP:20261220T000000Z`,
     `DTSTART;VALUE=DATE:${compact(t.s)}`,
     `DTEND;VALUE=DATE:${next(t.e||t.s)}`,
     `SUMMARY:${escape('[서울대·'+types[t.type]+'] '+t.title)}`,

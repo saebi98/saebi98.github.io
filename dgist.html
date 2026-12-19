@@ -95,7 +95,7 @@ input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{o
     <p class="sub">수시모집 학교장추천전형 · 반도체공학과 (대구경북과학기술원)</p>
     <div class="header-meta">
       <span class="tag win">🎉 최초합격</span>
-      <span class="tag">기준일 2026.12.17</span>
+      <span class="tag">기준일 2026.12.20</span>
       <span class="tag">초청행사 안내문 · 등록안내 PDF 기준</span>
     </div>
   </div>
@@ -111,8 +111,8 @@ input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{o
   <!-- 최초합격자 초청행사 상세 카드 -->
   <section class="invite-card" aria-labelledby="invite-title">
     <div class="invite-head">
-      <h2 id="invite-title">🎉 2027 최초합격자 초청행사 참석 안내 (내일 · 12.18 금)</h2>
-      <span class="invite-pill">2026.12.18(금) 13:00 (12:00 등록)</span>
+      <h2 id="invite-title">🎉 2027 최초합격자 초청행사 안내 (12.18 완료 기록)</h2>
+      <span class="invite-pill">완료 · 2026.12.18(금)</span>
     </div>
 
     <div class="invite-grid">
@@ -230,16 +230,6 @@ input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{o
 
 <script>
 const tasks = [
-  {
-    id:'invite-event', s:'2026-12-18', e:'2026-12-18', time:'13:00 (12:00 등록)', type:'optional',
-    title:'DGIST 최초합격자 초청행사 참석',
-    desc:[
-      '장소: DGIST 컨실리언스홀(E7) L29호 대강당 (대구 달성군 현풍읍 테크노중앙대로 333).',
-      '12:00 등록 → 13:00 환영사·특강 → 13:30 학생 캠퍼스 투어 / 학부모 투어 → 14:30 선배와의 대화 → 15:30 종료.',
-      '동대구역 셔틀버스: KTX 동대구역 6번 출구(11:00 / 11:40 출발) · 귀가 버스 16:00 출발(약 1시간 소요).'
-    ],
-    url:'https://www.dgist.ac.kr/adm/', label:'DGIST 입학처', source:'초청행사 안내문 p.1'
-  },
   {
     id:'online-reg', s:'2026-12-21', e:'2026-12-23', time:'16:00 마감', type:'required',
     title:'온라인 등록 (서약서 제출 + 인적사항 입력)',
@@ -364,7 +354,7 @@ document.querySelector('#calendar').addEventListener('click',()=>{
   tasks.filter(t=>t.e!==null).forEach(t=>lines.push(
     'BEGIN:VEVENT',
     `UID:${t.id}@dgist-prep-2027`,
-    `DTSTAMP:20261217T000000Z`,
+    `DTSTAMP:20261220T000000Z`,
     `DTSTART;VALUE=DATE:${compact(t.s)}`,
     `DTEND;VALUE=DATE:${next(t.e||t.s)}`,
     `SUMMARY:${escape('[DGIST·'+types[t.type]+'] '+t.title)}`,
