@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서울대 첨단융합학부 vs KAIST 전기및전자공학부 | 2027 최종 선택 비교 분석</title>
+<style>
+:root{
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#1e293b;
+  --muted:#64748b;
+  --line:#e2e8f0;
+  --snu:#0f3b8c;
+  --snu-soft:#eff6ff;
+  --snu-border:#bfdbfe;
+  --kaist:#096878;
+  --kaist-soft:#f0fdfa;
+  --kaist-border:#99f6e4;
+  --amber:#d97706;
+  --amber-soft:#fffbeb;
+  --shadow:0 4px 18px rgba(15,23,42,.06);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.65;font-size:15px}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+
+/* Hero */
+.hero{
+  background:linear-gradient(125deg,#0b1f4b 0%,#0f3b8c 48%,#096878 52%,#064e5a 100%);
+  color:#fff;
+  padding:32px 20px 28px;
+}
+.hero-inner{max-width:1140px;margin:0 auto}
+.top-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.nav-links{display:flex;gap:8px;flex-wrap:wrap}
+.nav-links a{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);color:#fff;padding:5px 11px;border-radius:7px;font-size:12.5px;font-weight:700}
+.nav-links a:hover{background:rgba(255,255,255,.26)}
+.deadline-pill{background:rgba(251,191,36,.22);border:1px solid rgba(252,211,77,.55);color:#fef08a;padding:5px 12px;border-radius:999px;font-size:12.5px;font-weight:800}
+.hero h1{margin:0 0 8px;font-size:clamp(22px,3.6vw,34px);font-weight:900;letter-spacing:-.5px;line-height:1.25}
+.hero p{margin:0;color:#e2e8f0;font-size:14.5px;max-width:820px}
+.vs-banner{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:20px}
+.vs-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:12px;padding:14px 16px;backdrop-filter:blur(6px)}
+.vs-box .tag{display:inline-block;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.2);margin-bottom:6px}
+.vs-box h2{margin:0 0 4px;font-size:18px;font-weight:800}
+.vs-box p{margin:0;font-size:13px;color:#dbeafe}
+.vs-mid{font-size:20px;font-weight:900;background:#fff;color:#0f172a;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+
+/* Sticky Quick Nav */
+.subnav-wrap{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.subnav{max-width:1140px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+.subnav::-webkit-scrollbar{display:none}
+.subnav a{flex:0 0 auto;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:#f8fafc;font-size:13px;font-weight:700;color:#334155}
+.subnav a:hover{border-color:var(--snu);color:var(--snu)}
+
+main{max-width:1140px;margin:0 auto;padding:24px 16px 56px}
+section.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:22px;box-shadow:var(--shadow);scroll-margin-top:64px}
+.sec-title{margin:0 0 6px;font-size:20px;font-weight:900;color:#0f172a;display:flex;align-items:center;gap:8px}
+.sec-sub{margin:0 0 18px;font-size:13.5px;color:var(--muted)}
+
+/* Comparison Table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table.cmp{width:100%;border-collapse:collapse;font-size:13.8px;min-width:680px}
+table.cmp th,table.cmp td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+table.cmp thead th{font-weight:800;font-size:14px}
+table.cmp thead th.col-cat{width:155px;background:#f8fafc;color:#334155}
+table.cmp thead th.col-snu{background:var(--snu-soft);color:var(--snu);border-bottom:2px solid var(--snu)}
+table.cmp thead th.col-kaist{background:var(--kaist-soft);color:var(--kaist);border-bottom:2px solid var(--kaist)}
+table.cmp tbody th{background:#f8fafc;font-weight:800;color:#1e293b}
+table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
+.hl-snu{color:var(--snu);font-weight:800}
+.hl-kaist{color:var(--kaist);font-weight:800}
+
+/* Dual Column Cards */
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.col-box{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+.col-box.snu{border-top:4px solid var(--snu);background:linear-gradient(180deg,#f8fbff 0%,#fff 80px)}
+.col-box.kaist{border-top:4px solid var(--kaist);background:linear-gradient(180deg,#f2fcfb 0%,#fff 80px)}
+.col-box h3{margin:0 0 10px;font-size:17.5px;font-weight:800}
+.col-box.snu h3{color:var(--snu)}
+.col-box.kaist h3{color:var(--kaist)}
+.col-box ul{margin:8px 0 0;padding-left:19px;font-size:14px}
+.col-box li{margin-bottom:6px}
+.chip-list{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+.chip{font-size:12px;font-weight:800;padding:4px 9px;border-radius:6px}
+.chip.snu{background:var(--snu-soft);color:var(--snu);border:1px solid var(--snu-border)}
+.chip.kaist{background:var(--kaist-soft);color:var(--kaist);border:1px solid var(--kaist-border)}
+.pros-cons{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.pc-label{display:inline-block;font-size:12px;font-weight:800;padding:2px 8px;border-radius:5px;margin-bottom:6px}
+.pc-label.pro{background:#dcfce7;color:#166534}
+.pc-label.con{background:#fee2e2;color:#991b1b}
+
+/* High School Ratio Stacked Bars */
+.ratio-wrap{margin:12px 0 14px}
+.ratio-bar{display:flex;height:26px;border-radius:8px;overflow:hidden;border:1px solid var(--line);font-size:11.5px;font-weight:800;color:#fff}
+.ratio-seg{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 4px}
+.seg-gen{background:#2563eb}
+.seg-auto{background:#6366f1}
+.seg-sci{background:#0d9488}
+.seg-gifted{background:#0f766e}
+.seg-etc{background:#94a3b8}
+.ratio-legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:8px;font-size:12px;color:#334155;font-weight:600}
+.ratio-legend span{display:inline-flex;align-items:center;gap:5px}
+.ratio-dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+/* Scenario Cards */
+.scenario-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.sc-card{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#f8fafc}
+.sc-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.sc-title{font-weight:800;font-size:15px;color:#0f172a}
+.verdict{font-size:11.5px;font-weight:900;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.verdict.snu{background:var(--snu);color:#fff}
+.verdict.kaist{background:var(--kaist);color:#fff}
+.verdict.tie{background:#475569;color:#fff}
+.sc-card p{margin:0;font-size:13.5px;color:#475569}
+
+/* Interactive Decision Calculator */
+.calc-intro{background:var(--amber-soft);border-left:4px solid var(--amber);padding:12px 15px;border-radius:0 8px 8px 0;font-size:13.5px;color:#78350f;margin-bottom:18px}
+.slider-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:20px}
+.slider-item{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#f8fafc}
+.slider-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}
+.slider-name{font-weight:800;font-size:14px;color:#0f172a}
+.slider-val{font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;background:#e2e8f0;color:#1e293b}
+.slider-desc{font-size:12px;color:var(--muted);margin-bottom:8px}
+.slider-item input[type=range]{width:100%;accent-color:var(--snu);cursor:pointer}
+.score-board{background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);color:#fff;border-radius:12px;padding:20px 22px}
+.score-bars{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:14px}
+.bar-label{display:flex;justify-content:space-between;font-weight:800;font-size:15px;margin-bottom:6px}
+.bar-track{height:14px;background:rgba(255,255,255,.15);border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;border-radius:999px;transition:width .25s ease}
+.bar-fill.snu{background:linear-gradient(90deg,#3b82f6,#60a5fa)}
+.bar-fill.kaist{background:linear-gradient(90deg,#14b8a6,#2dd4bf)}
+.calc-verdict{font-size:15px;font-weight:700;color:#fde68a;border-top:1px solid rgba(255,255,255,.16);padding-top:12px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.btn-reset{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;padding:5px 12px;border-radius:6px;font-size:12.5px;font-weight:700;cursor:pointer}
+.btn-reset:hover{background:rgba(255,255,255,.24)}
+
+/* Checklist / Action Box */
+.action-box{background:#fff1f2;border:1px solid #fecdd3;border-left:4px solid #e11d48;border-radius:10px;padding:16px 18px;font-size:14px;color:#881337}
+.action-box ul{margin:8px 0 0;padding-left:20px}
+.action-box li{margin:4px 0}
+
+.links-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.ext-link{display:flex;justify-content:space-between;align-items:center;padding:12px 15px;border:1px solid var(--line);border-radius:10px;background:#f8fafc;font-weight:700;font-size:14px;transition:all .15s}
+.ext-link:hover{border-color:var(--snu);background:#fff;transform:translateY(-1px)}
+.ext-link small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+
+footer{max-width:1140px;margin:0 auto;padding:20px 16px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+@media(max-width:820px){
+  .vs-banner{grid-template-columns:1fr;text-align:left}
+  .vs-mid{margin:0 auto}
+  .dual,.scenario-grid,.slider-grid,.score-bars,.links-grid{grid-template-columns:1fr}
+  section.card{padding:18px 15px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="top-bar">
+      <span class="deadline-pill">⚠️ 최종 선택 마감: 2026. 12. 23.(수) 16:00 (문서등록)</span>
+      <nav class="nav-links" aria-label="포털 이동">
+        <a href="index.html">🏠 메인</a>
+        <a href="snu.html">🏛️ 서울대 일정</a>
+        <a href="kaist_2027.html">🎓 KAIST 일정</a>
+        <a href="univ2027.html">🏫 수시 현황</a>
+      </nav>
+    </div>
+    <h1>⚖️ 서울대 첨단융합학부 vs KAIST 전기및전자공학부</h1>
+    <p>두 학과 공식 홈페이지(snuti.snu.ac.kr · ee.kaist.ac.kr) 커리큘럼·전공구조·교수진·연구 인프라와 우리 집 실제 합격 조건(국비장학생 · 구미 거주 · 2027 입학)을 정밀 비교 분석했습니다.</p>
+
+    <div class="vs-banner">
+      <div class="vs-box">
+        <span class="tag">🏛️ SEOUL NATIONAL UNIV. · 최초합격</span>
+        <h2>서울대학교 첨단융합학부 (SNUTI)</h2>
+        <p>5대 첨단 전공 · 3학기 탐색 후 선택 · 18동 전용공간 · 실리콘밸리 연수 · 서울 관악</p>
+      </div>
+      <div class="vs-mid">VS</div>
+      <div class="vs-box">
+        <span class="tag">🎓 KAIST · 국비장학생 등록 완료</span>
+        <h2>KAIST 전기및전자공학부 (EE)</h2>
+        <p>무학과 100% 자유 진입 · 6대 디비전 · 교수 90~100명 · 등록금 면제 + 기숙사 보장 · 대전</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="subnav-wrap">
+  <nav class="subnav" aria-label="섹션 바로가기">
+    <a href="#summary">📊 한눈에 비교</a>
+    <a href="#curriculum">📚 커리큘럼·전공</a>
+    <a href="#integrated">🎓 대학원 연계과정</a>
+    <a href="#transfer">🔄 전과·전공변경</a>
+    <a href="#highschool">🏫 출신고교 비율</a>
+    <a href="#proscons">⚖️ 장단점 정밀분석</a>
+    <a href="#scenarios">🧭 진로별 추천</a>
+    <a href="#calculator">🎛️ 맞춤 선택 계산기</a>
+    <a href="#action">🚨 등록·포기 유의사항</a>
+    <a href="#links">🔗 공식 사이트</a>
+  </nav>
+</div>
+
+<main>
+
+  <!-- 1. 한눈에 보는 핵심 비교표 -->
+  <section class="card" id="summary">
+    <h2 class="sec-title">📊 핵심 항목 한눈에 비교</h2>
+    <p class="sec-sub">공식 학사규정·교과과정·인프라 및 실제 합격 조건(구미 거주, KAIST 국비장학생) 기준</p>
+    <div class="table-wrap">
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th class="col-cat">비교 항목</th>
+            <th class="col-snu">🏛️ 서울대 첨단융합학부 (SNUTI)</th>
+            <th class="col-kaist">🎓 KAIST 전기및전자공학부 (EE)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>학부 성격 &amp; 역사</th>
+            <td>2024년 신설 · 정원 218명 대형 초학제 융합학부<br>국가 전략 첨단기술 5개 분야 특화</td>
+            <td><span class="hl-kaist">국내 최정상·최대 규모 전통 EE 학부</span><br>수십 년간 축적된 연구력·동문·글로벌 평판</td>
+          </tr>
+          <tr>
+            <th>전공 선택 방식</th>
+            <td>입학 후 <b>첫 3학기(1.5년) 탐색</b> → 4학기(2-2)에 5개 전공 중 주전공 자유 선택 (학부 내 복수·부전공 자유)</td>
+            <td><b>무학과(새내기과정학부) 1년</b> 후 2학년 진입 시 <span class="hl-kaist">성적·정원 제한 0%</span>로 EE(또는 전산 등 전 학과) 100% 선택</td>
+          </tr>
+          <tr>
+            <th>세부 전공 / 디비전</th>
+            <td><b>5개 전공:</b> 차세대지능형반도체 · 융합데이터과학 · 디지털헬스케어 · 지속가능기술 · 혁신신약</td>
+            <td><b>6개 디비전:</b> 회로(Circuit) · 소자(Device) · 컴퓨터(Computer) · 통신(Comm) · 신호/AI(Signal) · 전파/광학(Wave)</td>
+          </tr>
+          <tr>
+            <th>졸업 이수 구조</th>
+            <td>총 <b>130학점</b> (교양 48+ / 주전공 60+)<br>+ <b>3대 교과인증 트랙 중 1개 필수(10학점+)</b>: 기술창업 · 창의연구 · 정책리더십</td>
+            <td>총 <b>138학점</b> (기초선택 9+ / 전공 50+: 전필 15[실험2+이론3] + 전선 35+ / 졸업연구 3)<br>+ 심화(12)·복수(40)·부전공(21)·자유융합 중 택1 필수</td>
+          </tr>
+          <tr>
+            <th>교수진 &amp; 규모</th>
+            <td>공대·자연대·의대 등 교내 최정예 교수진 <b>겸무 참여</b> + 산업계 실무 전문가 초빙</td>
+            <td><span class="hl-kaist">단일 학부 전임·석좌 등 약 90~100여 명</span><br>IEEE/ACM Fellow 다수 포진 (압도적 단일 랩 풀)</td>
+          </tr>
+          <tr>
+            <th>대표 특화 프로그램</th>
+            <td><span class="hl-snu">SNUTI to Silicon Valley</span>(빅테크·스탠퍼드 해외연수), 전용 18동 라운지, 창업/연구/정책 인턴십, 특성화 사업단 장학금</td>
+            <td><span class="hl-kaist">URP(학부생 연구참여 · 연구비+학점)</span>, <b>EE Co-op(24주 장기 산업체 인턴십)</b>, 학부→대학원 직결 연구실 문화</td>
+          </tr>
+          <tr>
+            <th>전과 · 전공 변경</th>
+            <td>학부 내 5전공: <b>정원 제한 없이 선택 + 확정 후 재학 중 1회 주전공 변경 가능</b>(12학점+·상담·면담)<br>타 단과대(전기정보·컴공 등) 전과는 4학기+/65학점+ 및 학과별 정원·학점·면접 <b>선발 경쟁</b> 존재</td>
+            <td><span class="hl-kaist">무학과 100% 자유 진입 + 재학 중 전과 자유</span><br>정원·성적 컷 없이 학과 변경 가능(승인+1학기 재학) · 복수/부전공 개수 제한 없음</td>
+          </tr>
+          <tr>
+            <th>대학원 연계과정</th>
+            <td><b>자체 대학원 없음</b> · 타 단과대(컴공·기계·재료·DS대학원·융기원 등)와 무시험 연계 가능하나, <b>공대 전기·정보공학부 대학원은 연계 제외</b></td>
+            <td><span class="hl-kaist">학부-석사-박사 완전 일체형 단일 학부</span><br>URP 연구실 조기 진입 · Happy Marriage 교수 배정 · 수업료 면제+월 Stipend · 박사 전문연 유리</td>
+          </tr>
+          <tr>
+            <th>등록금 &amp; 장학금</th>
+            <td>국립대 등록금 (학기 약 300만 원대)<br>+ 특성화 사업단 학업장려/수료장학금 + 국가/교내장학</td>
+            <td><span class="hl-kaist">국비장학생 확정: 8학기 등록금 면제</span> (1학년 전액, 2학년~ 성적 기준) + 국가장학금 신청 시 학사학자금 월 14.5만 원(학기당 4개월)</td>
+          </tr>
+          <tr>
+            <th>기숙사 &amp; 본가(구미)</th>
+            <td>관악학생생활관: 지방(구미) 거리 40점 만점 + 국가장학금 소득구간(40~60점) 합산 선발<br>구미→서울 KTX 약 1시간 40분+</td>
+            <td><span class="hl-kaist">대전 캠퍼스 기숙사 사실상 100% 수용</span> · 비용 매우 저렴<br>구미→대전 KTX/차량 약 45~60분 (본가 접근성 압도적)</td>
+          </tr>
+          <tr>
+            <th>출신 고교 비율<br>(대학알리미 공시)</th>
+            <td>서울대 전체 기준: <b>일반고 ~53%</b> · 자사고 ~15% · 영재/특목 ~28%<br>첨융(정원 218명)은 지균+정시+일반전형 혼합으로 <span class="hl-snu">일반고·자사고 동기 풀이 두터움</span></td>
+            <td>KAIST 전체(무학과 모수): <b>과학고 ~51% + 영재학교 ~18% = 약 69~72%</b><br><b>일반고는 약 20% 안팎</b> (10명 중 7명이 영·과고 출신)</td>
+          </tr>
+          <tr>
+            <th>수업 언어 &amp; 학풍</th>
+            <td>한국어 강의 중심(일부 영어) · 서울 수도권 <span class="hl-snu">종합대학의 폭넓은 인맥·인문/경영/의학 교류</span></td>
+            <td><b>전공 대부분 영어 강의</b> (글로벌·논문·유학에 최적, 초기 적응 필요) · 이공계 집중 몰입형 R&amp;D 캠퍼스</td>
+          </tr>
+          <tr>
+            <th>대학원 · 병역(전문연)</th>
+            <td>대학원·취업·창업·로스쿨/의치전 등 <span class="hl-snu">진로 스펙트럼 최강</span><br>(박사 전문연구요원은 별도 선발 경쟁)</td>
+            <td>본원 석·박사 및 해외 명문대 진학률 최상위<br><span class="hl-kaist">KAIST 박사과정 전문연구요원(병역특례) 압도적 유리</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 2. 커리큘럼 & 전공 구조 심층 비교 -->
+  <section class="card" id="curriculum">
+    <h2 class="sec-title">📚 공식 커리큘럼 &amp; 전공 구조 심층 비교</h2>
+    <p class="sec-sub">각 학과 홈페이지에 공개된 교과목·트랙·이수 체계를 기준으로 비교했습니다.</p>
+    <div class="dual">
+      <div class="col-box snu">
+        <h3>🏛️ 서울대 첨단융합학부 (SNUTI)</h3>
+        <div class="chip-list">
+          <span class="chip snu">차세대지능형반도체</span>
+          <span class="chip snu">융합데이터과학</span>
+          <span class="chip snu">디지털헬스케어</span>
+          <span class="chip snu">지속가능기술</span>
+          <span class="chip snu">혁신신약</span>
+        </div>
+        <ul>
+          <li><b>1~3학기 탐색:</b> <code>첨단융합전공과 나의 미래 1(탐색·개척)</code>, <code>2(체험)</code> 등 공통 전필을 통해 5개 첨단 분야를 직접 경험한 뒤 2학년 2학기에 주전공 확정.</li>
+          <li><b>반도체/AI 관심 시:</b> <b>차세대지능형반도체</b>(논리설계·기초전자회로·프로그래밍·반도체 전자소자) + <b>융합데이터과학</b>(확률론·자료구조·알고리즘·수리통계·데이터엔지니어링) 복수/연계 이수 가능!</li>
+          <li><b>3대 교과인증 트랙(1개 필수, 10학점+):</b> ① 기술창업트랙(창업 인턴십·시뮬레이션) ② 창의연구트랙(연구 인턴십·캡스톤) ③ 정책리더십트랙(정책 인턴십·디지털 리더십).</li>
+          <li><b>학부 지원:</b> 관악 <b>18동 전용 공간·라운지</b>, 방학 중 <b>실리콘밸리 빅테크·스탠퍼드 해외연수</b>, 특성화 사업단 학업장려장학금.</li>
+        </ul>
+      </div>
+
+      <div class="col-box kaist">
+        <h3>🎓 KAIST 전기및전자공학부 (EE)</h3>
+        <div class="chip-list">
+          <span class="chip kaist">회로(Circuit)</span>
+          <span class="chip kaist">소자(Device)</span>
+          <span class="chip kaist">컴퓨터(Computer)</span>
+          <span class="chip kaist">통신(Comm)</span>
+          <span class="chip kaist">신호·AI(Signal)</span>
+          <span class="chip kaist">전파·광학(Wave)</span>
+        </div>
+        <ul>
+          <li><b>1학년 무학과 → 2학년 EE 100% 진입:</b> 기초수학(선형대수·응용미방·응용해석 중 2+)·물리·화학·프로그래밍을 탄탄히 다진 후 정원 제한 없이 EE 진입 (전산학부 등 복수전공도 자유).</li>
+          <li><b>탄탄한 EE 핵심 전필(15학점):</b> <code>전자설계 및 실험</code>, <code>전자디자인 랩</code> 필수 + 6대 핵심 이론(회로이론·신호및시스템·전기자기학·프로그래밍구조·확률·물리전자) 중 3과목 선택.</li>
+          <li><b>6대 디비전 심화(전선 35+):</b> AI 반도체·VLSI 회로·뉴로모픽/양자소자·컴퓨터 구조·로보틱스·컴퓨터 비전·6G 통신까지 하드웨어와 소프트웨어의 밑바닥(Bottom-up)을 완벽히 정복.</li>
+          <li><b>연구·실무 직결:</b> 학부 때부터 교수 랩에 참여하는 <b>URP</b>, 24주 산업체 장기 인턴십 <b>EE Co-op</b>, 삼성/SK/LG 산학장학 트랙(KEPSI·EPSS 등) 연계 활발.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2.5. 대학원 연계과정 심층 비교 -->
+  <section class="card" id="integrated">
+    <h2 class="sec-title">🎓 학사·대학원 연계과정 심층 비교</h2>
+    <p class="sec-sub">학부 졸업 후 석사·박사 진학까지 내다볼 때 가장 중요한 연계 특례·기간 단축·재정 지원 비교 (<a href="https://snuti.snu.ac.kr/integrated-program/" target="_blank" rel="noopener" style="color:var(--snu);font-weight:700;text-decoration:underline;">서울대 공식 연계과정 안내 ↗</a>)</p>
+    <div class="dual">
+      <div class="col-box snu">
+        <h3>🏛️ 서울대 첨단융합학부 학사·대학원 연계과정</h3>
+        <div class="chip-list">
+          <span class="chip snu">무시험 특별전형</span>
+          <span class="chip snu">학사 6개월 + 대학원 1년 단축</span>
+          <span class="chip snu">대학원 12학점 선이수</span>
+          <span class="chip snu">입학금·졸업논문 면제</span>
+        </div>
+        <ul>
+          <li><b>지원 자격:</b> 4개 학기 이상 등록 &amp; 소정 학점(일반적으로 54학점+) 이수 + <b>전체 평점 3.3 이상</b>(또는 직전 2학기 3.5 이상) + 지도교수·학부장 추천.</li>
+          <li><b>수업연한 단축 &amp; 학점 특례:</b> 학사과정 <b>6개월(1학기)</b> + 석사/석·박사통합과정 <b>1년(2학기)</b> 단축 가능. 학부 중 매학기 <b>최대 24학점</b> 수강 및 대학원 전공 <b>최대 12학점 선이수</b>.</li>
+          <li><b>입학·학사 특전:</b> 대학원 <b>입학시험 면제(무시험)</b>, 대학원 <b>입학금 면제</b>, 학사 졸업논문 면제 가능, 학부 재학 중 대학원 연구 프로젝트 참여 기회 부여.</li>
+          <li><b>연계 협약 대학원:</b> 서울대 공과대학(컴퓨터·기계·재료·화학생물·산업공학 등), 자연대, 약대, 데이터사이언스대학원, 융합과학기술대학원, 보건·행정·환경대학원 등과 협약 운영.</li>
+          <li><b style="color:#b91c1c;">⚠️ 핵심 한계 (자체 대학원 부재 &amp; 전기·정보공학부 미연계):</b> 첨단융합학부는 <b>자체 대학원이 없는 학부 전용 조직</b>이며, 특히 반도체·회로·하드웨어 핵심인 <b>서울대 공대 '전기·정보공학부' 대학원은 연계 협약 대상에 포함되어 있지 않습니다.</b> 전기·정보공학부 대학원에 진학하려면 무시험 연계가 아닌 일반 대학원 입시로 별도 지원해야 합니다.</li>
+        </ul>
+      </div>
+
+      <div class="col-box kaist">
+        <h3>🎓 KAIST EE 대학원 패스트트랙 &amp; 전문연구요원</h3>
+        <div class="chip-list">
+          <span class="chip kaist">조기졸업 · 3+4 패스트트랙</span>
+          <span class="chip kaist">국비/KAIST 장학 + 월 Stipend</span>
+          <span class="chip kaist">Happy Marriage 랩 배정</span>
+          <span class="chip kaist">박사 전문연구요원 유리</span>
+        </div>
+        <ul>
+          <li><b>학부→대학원 직결 패스트트랙:</b> 학부 조기졸업 및 대학원 과목 선이수, 최상위권 대상 3+4 연계 모델 등으로 석·박사 최단 기간 취득 지원. URP로 학부 때부터 지도교수 랩에 조기 합류 가능.</li>
+          <li><b>자율적 연구실 배정:</b> 90~100명 규모 교수진 중에서 학생과 교수가 상호 매칭하는 <b>Happy Marriage</b> 제도로 희망 연구실 진입 장벽이 낮고 선택지가 압도적.</li>
+          <li><b>강력한 대학원 재정 지원:</b> 국비장학생·KAIST장학생 트랙 시 <b>수업료 면제 + 매월 생활비(Stipend)·연구장려금</b> 지급, 삼성/SK/LG 산학장학(KEPSI·EPSS 등) 중복·연계 활발.</li>
+          <li><b>박사과정 전문연구요원(병역특례):</b> 국비/KAIST장학생으로 박사·석박통합 진학 시 배정 TO 및 반도체 등 전략기술 우대를 통해 <b>군 복무 대체 연구 경력 연속성</b> 확보에 압도적 유리.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2.8. 전과 · 전공 변경 제도 비교 -->
+  <section class="card" id="transfer">
+    <h2 class="sec-title">🔄 전공 변경(전과) &amp; 다전공 제도 비교</h2>
+    <p class="sec-sub">입학 후 관심 분야가 바뀌었을 때 소속 학과를 바꾸거나 복수전공을 추가할 수 있는 유연성 비교</p>
+    <div class="dual">
+      <div class="col-box snu">
+        <h3>🏛️ 서울대 첨단융합학부 주전공 변경 · 전과 · 다전공</h3>
+        <ul>
+          <li><b>학부 내 5전공 최초 진입 (정원 제한 0%):</b> 3개 정규학기 등록 + 24학점+ + 필수 탐색과목 + 전공설계상담 3회+ 완료 후, <b>최소/최대 인원 제한 없이</b> 5개 전공 중 자유 선택 (나머지 전공은 복수·부전공 자유).</li>
+          <li><b>학부 내 주전공 변경 제도 (<a href="https://snuti.snu.ac.kr/curriculum/" target="_blank" rel="noopener" style="color:var(--snu);text-decoration:underline;">공식 지침 ↗</a>):</b> 주전공 확정 이후에도 <b>재학 중 1회에 한하여</b> 변경 신청 가능. 단, ① 확정 후 소속 전공 <b>12학점 이상 추가 이수</b> + ② 전공설계상담 1회+ + ③ 변경 희망 전공 전임교원/주임교수 <b>심층 면담 1회+</b> 요건 충족 필요.</li>
+          <li><b>타 단과대(공대 전기정보·컴공 등) 전과(소속변경):</b> 서울대 일반 전과 규정에 따라 <b>4개 정규학기 이상 등록 + 65학점 이상 취득 + 평점 기준</b>을 충족해야 지원 가능하며, <b>전입 학과의 정원 제한·서류·면접 선발 경쟁</b>을 통과해야 합니다. (인기 공대 학과 전과는 매우 까다로움)</li>
+          <li><b>타 단과대 복수전공:</b> 2개 정규학기 이상부터 지원 가능하나, 전기·정보공학부·컴퓨터공학부·경영대학 등 인기 전공은 <b>학점 컷 및 수학계획서 선발 경쟁</b>이 존재합니다.</li>
+        </ul>
+      </div>
+
+      <div class="col-box kaist">
+        <h3>🎓 KAIST 무학과 · 전과 · 다전공</h3>
+        <ul>
+          <li><b>1학년 말 학과 선택 (정원 제한 0%):</b> 무학과(새내기과정학부)로 1년을 보낸 뒤 전기및전자공학부·전산학부·기계공학과 등 핵심 공대 학과에 <b>성적 컷·인원 제한 없이 100% 자유 진입</b>합니다.</li>
+          <li><b>재학 중 전과(학과 변경) 사실상 자유:</b> 전공 선언 이후에도 매학기 개강 전(1개월~1주 전) 신청 가능하며, <b>별도 시험이나 정원 경쟁 없이</b> 양 학과 지도교수·학과장 승인 및 전과 후 1학기 이상 재학 요건만 충족하면 소속 학과를 바꿀 수 있습니다.</li>
+          <li><b>복수전공 · 부전공 · 자유융합전공:</b> <b>개수 제한 없이 100% 자유 선언</b> 가능하며, 수업연한(8학기) 내 신청 시 <b>연차초과 수업료 면제 유예</b>(부전공 1학기 · 복수전공 2학기) 혜택까지 주어집니다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2.9. 출신 고교 유형 비율 비교 -->
+  <section class="card" id="highschool">
+    <h2 class="sec-title">🏫 일반고 · 영재학교 · 과학고 비율 &amp; 일반고 적응 비교</h2>
+    <p class="sec-sub">대학알리미 공식 공시(2024~2026학년도 신입생 기준) 기반 비교 · ※ 개별 학부 단위 백분율은 미공시이므로 대학 전체 공시 + 전형 구조로 분석</p>
+    <div class="dual">
+      <div class="col-box snu">
+        <h3>🏛️ 서울대 전체 공시 &amp; 첨단융합학부 구조</h3>
+        <div class="ratio-wrap">
+          <div class="ratio-bar" aria-label="서울대 전체 신입생 출신고교 비율">
+            <div class="ratio-seg seg-gen" style="width:53.3%">일반고 53%</div>
+            <div class="ratio-seg seg-auto" style="width:15%">자사 15%</div>
+            <div class="ratio-seg seg-sci" style="width:27.7%">영재·특목 28%</div>
+            <div class="ratio-seg seg-etc" style="width:4%"></div>
+          </div>
+          <div class="ratio-legend">
+            <span><i class="ratio-dot seg-gen"></i>일반고 ~53.3%</span>
+            <span><i class="ratio-dot seg-auto"></i>자사고·자공고 ~15%</span>
+            <span><i class="ratio-dot seg-sci"></i>영재·과고·외고 등 ~28% (영재고 11~12%+)</span>
+            <span><i class="ratio-dot seg-etc"></i>기타 ~4%</span>
+          </div>
+        </div>
+        <ul>
+          <li><b>첨단융합학부(정원 218명) 체감 분포:</b> 수시 일반전형에서는 영재고·과고·자사고 강세가 뚜렷하지만, <b>수시 지역균형전형(일반고 중심) + 정시(수능 위주)</b> 인원이 함께 들어오므로 <b>일반고·자사고 동기 비중이 KAIST보다 훨씬 두터움</b>.</li>
+          <li><b>일반고 적응 포인트:</b> 1학년 수학·물리 등에서 영·과고생과 선행 격차가 존재하나, 일반고 최상위권 동기가 많아 스터디·정보 공유 및 정서적 적응이 상대적으로 수월함.</li>
+        </ul>
+      </div>
+
+      <div class="col-box kaist">
+        <h3>🎓 KAIST 전체 공시 (무학과 → EE 진입 모수)</h3>
+        <div class="ratio-wrap">
+          <div class="ratio-bar" aria-label="KAIST 신입생 출신고교 비율">
+            <div class="ratio-seg seg-sci" style="width:51%">과학고 51%</div>
+            <div class="ratio-seg seg-gifted" style="width:18%">영재고 18%</div>
+            <div class="ratio-seg seg-gen" style="width:21%">일반고 21%</div>
+            <div class="ratio-seg seg-etc" style="width:10%">기타</div>
+          </div>
+          <div class="ratio-legend">
+            <span><i class="ratio-dot seg-sci"></i>과학고 ~51.0% (407명)</span>
+            <span><i class="ratio-dot seg-gifted"></i>영재학교 ~17.7% (141명)</span>
+            <span><i class="ratio-dot seg-gen"></i>일반고 ~20% 안팎</span>
+            <span><i class="ratio-dot seg-etc"></i>자사·외국고 등 ~10%</span>
+          </div>
+        </div>
+        <ul>
+          <li><b>압도적 영·과고 비중 (2025 대학알리미 공시 798명 기준):</b> 영재학교(141명) + 과학고(407명) = <b>68.7%</b> (2024년 71.8%). 신입생 <b>10명 중 약 7명이 영재고·과학고 출신</b>으로 국내 대학 중 영·과고 밀집도 1위.</li>
+          <li><b>일반고 적응 포인트:</b> 1학년 기초필수(미적분·물리·화학·프로그래밍) + 영어 강의에서 이미 대학 선행을 마친 영·과고생과 상대평가 경쟁 → <b>초기 1~2학기 학습 강도가 매우 높음</b>. (단, 1~2학년을 넘겨 전공 심화에 들어가면 일반고 최상위권도 충분히 최상위권 성적 달성)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 장점 vs 리스크 정밀 분석 -->
+  <section class="card" id="proscons">
+    <h2 class="sec-title">⚖️ 장점 vs 현실적 리스크(고려사항)</h2>
+    <p class="sec-sub">좋은 점만 보지 않고, 실제 재학생·입시 현장에서 언급되는 리스크까지 객관적으로 정리했습니다.</p>
+    <div class="dual">
+      <div class="col-box snu">
+        <h3>🏛️ 서울대 첨단융합학부</h3>
+        <div>
+          <span class="pc-label pro">🟢 핵심 강점</span>
+          <ul>
+            <li><b>서울대 간판 + 서울 수도권 입지:</b> 국내 최고 종합대 브랜드, 인문·경영·법학·의학 등 타 분야 동문과 폭넓은 네트워크 및 서울 인턴·창업 기회 접근성 최고.</li>
+            <li><b>파격적 초기 투자:</b> 전용 18동, 실리콘밸리 해외연수, 창업·정책·연구 3대 트랙, 특성화 장학금 등 학교가 가장 밀어주는 신설 간판 학부.</li>
+            <li><b>유연한 5대 신산업 융합:</b> 반도체·AI 데이터뿐 아니라 디지털헬스케어·바이오·친환경에너지까지 1.5년간 폭넓게 보고 결정 가능.</li>
+          </ul>
+        </div>
+        <div class="pros-cons">
+          <span class="pc-label con">🔴 고려할 리스크</span>
+          <ul>
+            <li><b>자체 대학원 부재 &amp; 전기·정보공학부 미연계:</b> 학부 전용 조직이라 소속 대학원이 없고, 반도체·회로의 본산인 <b>서울대 전기·정보공학부 대학원은 무시험 연계 대상에서 제외</b>되어 있어 별도 입시가 필요함.</li>
+            <li><b>타 단과대 전과·복수전공 장벽:</b> 학부 내 5전공은 자유롭지만, 공대 전기정보·컴공 등으로 전과(4학기+/65학점+/선발)하거나 복수전공하려면 학점 경쟁이 필요함.</li>
+            <li><b>신설 학부(2024~) 과도기 &amp; 깊이 고민:</b> 첫 졸업생 배출 전이라 동문 데이터가 축적 중이며, 전통 공대 대비 학부 단계의 하드웨어 이론 깊이는 스스로 심화 보완해야 함.</li>
+            <li><b>주거·비용 변수:</b> 국립대 등록금 부담은 적지만, 서울 생활비 및 기숙사(소득구간 합산) 배정 여부에 따라 자취 비용이 발생할 수 있음.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-box kaist">
+        <h3>🎓 KAIST 전기및전자공학부</h3>
+        <div>
+          <span class="pc-label pro">🟢 핵심 강점</span>
+          <ul>
+            <li><b>압도적 EE 전문성 &amp; 연구 인프라:</b> 90~100명 규모 최정상 교수진, 6대 디비전, 학부 URP부터 대학원·해외유학까지 이공계 정통 코스의 끝판왕.</li>
+            <li><b>경제적·주거 완전 해방:</b> <b>국비장학생(등록금 면제)</b> + 학사학자금 + <b>기숙사 사실상 100% 보장</b> + 구미 본가 1시간 이내 접근성.</li>
+            <li><b>전공 선택 100% 자유 &amp; 병역 이점:</b> 입학 후 전산학부·기계·반도체 등으로 바꾸거나 복수전공해도 성적 컷 없음. 박사 진학 시 전문연구요원(병역특례) 절대적 유리.</li>
+          </ul>
+        </div>
+        <div class="pros-cons">
+          <span class="pc-label con">🔴 고려할 리스크</span>
+          <ul>
+            <li><b>대전 입지 &amp; 이공계 단일 환경:</b> 수도권 문화·비이공계(경영·인문·법학 등) 교류 및 서울 기반 스타트업/금융/컨설팅 네트워킹 기회는 서울대 대비 적음.</li>
+            <li><b>영어 강의 &amp; 높은 학업 강도:</b> 전공 대부분 영어 진행 + 1학년 기초필수·상대평가 학업 밀도가 높아 초기 적응 스트레스가 클 수 있음.</li>
+            <li><b>대학원 진학 중심 분위기:</b> 학부 졸업 후 바로 비연구 직군이나 다양한 진로로 틀기보다는 R&amp;D·대학원 진학 트랙이 주류.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 진로 시나리오별 추천 -->
+  <section class="card" id="scenarios">
+    <h2 class="sec-title">🧭 진로 · 성향별 선택 가이드</h2>
+    <p class="sec-sub">내가 5년~10년 뒤 어떤 모습을 그리고 있는지에 따라 유리한 선택이 명확히 갈립니다.</p>
+    <div class="scenario-grid">
+      <div class="sc-card">
+        <div class="sc-head">
+          <span class="sc-title">🔬 AI 반도체 · 회로 · 시스템 정통 엔지니어 / 박사</span>
+          <span class="verdict kaist">KAIST EE 우세</span>
+        </div>
+        <p>하드웨어·소자·회로·컴퓨터 구조를 밑바닥부터 깊게 파고, 학부 URP → 석·박사(전문연구요원) 또는 해외 탑스쿨 Ph.D.를 목표로 한다면 90+명 교수진과 6대 디비전을 갖춘 KAIST EE가 가장 탄탄한 직선 코스입니다.</p>
+      </div>
+
+      <div class="sc-card">
+        <div class="sc-head">
+          <span class="sc-title">🚀 기술 창업 · AI 융합 신산업 · 다양한 진로 확장</span>
+          <span class="verdict snu">서울대 첨단융합 우세</span>
+        </div>
+        <p>반도체/AI를 기반으로 바이오·헬스케어·데이터·정책·비즈니스까지 넘나들며 창업하거나, 서울 수도권에서 다양한 분야(경영·의학·법학 등)의 인재들과 협업하고 싶다면 서울대 첨단융합학부가 압도적으로 유리합니다.</p>
+      </div>
+
+      <div class="sc-card">
+        <div class="sc-head">
+          <span class="sc-title">💰 등록금 · 기숙사 · 구미 본가 접근성 (생활 안정)</span>
+          <span class="verdict kaist">KAIST 우세</span>
+        </div>
+        <p>KAIST는 이미 <b>국비장학생(등록금 면제)</b>이 확정되어 있고 대전 기숙사 수용률이 사실상 100%이며 구미에서도 1시간 내외입니다. 경제적·생활적 스트레스 없이 오직 공부와 연구에만 몰입할 수 있습니다.</p>
+      </div>
+
+      <div class="sc-card">
+        <div class="sc-head">
+          <span class="sc-title">🌍 글로벌 빅테크 · 해외 명문대 유학</span>
+          <span class="verdict tie">양쪽 모두 최상위</span>
+        </div>
+        <p><b>KAIST EE</b>는 영어 강의·URP 논문 실적·IEEE 석학 추천서로 공학 박사 유학에 막강하며, <b>서울대 첨단융합</b>은 한국 1위 종합대 글로벌 인지도와 실리콘밸리 연수·창의연구트랙으로 글로벌 진출에 강점이 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 인터랙티브 가중치 의사결정 계산기 -->
+  <section class="card" id="calculator">
+    <h2 class="sec-title">🎛️ 우리 집 맞춤 선택 계산기 (중요도 슬라이더)</h2>
+    <p class="sec-sub">아래 8가지 항목에서 <b>본인과 가족이 얼마나 중요하게 생각하는지(1~5점)</b>를 조절해 보세요. 실시간으로 적합도를 계산해 드립니다.</p>
+    <div class="calc-intro">
+      💡 <b>사용 팁:</b> 학생 본인이 한 번, 부모님이 한 번 각각 슬라이더를 맞춰 보면서 어느 항목에서 우선순위가 갈리는지 대화해 보시면 결정이 훨씬 명쾌해집니다! (설정은 브라우저에 자동 저장)
+    </div>
+
+    <div class="slider-grid" id="sliderGrid"></div>
+
+    <div class="score-board">
+      <div class="score-bars">
+        <div>
+          <div class="bar-label"><span>🏛️ 서울대 첨단융합학부</span><span id="snuPct">50%</span></div>
+          <div class="bar-track"><div class="bar-fill snu" id="snuBar" style="width:50%"></div></div>
+        </div>
+        <div>
+          <div class="bar-label"><span>🎓 KAIST 전기및전자공학부</span><span id="kaistPct">50%</span></div>
+          <div class="bar-track"><div class="bar-fill kaist" id="kaistBar" style="width:50%"></div></div>
+        </div>
+      </div>
+      <div class="calc-verdict">
+        <span id="verdictText">슬라이더를 움직여 맞춤 추천 결과를 확인하세요.</span>
+        <button type="button" class="btn-reset" id="btnReset">기본값 초기화</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 최종 등록 / 포기 유의사항 -->
+  <section class="card" id="action">
+    <h2 class="sec-title">🚨 최종 결정 후 반드시 챙겨야 할 행정 절차 (이중등록 금지)</h2>
+    <p class="sec-sub">현재 KAIST는 이미 등록 완료 상태입니다. <b>12월 23일(수) 16:00</b> 전까지 최종 1곳만 남도록 처리해야 합니다.</p>
+    <div class="action-box">
+      <b>⚠️ 수시 합격자 이중등록 금지 원칙</b>
+      <ul>
+        <li><b>Case A. 서울대 첨단융합학부 선택 시:</b> ① <code>12.21(월) 09:00 ~ 12.23(수) 16:00</code> 서울대 온라인 문서등록 &amp; <b>합격증 출력</b> 완료 (<a href="snu.html" style="text-decoration:underline;font-weight:800;">snu.html</a>) → ② KAIST 입학정보시스템에서 <b>등록포기서 제출</b> (포기 기한 내 처리, 이중등록 방지).</li>
+        <li><b>Case B. KAIST(전기및전자공학부 진학 목표) 선택 시:</b> 서울대·POSTECH·DGIST·UNIST 문서등록을 하지 않으면 자동 등록 포기 처리되며, KAIST 잔여 일정(<a href="kaist_2027.html" style="text-decoration:underline;font-weight:800;">kaist_2027.html</a> — <code>12.21 18:00</code> 영어평가 신청, <code>12.24~31</code> 포털 ID 생성 등)을 그대로 진행합니다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. 공식 홈페이지 바로가기 -->
+  <section class="card" id="links">
+    <h2 class="sec-title">🔗 두 학과 공식 홈페이지 직접 탐색</h2>
+    <p class="sec-sub">최종 결정 전 교수진 목록, 교과과정, 공지사항을 공식 사이트에서 직접 둘러보세요.</p>
+    <div class="links-grid">
+      <a class="ext-link" href="https://snuti.snu.ac.kr/" target="_blank" rel="noopener">
+        <div>🏛️ 서울대학교 첨단융합학부 (SNUTI)<small>5대 전공 소개 · 교과과정 · 실리콘밸리 프로그램 · 학사안내</small></div>
+        <span>↗</span>
+      </a>
+      <a class="ext-link" href="https://snuti.snu.ac.kr/curriculum/" target="_blank" rel="noopener">
+        <div>📚 서울대 첨단융합 교육체계 · 주전공 변경 지침<small>5대 전공 선택(인원 제한 없음) · 재학 중 1회 주전공 변경 요건</small></div>
+        <span>↗</span>
+      </a>
+      <a class="ext-link" href="https://snuti.snu.ac.kr/integrated-program/" target="_blank" rel="noopener">
+        <div>🎓 서울대 첨단융합 학사·대학원 연계과정<small>무시험 진학 · 학사/석사 단축 · 12학점 선이수 · 협약 대학원 안내</small></div>
+        <span>↗</span>
+      </a>
+      <a class="ext-link" href="https://ee.kaist.ac.kr/" target="_blank" rel="noopener">
+        <div>🎓 KAIST 전기및전자공학부 (EE)<small>6대 디비전 · 교수진 90+명 · 학부 교과과정 · URP/Co-op</small></div>
+        <span>↗</span>
+      </a>
+      <a class="ext-link" href="snu.html">
+        <div>📋 서울대 2027 입학 준비 체크리스트<small>문서등록 · 특별시험(TEPS/수학/글쓰기) · 기숙사 · 등록금</small></div>
+        <span>→</span>
+      </a>
+      <a class="ext-link" href="kaist_2027.html">
+        <div>📋 KAIST 2027 입학 준비 체크리스트<small>영어평가 · 포털 ID · 학생증 · 추가서류 · 생활관 입사</small></div>
+        <span>→</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div><strong>서울대 첨단융합학부 vs KAIST 전기및전자공학부 비교 분석</strong> · 2027학년도 최종 진학 의사결정 가이드</div>
+  <div>최종 업데이트: 2026. 12. 20.</div>
+</footer>
+
+<script>
+// 8 weighted criteria: each has intrinsic score [snu, kaist] out of 10 based on objective analysis
+const criteria = [
+  { id:'depth',    name:'🔬 하드웨어·EE 전공 깊이 & 연구실 규모', desc:'반도체·회로·시스템 정통 공학 깊이 및 90+명 단일 학부 랩 인프라', snu:7.0, kaist:10.0, def:3 },
+  { id:'fusion',   name:'🚀 다학제 융합 · 기술창업 · 신산업 탐색', desc:'AI+바이오/헬스케어/정책 융합, 3대 교과인증 트랙, 창업·기획 확장성', snu:10.0, kaist:7.5, def:3 },
+  { id:'seoul',    name:'🌆 서울 수도권 입지 & 종합대 네트워크', desc:'서울 생활권, 인문·경영·의학 등 다양한 전공 동문 교류 및 대외활동', snu:10.0, kaist:6.0, def:3 },
+  { id:'cost',     name:'💰 등록금 면제(국비장학) & 기숙사 보장', desc:'8학기 국비장학 + 대전 기숙사 100% 수용 + 경제적 부담 최소화', snu:6.5, kaist:10.0, def:3 },
+  { id:'grad',     name:'🎓 대학원 연계 · 박사 · 병역(전문연구요원)', desc:'서울대 자체 대학원 부재·전기정보 미연계(컴공/DS 등은 연계) vs KAIST EE 직결+Stipend+전문연', snu:7.5, kaist:10.0, def:3 },
+  { id:'flex',     name:'🧭 전과 · 전공 변경 자유도 & 다전공', desc:'서울대 5전공 내 자유(타단과대 전과 경쟁) vs KAIST 무학과·재학중 전과·복수전공 100% 자유', snu:7.5, kaist:10.0, def:3 },
+  { id:'global',   name:'🌍 영어 강의 적응 & 글로벌/실리콘밸리', desc:'KAIST 영어강의 몰입 환경 vs 서울대 한국어 강의+실리콘밸리 연수', snu:8.5, kaist:8.5, def:3 },
+  { id:'home',     name:'🚄 구미 본가 접근성 (왕복 이동 편의)', desc:'구미→대전 약 50분 vs 구미→서울 약 1시간 40분 이상', snu:6.5, kaist:9.5, def:3 }
+];
+
+const KEY = 'snu_vs_kaist_weights_v1';
+let weights = {};
+try { weights = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch {}
+
+function getWeight(c){ return Number(weights[c.id] ?? c.def); }
+
+function renderSliders(){
+  const grid = document.getElementById('sliderGrid');
+  grid.innerHTML = criteria.map(c => {
+    const w = getWeight(c);
+    return `
+      <div class="slider-item">
+        <div class="slider-top">
+          <span class="slider-name">${c.name}</span>
+          <span class="slider-val" id="val-${c.id}">중요도 ${w} / 5</span>
+        </div>
+        <div class="slider-desc">${c.desc}</div>
+        <input type="range" min="1" max="5" step="1" value="${w}" data-id="${c.id}" aria-label="${c.name} 중요도">
+      </div>
+    `;
+  }).join('');
+
+  grid.querySelectorAll('input[type=range]').forEach(inp => {
+    inp.addEventListener('input', e => {
+      const id = e.target.dataset.id;
+      const val = Number(e.target.value);
+      weights[id] = val;
+      document.getElementById(`val-${id}`).textContent = `중요도 ${val} / 5`;
+      try { localStorage.setItem(KEY, JSON.stringify(weights)); } catch {}
+      updateScore();
+    });
+  });
+}
+
+function updateScore(){
+  let snuSum = 0, kaistSum = 0;
+  criteria.forEach(c => {
+    const w = getWeight(c);
+    snuSum += c.snu * w;
+    kaistSum += c.kaist * w;
+  });
+  const total = snuSum + kaistSum || 1;
+  const snuPct = Math.round((snuSum / total) * 100);
+  const kaistPct = 100 - snuPct;
+
+  document.getElementById('snuPct').textContent = `${snuPct}% (${snuSum.toFixed(1)}점)`;
+  document.getElementById('kaistPct').textContent = `${kaistPct}% (${kaistSum.toFixed(1)}점)`;
+  document.getElementById('snuBar').style.width = `${snuPct}%`;
+  document.getElementById('kaistBar').style.width = `${kaistPct}%`;
+
+  const diff = snuSum - kaistSum;
+  const vEl = document.getElementById('verdictText');
+  if (Math.abs(diff) < 3) {
+    vEl.textContent = '⚖️ 두 학교가 거의 동점입니다! 1학년 캠퍼스 생활(서울 종합대 vs 대전 몰입형 연구) 선호도로 결정해 보세요.';
+  } else if (diff > 0) {
+    vEl.textContent = `🏛️ 현재 중요도 기준으로는 「서울대 첨단융합학부」가 +${diff.toFixed(1)}점 더 잘 맞습니다!`;
+  } else {
+    vEl.textContent = `🎓 현재 중요도 기준으로는 「KAIST 전기및전자공학부」가 +${Math.abs(diff).toFixed(1)}점 더 잘 맞습니다!`;
+  }
+}
+
+document.getElementById('btnReset').addEventListener('click', () => {
+  weights = {};
+  try { localStorage.removeItem(KEY); } catch {}
+  renderSliders();
+  updateScore();
+});
+
+renderSliders();
+updateScore();
+</script>
+</body>
+</html>
