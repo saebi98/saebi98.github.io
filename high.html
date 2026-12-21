@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오상고등학교 2027 신입생 입학 준비 | 교복·통학버스·기숙사·일정 안내</title>
+<style>
+:root{
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#1e293b;
+  --muted:#64748b;
+  --line:#e2e8f0;
+  --navy:#0f172a;
+  --primary:#0f4c81;
+  --primary-soft:#eff6ff;
+  --primary-border:#bfdbfe;
+  --teal:#096878;
+  --teal-soft:#f0fdfa;
+  --teal-border:#99f6e4;
+  --amber:#b45309;
+  --amber-soft:#fffbeb;
+  --amber-border:#fde68a;
+  --rose:#be123c;
+  --rose-soft:#fff1f2;
+  --rose-border:#fecdd3;
+  --green:#15803d;
+  --green-soft:#f0fdf4;
+  --green-border:#bbf7d0;
+  --shadow:0 4px 18px rgba(15,23,42,.06);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  line-height:1.65;
+  font-size:15px;
+}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+button{cursor:pointer}
+
+/* Hero */
+.hero{
+  background:linear-gradient(125deg,#0c2240 0%,#0f4c81 48%,#096878 100%);
+  color:#fff;
+  padding:32px 20px 28px;
+}
+.hero-inner{max-width:1160px;margin:0 auto}
+.top-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.nav-links{display:flex;gap:8px;flex-wrap:wrap}
+.nav-links a{
+  background:rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.25);
+  color:#fff;padding:5px 11px;border-radius:7px;font-size:12.5px;font-weight:700;
+}
+.nav-links a:hover{background:rgba(255,255,255,.26)}
+.hero-tags{display:flex;gap:7px;flex-wrap:wrap}
+.htag{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  color:#f8fafc;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;
+}
+.htag.win{background:rgba(16,185,129,.25);border-color:rgba(110,231,183,.55);color:#d1fae5}
+.hero h1{margin:0 0 8px;font-size:clamp(22px,3.5vw,33px);font-weight:900;letter-spacing:-.5px;line-height:1.25}
+.hero p.lead{margin:0;color:#dbeafe;font-size:14.5px;max-width:860px}
+
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.kpi-box{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  border-radius:12px;padding:13px 15px;backdrop-filter:blur(6px);
+}
+.kpi-box .k-label{font-size:11.8px;font-weight:700;color:#bae6fd}
+.kpi-box .k-val{font-size:18px;font-weight:900;color:#fff;margin:3px 0 3px;line-height:1.25}
+.kpi-box .k-sub{font-size:12px;color:#e2e8f0;line-height:1.4}
+
+/* Sticky Subnav */
+.subnav-wrap{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.subnav{
+  max-width:1160px;margin:0 auto;display:flex;gap:6px;
+  overflow-x:auto;padding:10px 16px;scrollbar-width:none;
+}
+.subnav::-webkit-scrollbar{display:none}
+.subnav a{
+  flex:0 0 auto;padding:6px 13px;border-radius:999px;
+  border:1px solid var(--line);background:#f8fafc;
+  font-size:13px;font-weight:700;color:#334155;
+}
+.subnav a:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+
+main{max-width:1160px;margin:0 auto;padding:22px 16px 56px}
+
+/* Focus Alert */
+.focus{
+  background:linear-gradient(180deg,#fffbeb 0%,#fff 100%);
+  border:1px solid var(--amber-border);
+  border-left:5px solid #d97706;
+  border-radius:var(--radius);
+  padding:18px 20px;margin-bottom:20px;box-shadow:var(--shadow);
+}
+.focus strong.f-head{display:block;font-size:16px;font-weight:900;color:#92400e;margin-bottom:8px}
+.focus p{margin:5px 0;font-size:14px;color:#334155}
+.focus .f-links{margin-top:10px;display:flex;gap:10px;flex-wrap:wrap}
+.btn-link{
+  display:inline-flex;align-items:center;gap:5px;
+  background:var(--primary);color:#fff;
+  padding:6px 13px;border-radius:8px;font-size:13px;font-weight:700;
+}
+.btn-link.sec{background:#fff;color:var(--primary);border:1px solid var(--primary-border)}
+.btn-link:hover{opacity:.92}
+
+/* Cards */
+section.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:24px;margin-bottom:20px;
+  box-shadow:var(--shadow);scroll-margin-top:62px;
+}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.sec-title{margin:0 0 4px;font-size:19.5px;font-weight:900;color:var(--navy);display:flex;align-items:center;gap:8px}
+.sec-sub{margin:0;font-size:13.3px;color:var(--muted)}
+.src-pill{font-size:11.5px;font-weight:700;color:#475569;background:#f1f5f9;border:1px solid var(--line);padding:3px 9px;border-radius:999px}
+
+/* Checklist Overview & Toolbar */
+.overview{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;margin-bottom:16px}
+.ov-box{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:13px 15px}
+.ov-box b{display:block;font-size:18px;font-weight:900;color:var(--navy)}
+.ov-box span{font-size:12.5px;color:var(--muted)}
+.progress{height:7px;background:#e2e8f0;border-radius:999px;margin-top:8px;overflow:hidden}
+.progress>div{height:100%;background:linear-gradient(90deg,var(--primary),var(--teal));width:0;transition:width .2s}
+
+.toolbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{
+  padding:6px 12px;border-radius:8px;border:1px solid var(--line);
+  background:#f8fafc;font-size:13px;font-weight:700;color:#334155;
+}
+.tabs button[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tools label{font-size:13px;font-weight:700;color:#475569;display:inline-flex;align-items:center;gap:5px;cursor:pointer}
+.tools button{
+  padding:6px 11px;border-radius:8px;border:1px solid var(--line);
+  background:#fff;font-size:12.5px;font-weight:700;color:#334155;
+}
+.tools button:hover{border-color:var(--primary);color:var(--primary)}
+
+.month-h{margin:18px 0 8px;font-size:15.5px;font-weight:900;color:var(--primary);padding-bottom:5px;border-bottom:2px solid var(--primary-soft)}
+.task{
+  display:grid;grid-template-columns:155px 1fr;gap:14px;
+  padding:14px 15px;border:1px solid var(--line);border-left:4px solid var(--primary);
+  border-radius:10px;background:#fff;margin-bottom:10px;
+}
+.task.cond{border-left-color:var(--teal)}
+.task.opt{border-left-color:#94a3b8}
+.task.done{background:#f8fafc;border-left-color:#94a3b8;opacity:.78}
+.task.done h3{text-decoration:line-through;color:var(--muted)}
+.t-date{font-weight:800;font-size:13.5px;color:var(--primary)}
+.t-date small{display:block;font-weight:600;font-size:11.8px;color:var(--muted);margin-top:2px}
+.t-head{display:flex;align-items:flex-start;gap:10px}
+.t-head input{width:19px;height:19px;margin-top:3px;accent-color:var(--primary);flex:none}
+.t-head h3{margin:2px 0 4px;font-size:15.5px;font-weight:800;color:var(--navy);line-height:1.35}
+.pill{display:inline-block;padding:1px 7px;border-radius:5px;font-size:11px;font-weight:800}
+.pill.req{background:#fee2e2;color:#b91c1c}
+.pill.cond{background:#ccfbf1;color:#0f766e}
+.pill.opt{background:#f1f5f9;color:#475569}
+.t-desc{margin:6px 0 0;padding-left:18px;font-size:13.4px;color:#334155}
+.t-desc li{margin-bottom:3px}
+.t-act{display:inline-block;margin-top:7px;font-size:12.5px;font-weight:800;color:var(--primary);text-decoration:underline;text-underline-offset:3px}
+
+/* Grids & Panels */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.panel{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:#fff}
+.panel.soft{background:#f8fafc}
+.panel.blue{border-top:4px solid var(--primary)}
+.panel.teal{border-top:4px solid var(--teal)}
+.panel.amber{border-top:4px solid #d97706}
+.panel.rose{border-top:4px solid var(--rose)}
+.panel h3{margin:0 0 8px;font-size:15.5px;font-weight:800;color:var(--navy)}
+.panel p{margin:0 0 7px;font-size:13.6px;color:#334155}
+.panel ul{margin:6px 0 0;padding-left:18px;font-size:13.4px;color:#334155}
+.panel li{margin-bottom:4px}
+
+.callout{
+  margin-top:12px;padding:12px 15px;border-radius:10px;
+  background:var(--primary-soft);border:1px solid var(--primary-border);
+  font-size:13.4px;color:#1e3a8a;
+}
+.callout.warn{background:var(--amber-soft);border-color:var(--amber-border);color:#92400e}
+
+/* Tables */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table.tbl{width:100%;border-collapse:collapse;font-size:13.3px}
+table.tbl th,table.tbl td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.tbl thead th{background:#f1f5f9;font-weight:800;color:var(--navy);white-space:nowrap}
+table.tbl tr:last-child td{border-bottom:0}
+table.tbl .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+table.tbl .total-row td{background:#eff6ff;font-weight:900;color:var(--primary)}
+
+/* Bus Search & Cards */
+.bus-search-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.bus-search{
+  flex:1;min-width:220px;padding:9px 13px;border-radius:9px;
+  border:1px solid #cbd5e1;font-size:13.8px;background:#fff;
+}
+.quick-chips{display:flex;gap:6px;flex-wrap:wrap}
+.qchip{
+  padding:5px 10px;border-radius:999px;border:1px solid var(--line);
+  background:#f8fafc;font-size:12px;font-weight:700;color:#334155;
+}
+.qchip:hover,.qchip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.bus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.bus-card{
+  border:1px solid var(--line);border-radius:11px;padding:13px 14px;background:#fff;
+}
+.bus-card.highlight{border-color:var(--primary);background:#f8fbff}
+.bus-card.hidden{display:none}
+.bus-card h4{margin:0 0 8px;font-size:14.5px;font-weight:900;color:var(--primary);display:flex;justify-content:space-between;align-items:center}
+.bus-stops{margin:0;padding:0;list-style:none;font-size:12.8px}
+.bus-stops li{display:flex;gap:8px;padding:3px 0;border-bottom:1px dashed #e2e8f0}
+.bus-stops li:last-child{border-bottom:0}
+.bus-time{flex:none;width:38px;font-weight:800;color:var(--teal);font-variant-numeric:tabular-nums}
+
+details{border:1px solid var(--line);border-radius:10px;padding:12px 15px;background:#f8fafc;margin-top:12px}
+summary{font-weight:800;font-size:14px;color:var(--navy);cursor:pointer}
+
+footer{
+  max-width:1160px;margin:0 auto;padding:0 16px 44px;
+  font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;
+}
+
+@media (max-width:960px){
+  .kpi-grid,.bus-grid{grid-template-columns:repeat(2,1fr)}
+  .overview,.grid-3{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+  .kpi-grid,.grid-2,.bus-grid{grid-template-columns:1fr}
+  .task{grid-template-columns:1fr;gap:6px}
+  section.card{padding:18px 14px}
+}
+@media print{
+  .subnav-wrap,.nav-links,.toolbar,.bus-search-row{display:none}
+  section.card{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="top-bar">
+      <div class="nav-links">
+        <a href="index.html">← 메인 허브</a>
+        <a href="winter.html">❄️ 윈터스쿨</a>
+        <a href="vacation.html">📅 통합 캘린더</a>
+      </div>
+      <div class="hero-tags">
+        <span class="htag win">🎉 2027 오상고 합격</span>
+        <span class="htag">기준일 2026.12.22</span>
+        <span class="htag">입학안내 · 교복 가정통신문 기반</span>
+      </div>
+    </div>
+    <h1>🏫 오상고등학교 2027 신입생 입학 준비</h1>
+    <p class="lead">
+      2027학년도 오상고등학교 신입생 입학안내 자료(2026.12.18)와 교복 학교주관 공동구매 가정통신문(2026.12.17)을 통합 정리한 체크리스트입니다.
+    </p>
+
+    <div class="kpi-grid">
+      <div class="kpi-box">
+        <div class="k-label">교복 치수 계측 (스쿨룩스 구미점)</div>
+        <div class="k-val">12.30 ~ 01.12</div>
+        <div class="k-sub">동복 307,000원 · 12.31 16시~1.1 휴무</div>
+      </div>
+      <div class="kpi-box">
+        <div class="k-label">통학버스 · 기숙사 신청</div>
+        <div class="k-val">01.04 ~ 01.15</div>
+        <div class="k-sub">통학버스 네이버 폼 / 기숙사 행정실 신청</div>
+      </div>
+      <div class="kpi-box">
+        <div class="k-label">학반 · 기숙사 배정 발표</div>
+        <div class="k-val">2027. 02. 23(화)</div>
+        <div class="k-sub">학반 홈페이지 / 기숙사 문자 안내</div>
+      </div>
+      <div class="kpi-box">
+        <div class="k-label">입학식 &amp; 신입생 OT</div>
+        <div class="k-val">03.02 ~ 03.03</div>
+        <div class="k-sub">08:00 등교 · 11:00 입학식 · 교과서 배부</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="subnav-wrap" aria-label="섹션 바로가기">
+  <div class="subnav">
+    <a href="#checklist">1. 준비 체크리스트</a>
+    <a href="#uniform">2. 교복 · 체육복</a>
+    <a href="#schedule">3. 입학식 · 일과표</a>
+    <a href="#bus">4. 통학버스 노선(1~12호차)</a>
+    <a href="#dorm">5. 기숙사 · 급식</a>
+    <a href="#study">6. 교과서 · EOS · 문의처</a>
+  </div>
+</nav>
+
+<main>
+  <section class="focus">
+    <strong class="f-head">⚠️ 가족 일정 연계 핵심 체크 포인트 (2026.12.22 기준)</strong>
+    <p><b>① 교복 치수 계측 일정 주의:</b> 계측 기간은 <b>2026.12.30.(수) ~ 2027.01.12.(화)</b>이며, <b>12.31 16:00 ~ 1.1 휴무</b>입니다. 12.31(목) QUETTA 윈터스쿨 입소 일정과 겹치므로, <b>입소 전날인 12.30(수)</b> 또는 <b>중학교 졸업식 외출일(01.06 수)</b>에 스쿨룩스 구미점(11:00~18:00) 방문을 권장합니다.</p>
+    <p><b>② 통학버스 수요조사 &amp; 기숙사 신청:</b> 통학버스는 <b>2027.01.04(월) ~ 01.15(금)</b> 네이버 폼으로 신청, 기숙사는 <b>01.15(금)까지</b> 개별 신청(054-471-5037)입니다.</p>
+    <p><b>③ 입학식(03.02 화 08:00):</b> 교복 착용 및 <b>교과서 20권 일괄 수령용 가방</b>을 반드시 지참해야 합니다.</p>
+    <div class="f-links">
+      <a class="btn-link" href="https://m.site.naver.com/2n9iC" target="_blank" rel="noopener">🚌 통학버스 신청 (네이버 폼) ↗</a>
+      <a class="btn-link sec" href="https://www.ebsi.co.kr" target="_blank" rel="noopener">📚 EBSi 기출학습 ↗</a>
+      <a class="btn-link sec" href="https://www.exam4you.com/" target="_blank" rel="noopener">🔤 Exam4You 영어 ↗</a>
+    </div>
+  </section>
+
+  <!-- 1. 체크리스트 -->
+  <section id="checklist" class="card">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">1. 신입생 입학 준비 체크리스트</h2>
+        <p class="sec-sub">완료 체크는 이 브라우저에 자동 저장됩니다. 필수·해당자·선택 필터로 일정을 관리하세요.</p>
+      </div>
+      <span class="src-pill">2026.12.30 ~ 2027.03.24</span>
+    </div>
+
+    <div class="overview">
+      <div class="ov-box">
+        <b id="count">0 / 0</b>
+        <span>필수 항목 완료</span>
+        <div class="progress"><div id="progress"></div></div>
+      </div>
+      <div class="ov-box">
+        <b>12.30(수) ~ 01.12(화)</b>
+        <span>교복 치수 계측 (스쿨룩스 구미점)</span>
+      </div>
+      <div class="ov-box">
+        <b>03.02(화) 08:00 등교</b>
+        <span>입학식(11:00) · OT(3.2~3.3)</span>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="tabs" aria-label="일정 분류">
+        <button data-filter="all" aria-pressed="true">전체</button>
+        <button data-filter="req" aria-pressed="false">필수</button>
+        <button data-filter="cond" aria-pressed="false">해당자</button>
+        <button data-filter="opt" aria-pressed="false">선택</button>
+      </div>
+      <div class="tools">
+        <label><input type="checkbox" id="hideDone"> 완료 숨김</label>
+        <button id="downloadIcs">📅 캘린더 저장(.ics)</button>
+        <button id="printBtn">🖨️ 인쇄</button>
+      </div>
+    </div>
+
+    <div id="timeline"></div>
+  </section>
+
+  <!-- 2. 교복 · 체육복 -->
+  <section id="uniform" class="card">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">2. 교복 학교주관 공동구매 &amp; 체육복 안내</h2>
+        <p class="sec-sub">동복 공동구매 가격 307,000원(스쿨뱅킹 추후 납부) · 하복은 생활복(체육복)으로 대체됩니다.</p>
+      </div>
+      <span class="src-pill">교복 가정통신문 (2026.12.17) · 입학안내 6항</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel blue">
+        <h3>👔 동복 공동구매 세부 일정 및 방법</h3>
+        <ul>
+          <li><b>교복 가격:</b> <b>307,000원</b> (공동구매 신청 학생, 추후 스쿨뱅킹 계좌이체 납부)</li>
+          <li><b>구매 절차:</b> 스쿨룩스 구미점 직접 방문 → 치수 계측 → 스쿨뱅킹 추후 납부</li>
+          <li><b>치수 계측 기간:</b> <b>2026.12.30.(수) ~ 2027.01.12.(화)</b><br><span style="color:var(--rose);font-weight:700">※ 2026.12.31. 16:00 ~ 2027.1.1. 휴무</span></li>
+          <li><b>계측 장소:</b> <b>스쿨룩스 구미점</b> (구미시 송선로 397 · 영업시간 <b>11:00 ~ 18:00</b>)</li>
+          <li><b>교복 수령:</b> <b>2월 중순</b> 개별 문자 안내 (매장 직접 수령 · 불가 시 매장 문의)</li>
+          <li><b>추가 구매:</b> 품목별 추가 구매는 계측 시 매장 현장 결제</li>
+          <li><b>문의처:</b> <a href="tel:0544581318" style="color:var(--primary);font-weight:700">054-458-1318</a> / 010-8855-2360 / 010-3939-2360</li>
+        </ul>
+        <div class="callout warn">
+          <strong>치수 측정 유의사항:</strong> 가능하면 평일 방문 권장(주말 집중 방지). 청소년기 성장을 고려해 여유 있게 측정하세요.
+        </div>
+      </div>
+
+      <div class="panel teal">
+        <h3>📋 동복 품목별 단가표</h3>
+        <div class="table-wrap">
+          <table class="tbl">
+            <thead>
+              <tr><th>구분</th><th>품목 (남/여)</th><th class="num">가격(원)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>동복</td><td>야구점퍼</td><td class="num">120,000</td></tr>
+              <tr><td>동복</td><td>니트조끼</td><td class="num">52,000</td></tr>
+              <tr><td>동복</td><td>바지 / 치마</td><td class="num">82,000</td></tr>
+              <tr><td>동복</td><td>셔츠 / 블라우스</td><td class="num">53,000</td></tr>
+              <tr class="total-row"><td colspan="2">합계 (동복 1세트)</td><td class="num">307,000</td></tr>
+              <tr><td>부속</td><td>넥타이 (1set 구매 시)</td><td class="num">무료 (추가 9,000)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:10px;font-size:13px;color:var(--muted)">※ <b>하복은 생활복(체육복)으로 대체</b>합니다.</p>
+      </div>
+    </div>
+
+    <div class="panel soft" style="margin-top:16px">
+      <h3>🏃 신입생 체육복 구매 및 지원비 안내</h3>
+      <p>체육복 가격은 미정이며, 가격·사이즈·재고 등 세부 사항은 아래 판매 업체에 직접 문의하세요. <b>체육복 지원비 1인당 100,000원</b>이 2027년 3월 중 지급 예정(확정 아님)입니다.</p>
+      <div class="table-wrap" style="margin-top:8px">
+        <table class="tbl">
+          <thead><tr><th>업체명</th><th>주소</th><th>연락처</th></tr></thead>
+          <tbody>
+            <tr><td><b>바른손 문구</b></td><td>구미시 장천면 강동로 163</td><td><a href="tel:0544710086" style="color:var(--primary);font-weight:700">054-471-0086</a></td></tr>
+            <tr><td><b>스쿨룩스</b></td><td>구미시 송선로 397</td><td><a href="tel:0544581318" style="color:var(--primary);font-weight:700">054-458-1318</a></td></tr>
+            <tr><td><b>스마트 교복</b></td><td>구미시 송선로 399</td><td><a href="tel:0544538755" style="color:var(--primary);font-weight:700">054-453-8755</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 학반 · 입학식 · 일과표 -->
+  <section id="schedule" class="card">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">3. 학반 배정 · 입학식 · 학교 일과 운영표</h2>
+        <p class="sec-sub">입학식 당일 첫 등교 및 교과서 배부, 3.2~3.3 신입생 OT, 3.4부터 야간 자기주도적학습이 시작됩니다.</p>
+      </div>
+      <span class="src-pill">입학안내 1항 · 3항</span>
+    </div>
+
+    <div class="grid-3" style="margin-bottom:16px">
+      <div class="panel blue">
+        <h3>📢 학반 배정 발표</h3>
+        <ul>
+          <li><b>발표일:</b> 2027년 2월 23일(화) 홈페이지 안내</li>
+          <li><b>학급 편성 고려사항(학교폭력 등):</b> 2027.01.29(금) 16:00까지 교무지원센터(054-471-5391) 연락</li>
+        </ul>
+      </div>
+      <div class="panel teal">
+        <h3>🎓 입학식 &amp; 신입생 OT</h3>
+        <ul>
+          <li><b>입학식:</b> 2027.03.02(화) <b>08:00</b> 교실 입실 · <b>11:00</b> 체육관</li>
+          <li><b>OT 기간:</b> 03.02(화) ~ 03.03(수) (08:00 등교 / 18:30 하교)</li>
+          <li><b>복장·준비:</b> 교복 착용 · 교과서 수령용 가방 지참</li>
+        </ul>
+      </div>
+      <div class="panel amber">
+        <h3>🌙 자기주도학습 &amp; 방과후</h3>
+        <ul>
+          <li><b>자기주도적학습:</b> 2027.03.04(목) 시작 · <b>22:00 종료</b></li>
+          <li><b>방과후학교:</b> 추후 안내 예정</li>
+          <li><b>통학버스:</b> 신청자에 한해 OT부터 탑승 가능</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <h3 style="margin:0 0 8px;font-size:15px;font-weight:800;color:var(--navy)">평일 일과 (월 ~ 금)</h3>
+        <div class="table-wrap">
+          <table class="tbl">
+            <thead><tr><th>시간</th><th>교시</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><td>08:00 ~ 08:10</td><td>0교시</td><td>아침 조례</td></tr>
+              <tr><td>08:20 ~ 12:10</td><td>1 ~ 4교시</td><td>50분 수업 / 10분 휴식</td></tr>
+              <tr><td>12:10 ~ 13:10</td><td>점심시간</td><td>3학년 12:10 · 2학년 12:20 · <b>1학년 12:30</b></td></tr>
+              <tr><td>13:10 ~ 15:00</td><td>5 ~ 6교시</td><td>오후 정규 수업</td></tr>
+              <tr><td>15:00 ~ 15:20</td><td>청소·종례</td><td></td></tr>
+              <tr><td>15:20 ~ 18:10</td><td>7 ~ 9교시</td><td>방과후 / 심화 수업</td></tr>
+              <tr><td>18:10 ~ 19:10</td><td>저녁시간</td><td>3학년 18:10 · 2학년 18:20 · <b>1학년 18:25</b></td></tr>
+              <tr><td>19:10 ~ 20:30</td><td>야자 1부</td><td>80분 · <b>스쿨버스 1차 하교 18:30</b> (연합고사일 17:40)</td></tr>
+              <tr><td>20:40 ~ 22:00</td><td>야자 2부</td><td>80분 · <b>스쿨버스 2차 하교 22:10</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin:0 0 8px;font-size:15px;font-weight:800;color:var(--navy)">토요일 · 공휴일 자기주도적학습</h3>
+        <div class="table-wrap">
+          <table class="tbl">
+            <thead><tr><th>시간</th><th>교시</th><th>비고</th></tr></thead>
+            <tbody>
+              <tr><td>08:20 ~ 10:10</td><td>1교시 (110분)</td><td>스쿨버스 등교 <b>08:10</b></td></tr>
+              <tr><td>10:20 ~ 12:10</td><td>2교시 (110분)</td><td>스쿨버스 1차 하교 <b>12:20</b></td></tr>
+              <tr><td>12:10 ~ 13:20</td><td>점심시간 (70분)</td><td></td></tr>
+              <tr><td>13:20 ~ 15:10</td><td>3교시 (110분)</td><td></td></tr>
+              <tr><td>15:30 ~ 17:20</td><td>4교시 (110분)</td><td>스쿨버스 2차 하교 <b>17:30</b></td></tr>
+              <tr><td>17:20 ~ 18:30</td><td>저녁시간 (70분)</td><td></td></tr>
+              <tr><td>18:30 ~ 19:40</td><td>5교시 (70분)</td><td></td></tr>
+              <tr><td>19:50 ~ 21:00</td><td>6교시 (70분)</td><td>스쿨버스 3차 하교 <b>21:10</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:8px;font-size:12.5px;color:var(--muted)">※ 토요일·공휴일 스쿨버스 운행은 신청자 수에 따라 변동될 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 통학버스 노선 -->
+  <section id="bus" class="card">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">4. 신입생 통학버스 신청 &amp; 노선 안내 (1~12호차)</h2>
+        <p class="sec-sub">2027.01.04(월) ~ 01.15(금) 네이버 폼 신청 · 아래 노선은 2026 기준이며 2027 신학기에 수요를 반영해 조정됩니다.</p>
+      </div>
+      <span class="src-pill">행정실 054-471-5037</span>
+    </div>
+
+    <div class="panel soft" style="margin-bottom:14px">
+      <ul>
+        <li><b>신청 기간:</b> <b>2027. 1. 4.(월) ~ 2027. 1. 15.(금)</b> — <a href="https://m.site.naver.com/2n9iC" target="_blank" rel="noopener" style="color:var(--primary);font-weight:800;text-decoration:underline">네이버 폼 신청서 작성 바로가기 ↗</a></li>
+        <li><b>운행 시간:</b> 등교 08:00 이전 도착 / <b>하교 1차 18:30</b>(방과후 종료 후) / <b>하교 2차 22:10</b>(야자 종료 후)</li>
+        <li><b>탑승 방법:</b> 학기 초 행정실 발행 <b>임시 승차권</b> 지참 → 입학 후 <b>학생증(스쿨버스 카드 기능 탑재)</b> 발급 시 학생증 탑승</li>
+      </ul>
+    </div>
+
+    <div class="bus-search-row">
+      <input type="text" id="busSearch" class="bus-search" placeholder="정류장·아파트명 검색 (예: 옥계, 현진, 우미린, 산동, 인덕...)">
+      <div class="quick-chips">
+        <button class="qchip active" data-q="">전체 (12)</button>
+        <button class="qchip" data-q="옥계">옥계</button>
+        <button class="qchip" data-q="현진">현진</button>
+        <button class="qchip" data-q="우미린">우미린</button>
+        <button class="qchip" data-q="산동">산동/인덕</button>
+        <button class="qchip" data-q="구평">구평/진평</button>
+      </div>
+    </div>
+
+    <div class="bus-grid" id="busGrid"></div>
+  </section>
+
+  <!-- 5. 기숙사 · 급식 -->
+  <section id="dorm" class="card">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">5. 신입생 기숙사 &amp; 급식 신청 안내</h2>
+        <p class="sec-sub">겨울방학 중 기숙사 공사가 예정되어 있어 공사 상황에 따라 일정이 변경될 수 있습니다.</p>
+      </div>
+      <span class="src-pill">입학안내 6~7항 · 행정실 054-471-5037</span>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel blue">
+        <h3>🛏️ 기숙사 신청 · 배정 · 입실 일정</h3>
+        <ul>
+          <li><b>신청 마감:</b> <b>2027.01.15.(금)</b>까지 개별 신청 (행정실 054-471-5037 또는 QR)</li>
+          <li><b>배정 확인:</b> <b>2027.02.23.(화)</b> 10:00 이후 학생·학부모 휴대전화 문자 발송 (4인 1실 원칙)</li>
+          <li><b>입사 취소 마감:</b> 배정 후 취소 시 <b>2027.02.25.(목) 16:00</b>까지 반드시 학교 연락</li>
+          <li><b>입실 일시:</b> <b>2027.03.01.(월) 18:30 ~ 19:30</b></li>
+          <li><b>필수 제출 서류:</b> ① 기숙사 입실원서 1부(홈페이지 → 지원부서 → 기숙사) ② <b>건강진단서 1부</b>(보건소·병원 전염병 <b>결핵 X-Ray, B형간염</b> 검사)</li>
+          <li><b>우편 제출처:</b> (39453) 경북 구미시 장천면 강동로 164 오상고등학교 행정실</li>
+        </ul>
+      </div>
+
+      <div class="panel amber">
+        <h3>💳 기숙사비 · 식비 · 급식 안내</h3>
+        <ul>
+          <li><b>입사비:</b> <b>100,000원</b> (첫 달 1회 납부 · 반환 불가 · 공용 소모품비)</li>
+          <li><b>기숙사비:</b> <b>월 95,000원</b></li>
+          <li><b>기숙사 식비(조·석식):</b> 1식당 <b>4,700원 × 급식 수</b> <span style="color:var(--rose);font-weight:700">(2027학년도 인상 예정)</span></li>
+          <li><b>납부 방식:</b> 매월 <b>스쿨뱅킹(자동이체)</b> · 월초 통장 잔고 확인 필수</li>
+          <li><b>중도 퇴사 규정:</b> 전월 15~20일 식자재 입찰 전 사감교사 상담 필요 (매월 1일 이후 퇴사 시 해당 월 시설비·급식비 환불 불가)</li>
+          <li><b>일반 급식:</b> <b>중식 무상 제공</b> · 조·석식은 입학 후 희망자 신청(유상)</li>
+        </ul>
+      </div>
+    </div>
+
+    <details>
+      <summary>📌 기숙사 생활 규정 · 주말 귀가 · 준비물 및 반입금지 물품 보기</summary>
+      <div class="grid-2" style="margin-top:10px">
+        <div>
+          <p style="font-weight:800;margin:0 0 6px;color:var(--navy)">일과 및 주말 귀가·입실</p>
+          <ul style="margin:0;padding-left:18px;font-size:13.2px">
+            <li>기상·세면 06:00~06:45 / 조식·등교 07:00~07:50 / 귀사·입실 22:00 야자 종료 후</li>
+            <li><b>주말 귀가:</b> 매주 금요일 수업 종료 후 / <b>주말 입실:</b> 일요일 <b>18:30 ~ 22:00</b> 엄수 (일요일 미귀사 불허)</li>
+            <li>평일 외박(학원 등)은 사감교사 사전 상담·허가 필수</li>
+            <li>강제 퇴실 사유: 흡연·음주·절도·도박·무단 외출/외박·3일 이상 교내봉사 징계 등</li>
+          </ul>
+        </div>
+        <div>
+          <p style="font-weight:800;margin:0 0 6px;color:var(--navy)">준비물 &amp; 반입금지 물품</p>
+          <ul style="margin:0;padding-left:18px;font-size:13.2px">
+            <li><b>침구:</b> 1인용 침대 이부자리(깔고 덮을 것), 베개</li>
+            <li><b>세면·개인물품:</b> 물이 새지 않는 대야, 세면도구, 수건, 컵, 휴지, 교복·운동복, 여벌옷, 내의, 양말, 세제(필요 시)</li>
+            <li><b>반입금지:</b> 전기매트·전기요·전기이불, 커피포트, 전기스토브·냄비, 가스버너, 인화물질, 칼, 도박용품</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- 6. 교과서 · 권장학습 · EOS · 문의처 -->
+  <section id="study" class="card">
+    <div class="sec-head">
+      <div>
+        <h2 class="sec-title">6. 신입생 교과서(20권) · 권장학습 · EOS 추가선발 &amp; 문의처</h2>
+        <p class="sec-sub">교과서는 입학식 당일(3.2) 일괄 지급되며, 3월 학력평가 기준으로 EOS 추가선발이 진행됩니다.</p>
+      </div>
+      <span class="src-pill">입학안내 2항 · 4항</span>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:16px">
+      <div class="panel teal">
+        <h3>📖 입학 전 권장 학습 &amp; EOS 추가선발</h3>
+        <ul>
+          <li><b>권장 학습:</b> 국어·수학·영어 <b>최근 3개년 고1 3월 전국연합학력평가 기출문제</b> 및 동등 수준 학습</li>
+          <li><b>추천 사이트:</b> <a href="https://www.ebsi.co.kr" target="_blank" rel="noopener" style="color:var(--primary);font-weight:700;text-decoration:underline">EBSi (ebsi.co.kr) ↗</a> · 영어 <a href="https://www.exam4you.com/" target="_blank" rel="noopener" style="color:var(--primary);font-weight:700;text-decoration:underline">Exam4You ↗</a></li>
+          <li><b>EOS 추가 선발:</b> <b>2027년 3월 24일(수)</b> 실시 고1 3월 전국연합학력평가 <b>국어·수학·영어 등급 합 6 이하</b>인 학생</li>
+        </ul>
+      </div>
+
+      <div class="panel soft">
+        <h3>📞 오상고등학교 주요 문의처</h3>
+        <ul>
+          <li><b>교무지원센터 (학반·입학식·EOS):</b> <a href="tel:0544715391" style="color:var(--primary);font-weight:800">054-471-5391</a></li>
+          <li><b>행정실 (통학버스·급식·기숙사):</b> <a href="tel:0544715037" style="color:var(--primary);font-weight:800">054-471-5037</a></li>
+          <li><b>스쿨룩스 구미점 (교복 공동구매):</b> <a href="tel:0544581318" style="color:var(--primary);font-weight:800">054-458-1318</a> (구미시 송선로 397)</li>
+          <li><b>학교 주소:</b> (39453) 경북 구미시 장천면 강동로 164 오상고등학교</li>
+        </ul>
+      </div>
+    </div>
+
+    <details open>
+      <summary>📚 2027학년도 신입생 교과서 목록 (총 20권 · 3.2 입학식 당일 일괄 배부)</summary>
+      <div class="table-wrap" style="margin-top:10px">
+        <table class="tbl">
+          <thead><tr><th>교과</th><th>과목명</th><th>출판사</th><th>저자명</th></tr></thead>
+          <tbody>
+            <tr><td>국어과</td><td>공통국어1 · 공통국어2</td><td>미래엔</td><td>신유식</td></tr>
+            <tr><td>수학과</td><td>공통수학1 · 공통수학2</td><td>미래엔</td><td>황선욱</td></tr>
+            <tr><td>영어과</td><td>공통영어1 · 공통영어2</td><td>와이비엠(YBM)</td><td>박준언</td></tr>
+            <tr><td>사회과</td><td>한국사1 · 한국사2</td><td>천재교과서</td><td>정요근</td></tr>
+            <tr><td>사회과</td><td>통합사회1 · 통합사회2</td><td>미래엔</td><td>정창우</td></tr>
+            <tr><td>과학과</td><td>통합과학1 · 통합과학2</td><td>비상</td><td>심규철</td></tr>
+            <tr><td>과학과</td><td>과학탐구실험1 · 과학탐구실험2</td><td>비상</td><td>심규철</td></tr>
+            <tr><td>예술체육과</td><td>음악 / 미술</td><td>비상</td><td>이동희 외 4명 / 조익환</td></tr>
+            <tr><td>예술체육과</td><td>체육1 · 체육2</td><td>씨마스</td><td>임성철 외 10명</td></tr>
+            <tr><td>교양교과</td><td>일본어 / 한문</td><td>길벗 / 대학서림</td><td>박윤원 / 이윤찬 외 3명</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div>출처: 2027학년도 오상고등학교 신입생 입학안내 자료(2026.12.18) · 교복 학교주관 공동구매 가정통신문(2026.12.17)</div>
+  <div><a href="index.html" style="font-weight:700;color:var(--primary)">🏠 메인으로 돌아가기</a></div>
+</footer>
+
+<script>
+(function(){
+  // 1. Checklist Tasks
+  const tasks = [
+    {
+      id:'uniform-measure', s:'2026-12-30', e:'2027-01-12', time:'11:00~18:00 (12.31 16시~1.1 휴무)', type:'req',
+      title:'교복 치수 계측 방문 (스쿨룩스 구미점)',
+      desc:[
+        '장소: 스쿨룩스 구미점 (구미시 송선로 397 · 054-458-1318). 동복 1세트 307,000원(추후 스쿨뱅킹 납부).',
+        '윈터스쿨 입소(12.31)와 겹치므로 12.30(수) 입소 전날 또는 1.6(수) 졸업식 외출일 방문 권장.',
+        '품목별 추가 구매는 현장 결제 가능. 성장 고려해 여유 있게 측정.'
+      ]
+    },
+    {
+      id:'bus-apply', s:'2027-01-04', e:'2027-01-15', time:'네이버 폼 제출', type:'cond',
+      title:'신입생 통학버스 이용 수요조사 신청',
+      desc:[
+        '네이버 로그인 후 신청서 작성·제출 (집과 가까운 승차 장소 선택).',
+        '등교 08:00 이전 도착 / 하교 1차 18:30 · 2차 22:10 운행. 문의: 행정실 054-471-5037.'
+      ],
+      url:'https://m.site.naver.com/2n9iC', label:'통학버스 네이버 폼 신청하기 ↗'
+    },
+    {
+      id:'dorm-apply', s:'2027-01-04', e:'2027-01-15', time:'개별 신청 마감', type:'cond',
+      title:'기숙사 입사 신청 (희망자)',
+      desc:[
+        '2027.01.15(금)까지 행정실(054-471-5037) 또는 안내문 QR로 개별 신청.',
+        '입사비 10만원(1회) · 기숙사비 월 9.5만원 · 식비(조/석식) 1식 4,700원(2027 인상 예정).'
+      ]
+    },
+    {
+      id:'class-note', s:'2027-01-29', e:'2027-01-29', time:'16:00 마감', type:'cond',
+      title:'학급 배정 고려사항(학교폭력 등) 연락 (해당자)',
+      desc:[
+        '학급 편성 시 고려가 필요한 사항이 있는 경우 교무지원센터(054-471-5391)로 연락.'
+      ]
+    },
+    {
+      id:'uniform-pickup', s:'2027-02-15', e:'2027-02-25', time:'2월 중순 개별 문자', type:'req',
+      title:'교복 수령 & 체육복 별도 구매',
+      desc:[
+        '동복 수령: 2월 중순 개별 문자 안내 후 스쿨룩스 구미점 직접 수령 (불가 시 매장 문의).',
+        '체육복(하복 대체): 바른손 문구(471-0086) · 스쿨룩스(458-1318) · 스마트 교복(453-8755) 중 직접 구매 (3월 중 10만원 지원 예정).'
+      ]
+    },
+    {
+      id:'class-announce', s:'2027-02-23', e:'2027-02-23', time:'홈페이지 / 문자', type:'req',
+      title:'신입생 학반 배정 발표 & 기숙사 배정 확인',
+      desc:[
+        '학반 배정: 오상고등학교 홈페이지 확인.',
+        '기숙사 배정(신청자): 10:00 이후 학생·학부모 휴대전화 문자 발송 (입사 취소 마감 2.25 16:00).'
+      ]
+    },
+    {
+      id:'dorm-movein', s:'2027-03-01', e:'2027-03-01', time:'18:30~19:30', type:'cond',
+      title:'기숙사 입실 및 건강진단서 제출 (입사자)',
+      desc:[
+        '필수 제출: 기숙사 입실원서 1부 + 건강진단서 1부(보건소·병원 결핵 X-Ray, B형간염 검사).',
+        '준비물: 1인용 침구·베개, 물 안 새는 대야, 세면도구, 교복·운동복·개인물품 (전열기구 반입금지).'
+      ]
+    },
+    {
+      id:'entrance', s:'2027-03-02', e:'2027-03-03', time:'08:00 등교 / 18:30 하교', type:'req',
+      title:'입학식(3.2 11:00) & 신입생 오리엔테이션(3.2~3.3)',
+      desc:[
+        '3.2(화) 08:00까지 해당 교실 입실 (교복 착용 · 교과서 20권 일괄 배부용 가방 필수 지참).',
+        '입학식: 11:00 본교 체육관. 통학버스 신청자는 OT 기간부터 탑승 가능.'
+      ]
+    },
+    {
+      id:'yaja-start', s:'2027-03-04', e:'2027-03-04', time:'22:00 종료', type:'req',
+      title:'야간 자기주도적학습 시작 & 조·석식 신청',
+      desc:[
+        '3.4(목)부터 야간 자기주도적학습 시작(22:00 종료, 스쿨버스 2차 22:10).',
+        '입학 후 조·석식 희망 신청 및 학생증(스쿨버스 카드 기능 탑재) 발급.'
+      ]
+    },
+    {
+      id:'eos-exam', s:'2027-03-24', e:'2027-03-24', time:'3월 학평', type:'opt',
+      title:'고1 3월 전국연합학력평가 & EOS 추가선발',
+      desc:[
+        '국어·수학·영어 등급 합 6 이하 시 EOS 추가 선발 대상. 입학 전 최근 3개년 기출 학습 권장.'
+      ],
+      url:'https://www.ebsi.co.kr', label:'EBSi 기출문제 바로가기 ↗'
+    }
+  ];
+
+  const KEY = 'osang2027-checks-v1';
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch {}
+  let filter = 'all';
+  const typeLabel = { req:'필수', cond:'해당자', opt:'선택' };
+  const fmt = d => d.slice(5).replace('-', '.');
+
+  function renderTasks(){
+    const reqs = tasks.filter(t => t.type === 'req');
+    const doneReq = reqs.filter(t => !!state[t.id]).length;
+    document.getElementById('count').textContent = `${doneReq} / ${reqs.length}`;
+    document.getElementById('progress').style.width = `${reqs.length ? (doneReq/reqs.length*100) : 0}%`;
+
+    const hideDone = document.getElementById('hideDone').checked;
+    const list = tasks.filter(t => (filter === 'all' || t.type === filter) && (!hideDone || !state[t.id]));
+    let curMonth = '';
+    document.getElementById('timeline').innerHTML = list.map(t => {
+      const m = t.s.slice(0,7);
+      let mh = '';
+      if (m !== curMonth) {
+        curMonth = m;
+        mh = `<div class="month-h">${m.slice(0,4)}년 ${Number(m.slice(5))}월</div>`;
+      }
+      const isDone = !!state[t.id];
+      const dateStr = fmt(t.s) + (t.e && t.e !== t.s ? ' ~ ' + fmt(t.e) : '');
+      const linkHtml = t.url ? `<a class="t-act" href="${t.url}" target="_blank" rel="noopener">${t.label}</a>` : '';
+      return mh + `<article class="task ${t.type} ${isDone ? 'done' : ''}">
+        <div class="t-date">${dateStr}<small>${t.time || ''}</small></div>
+        <div>
+          <div class="t-head">
+            <input type="checkbox" data-id="${t.id}" ${isDone ? 'checked' : ''} aria-label="${t.title} 완료">
+            <div><span class="pill ${t.type}">${typeLabel[t.type]}</span><h3>${t.title}</h3></div>
+          </div>
+          <ul class="t-desc">${t.desc.map(x => `<li>${x}</li>`).join('')}</ul>
+          ${linkHtml}
+        </div>
+      </article>`;
+    }).join('') || '<p style="color:var(--muted);font-size:14px">표시할 일정이 없습니다.</p>';
+
+    document.querySelectorAll('#timeline input[type="checkbox"]').forEach(cb => {
+      cb.addEventListener('change', () => {
+        state[cb.dataset.id] = cb.checked;
+        try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {}
+        renderTasks();
+      });
+    });
+  }
+
+  document.querySelectorAll('.tabs button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      filter = btn.dataset.filter;
+      document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-pressed', b === btn));
+      renderTasks();
+    });
+  });
+  document.getElementById('hideDone').addEventListener('change', renderTasks);
+  document.getElementById('printBtn').addEventListener('click', () => window.print());
+
+  // ICS Export
+  document.getElementById('downloadIcs').addEventListener('click', () => {
+    const pad = s => s.replace(/-/g, '');
+    const addDay = s => {
+      const d = new Date(s + 'T00:00:00');
+      d.setDate(d.getDate() + 1);
+      return d.toISOString().slice(0,10).replace(/-/g,'');
+    };
+    const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Osang2027//KR'];
+    tasks.forEach(t => {
+      lines.push('BEGIN:VEVENT');
+      lines.push(`UID:osang2027-${t.id}@saebi98.github.io`);
+      lines.push(`DTSTART;VALUE=DATE:${pad(t.s)}`);
+      lines.push(`DTEND;VALUE=DATE:${addDay(t.e || t.s)}`);
+      lines.push(`SUMMARY:[오상고] ${t.title}`);
+      lines.push(`DESCRIPTION:${t.desc.join(' / ')}`);
+      lines.push('END:VEVENT');
+    });
+    lines.push('END:VCALENDAR');
+    const blob = new Blob([lines.join('\r\n')], { type:'text/calendar;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'osang_2027_schedule.ics';
+    a.click();
+  });
+
+  renderTasks();
+
+  // 2. Bus Routes (1~12호차)
+  const buses = [
+    { no:'1호차', area:'오상·산동·인덕', stops:[['7:10','오상 정미소 삼거리'],['7:24','산동고 정문 건너'],['7:26','인덕중학교'],['도착','오상고']] },
+    { no:'2호차', area:'산동·우미린3차', stops:[['7:20','쌍용 예가'],['7:23','골드 디움'],['7:25','우미린3차 사거리(102·104동 사이 대로변)'],['도착','오상고']] },
+    { no:'3호차', area:'황상·인동·영무예다음', stops:[['7:08','황상 종점'],['7:10','소나무유치원 입구'],['7:12','우리마트 (인동하늘채 건너)'],['7:15','남다른감자탕 건너 (구 하이마트 건너)'],['7:17','새천년사우나 건너'],['7:22','영무예다음1차 승강장'],['도착','오상고']] },
+    { no:'4호차', area:'진평·구평·칠송정', stops:[['7:11','장보고식자재'],['7:15','파리바게트 진평점'],['7:20','구평 롯데리아'],['7:22','영무예다음1차 승강장'],['7:27','칠송정 승강장'],['도착','오상고']] },
+    { no:'5호차', area:'구평부영·인덕중', stops:[['7:20','구평부영5단지 승강장'],['7:25','인덕중학교'],['도착','오상고']] },
+    { no:'6호차', area:'구포·영무·우미린3차', stops:[['7:15','구포전원 승강장'],['7:22','영무예다음1차 승강장'],['7:27','우미린3차 사거리(102·104동 사이 대로변)'],['도착','오상고']] },
+    { no:'7호차', area:'거의·옥계중·4산단', stops:[['7:12','거의 푸르지오 107동 건너 승강장'],['7:15','옥계중 건너 승강장'],['7:16','동화아파트 (소문난분식)'],['7:17','새마을금고 양포지점 (하나로부동산)'],['7:20','E편한세상 (세븐일레븐 구미4산단점)'],['도착','오상고']] },
+    { no:'8호차', area:'옥계대백·삼구·현진', stops:[['7:15','옥계대백종점'],['7:22','삼구건너 승강장'],['7:24','현진정문'],['도착','오상고']] },
+    { no:'9호차', area:'옥계부영', stops:[['7:20','옥계부영 승강장'],['도착','오상고']] },
+    { no:'10호차', area:'옥계 현진정문', stops:[['7:22','현진정문'],['도착','오상고']] },
+    { no:'11호차', area:'옥계 휴먼시아·우미린1차', stops:[['7:19','휴먼시아 승강장'],['7:20','우미린 1차 정문'],['도착','오상고']] },
+    { no:'12호차', area:'옥계 현진남문·우미린2차', stops:[['7:23','현진 남문 건너 (해마루 안경)'],['7:26','우미린2차 건너 승강장'],['도착','오상고']] }
+  ];
+
+  const busGrid = document.getElementById('busGrid');
+  const busSearch = document.getElementById('busSearch');
+  const qchips = document.querySelectorAll('.qchip');
+
+  function renderBuses(q){
+    const kw = (q || '').trim().toLowerCase();
+    busGrid.innerHTML = buses.map(b => {
+      const hay = (b.no + ' ' + b.area + ' ' + b.stops.map(s => s[1]).join(' ')).toLowerCase();
+      const match = !kw || hay.includes(kw);
+      const isOkgye = b.area.includes('옥계');
+      return `<div class="bus-card ${isOkgye ? 'highlight' : ''} ${match ? '' : 'hidden'}">
+        <h4><span>🚌 ${b.no}</span><span style="font-size:11.5px;color:var(--muted);font-weight:700">${b.area}</span></h4>
+        <ul class="bus-stops">${b.stops.map(s => `<li><span class="bus-time">${s[0]}</span><span>${s[1]}</span></li>`).join('')}</ul>
+      </div>`;
+    }).join('');
+  }
+
+  busSearch.addEventListener('input', e => {
+    qchips.forEach(c => c.classList.remove('active'));
+    renderBuses(e.target.value);
+  });
+  qchips.forEach(c => {
+    c.addEventListener('click', () => {
+      qchips.forEach(x => x.classList.remove('active'));
+      c.classList.add('active');
+      busSearch.value = c.dataset.q;
+      renderBuses(c.dataset.q);
+    });
+  });
+  renderBuses('');
+})();
+</script>
+</body>
+</html>
