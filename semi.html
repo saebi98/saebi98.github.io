@@ -1,0 +1,1569 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2031 한국 반도체 취업시장 5년 전망 리포트 | 팩트 기반 12대 직무 초정밀 분석</title>
+<style>
+:root{
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#1e293b;
+  --muted:#64748b;
+  --line:#e2e8f0;
+  --navy:#0f172a;
+  --primary:#0f3b8c;
+  --primary-soft:#eff6ff;
+  --primary-border:#bfdbfe;
+  --teal:#096878;
+  --teal-soft:#f0fdfa;
+  --teal-border:#99f6e4;
+  --violet:#6d28d9;
+  --violet-soft:#f5f3ff;
+  --violet-border:#ddd6fe;
+  --amber:#d97706;
+  --amber-soft:#fffbeb;
+  --amber-border:#fde68a;
+  --rose:#be123c;
+  --rose-soft:#fff1f2;
+  --rose-border:#fecdd3;
+  --green:#15803d;
+  --green-soft:#f0fdf4;
+  --green-border:#bbf7d0;
+  --shadow:0 4px 18px rgba(15,23,42,.06);
+  --shadow-hover:0 10px 26px rgba(15,23,42,.11);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  line-height:1.65;
+  font-size:15px;
+}
+a{color:inherit;text-decoration:none}
+button,select{font:inherit}
+
+/* Hero */
+.hero{
+  background:linear-gradient(125deg,#071329 0%,#0f2d6b 38%,#096878 75%,#134e4a 100%);
+  color:#fff;
+  padding:34px 20px 30px;
+}
+.hero-inner{max-width:1260px;margin:0 auto}
+.top-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.nav-links{display:flex;gap:8px;flex-wrap:wrap}
+.nav-links a{
+  background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.24);
+  color:#fff;
+  padding:5px 11px;
+  border-radius:7px;
+  font-size:12.5px;
+  font-weight:700;
+  transition:background .15s;
+}
+.nav-links a:hover{background:rgba(255,255,255,.25)}
+.badge-pill{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(56,189,248,.18);
+  border:1px solid rgba(125,211,252,.45);
+  color:#e0f2fe;
+  padding:5px 12px;
+  border-radius:999px;
+  font-size:12.5px;
+  font-weight:800;
+}
+.badge-pill::before{
+  content:"";width:7px;height:7px;border-radius:50%;background:#38bdf8;
+  box-shadow:0 0 0 4px rgba(56,189,248,.25);
+}
+.hero h1{margin:0 0 10px;font-size:clamp(22px,3.6vw,36px);font-weight:900;letter-spacing:-.6px;line-height:1.22}
+.hero p.lead{margin:0;color:#dbeafe;font-size:15px;max-width:920px}
+
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.kpi-box{
+  background:rgba(255,255,255,.11);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;
+  padding:15px 16px;
+  backdrop-filter:blur(6px);
+}
+.kpi-box .k-label{font-size:12px;font-weight:700;color:#bae6fd;letter-spacing:-.1px}
+.kpi-box .k-val{font-size:24px;font-weight:900;color:#fff;margin:3px 0 4px;line-height:1.2}
+.kpi-box .k-sub{font-size:12px;color:#e2e8f0;line-height:1.45}
+
+/* Sticky Subnav */
+.subnav-wrap{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.subnav{
+  max-width:1260px;margin:0 auto;
+  display:flex;gap:6px;overflow-x:auto;
+  padding:10px 16px;scrollbar-width:none;
+}
+.subnav::-webkit-scrollbar{display:none}
+.subnav a{
+  flex:0 0 auto;padding:6px 13px;border-radius:999px;
+  border:1px solid var(--line);background:#f8fafc;
+  font-size:13px;font-weight:700;color:#334155;
+  transition:all .15s;
+}
+.subnav a:hover{border-color:var(--primary);color:var(--primary);background:var(--primary-soft)}
+
+/* Main & Section Cards */
+main{max-width:1260px;margin:0 auto;padding:24px 16px 64px}
+section.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:26px;
+  margin-bottom:22px;
+  box-shadow:var(--shadow);
+  scroll-margin-top:64px;
+}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.sec-title{margin:0 0 4px;font-size:20.5px;font-weight:900;color:var(--navy);display:flex;align-items:center;gap:8px}
+.sec-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:26px;height:26px;border-radius:7px;
+  background:var(--primary);color:#fff;font-size:13px;font-weight:900;
+}
+.sec-sub{margin:0;font-size:13.5px;color:var(--muted)}
+.source-tag{
+  font-size:11.5px;font-weight:700;color:#475569;
+  background:#f1f5f9;border:1px solid var(--line);
+  padding:3px 9px;border-radius:999px;
+}
+
+/* Grids */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+
+/* Info Panels */
+.panel{
+  border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff;
+}
+.panel.soft{background:#f8fafc}
+.panel.blue{border-top:4px solid var(--primary);background:linear-gradient(180deg,#f8fbff 0%,#fff 72px)}
+.panel.teal{border-top:4px solid var(--teal);background:linear-gradient(180deg,#f2fcfb 0%,#fff 72px)}
+.panel.violet{border-top:4px solid var(--violet);background:linear-gradient(180deg,#faf7ff 0%,#fff 72px)}
+.panel.amber{border-top:4px solid var(--amber);background:linear-gradient(180deg,#fffdf5 0%,#fff 72px)}
+.panel.rose{border-top:4px solid var(--rose);background:linear-gradient(180deg,#fff5f7 0%,#fff 72px)}
+.panel h3{margin:0 0 8px;font-size:16px;font-weight:800;color:var(--navy)}
+.panel p{margin:0 0 8px;font-size:13.8px;color:#334155}
+.panel ul{margin:6px 0 0;padding-left:18px;font-size:13.6px;color:#334155}
+.panel li{margin-bottom:5px}
+
+/* Bar Charts */
+.chart-row{margin-bottom:13px}
+.chart-label{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#1e293b;margin-bottom:4px}
+.chart-track{height:22px;background:#e2e8f0;border-radius:6px;overflow:hidden;position:relative}
+.chart-fill{
+  height:100%;border-radius:6px;
+  display:flex;align-items:center;justify-content:flex-end;
+  padding-right:8px;font-size:11.5px;font-weight:800;color:#fff;
+  white-space:nowrap;
+}
+.fill-navy{background:linear-gradient(90deg,#1e3a8a,#2563eb)}
+.fill-teal{background:linear-gradient(90deg,#0f766e,#14b8a6)}
+.fill-rose{background:linear-gradient(90deg,#be123c,#f43f5e)}
+.fill-amber{background:linear-gradient(90deg,#b45309,#f59e0b)}
+.fill-violet{background:linear-gradient(90deg,#5b21b6,#8b5cf6)}
+.fill-slate{background:linear-gradient(90deg,#475569,#64748b)}
+
+.stacked-bar{
+  display:flex;height:30px;border-radius:8px;overflow:hidden;
+  border:1px solid var(--line);font-size:11.5px;font-weight:800;color:#fff;
+  margin:10px 0 10px;
+}
+.stacked-seg{display:flex;align-items:center;justify-content:center;overflow:hidden;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12.3px;font-weight:600;color:#334155}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+
+/* Callout */
+.callout{
+  margin-top:14px;padding:13px 16px;border-radius:10px;
+  background:var(--primary-soft);border:1px solid var(--primary-border);
+  font-size:13.5px;color:#1e3a8a;
+}
+.callout.warn{background:var(--amber-soft);border-color:var(--amber-border);color:#92400e}
+.callout.danger{background:var(--rose-soft);border-color:var(--rose-border);color:#9f1239}
+.callout strong{font-weight:800}
+
+/* Tables */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table.data{width:100%;border-collapse:collapse;font-size:13.2px;min-width:920px}
+table.data th,table.data td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.data thead th{background:#f1f5f9;font-weight:800;color:var(--navy);font-size:13px;white-space:nowrap}
+table.data tbody tr:hover{background:#f8fafc}
+table.data tr:last-child td{border-bottom:0}
+
+/* Badges / Chips */
+.pill{
+  display:inline-block;padding:2px 8px;border-radius:999px;
+  font-size:11.5px;font-weight:800;white-space:nowrap;
+}
+.pill-hot{background:#fee2e2;color:#b91c1c;border:1px solid #fecaca}
+.pill-high{background:#dbeafe;color:#1d4ed8;border:1px solid #bfdbfe}
+.pill-mid{background:#dcfce7;color:#15803d;border:1px solid #bbf7d0}
+.pill-shift{background:#fef3c7;color:#b45309;border:1px solid #fde68a}
+.pill-purple{background:#f3e8ff;color:#6d28d9;border:1px solid #e9d5ff}
+.pill-gray{background:#f1f5f9;color:#475569;border:1px solid #cbd5e1}
+
+/* Role Filter Tabs */
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.filter-btn{
+  padding:7px 14px;border-radius:999px;border:1px solid var(--line);
+  background:#f8fafc;color:#334155;font-size:13px;font-weight:800;
+  cursor:pointer;transition:all .15s;
+}
+.filter-btn:hover{border-color:var(--primary);color:var(--primary)}
+.filter-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* Role Deep-Dive Cards */
+.role-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.role-card{
+  border:1px solid var(--line);border-radius:13px;background:#fff;
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .16s,box-shadow .16s;
+}
+.role-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.role-card.hidden{display:none}
+.role-head{
+  padding:15px 18px 13px;border-bottom:1px solid var(--line);
+  background:linear-gradient(180deg,#f8fafc 0%,#fff 100%);
+}
+.role-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.track-tag{font-size:11.5px;font-weight:800;color:var(--teal);background:var(--teal-soft);border:1px solid var(--teal-border);padding:2px 8px;border-radius:6px}
+.track-tag.t1{color:var(--primary);background:var(--primary-soft);border-color:var(--primary-border)}
+.track-tag.t2{color:var(--teal);background:var(--teal-soft);border-color:var(--teal-border)}
+.track-tag.t3{color:var(--rose);background:var(--rose-soft);border-color:var(--rose-border)}
+.track-tag.t4{color:var(--violet);background:var(--violet-soft);border-color:var(--violet-border)}
+.track-tag.t5{color:#92400e;background:var(--amber-soft);border-color:var(--amber-border)}
+
+.role-title{margin:0;font-size:16.8px;font-weight:900;color:var(--navy);line-height:1.3}
+.role-eng{font-size:12px;color:var(--muted);font-weight:600;margin-top:2px}
+.role-body{padding:15px 18px 18px;display:flex;flex-direction:column;gap:11px;font-size:13.5px}
+
+.score-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:#f8fafc;border:1px solid var(--line);border-radius:9px;padding:9px 10px}
+.score-item .s-k{font-size:11px;color:var(--muted);font-weight:700}
+.score-item .s-v{font-size:13px;font-weight:900;color:var(--navy);margin-top:1px}
+.mini-bar{height:5px;background:#e2e8f0;border-radius:999px;margin-top:4px;overflow:hidden}
+.mini-bar>div{height:100%;border-radius:999px}
+
+.role-sec-h{font-size:12px;font-weight:800;color:#475569;text-transform:uppercase;letter-spacing:.2px;margin:0 0 4px}
+.role-body p{margin:0;color:#334155;line-height:1.58}
+.skill-chips{display:flex;flex-wrap:wrap;gap:5px}
+.skill-chip{
+  font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:6px;
+  background:#f1f5f9;color:#334155;border:1px solid #e2e8f0;
+}
+.shift-box{
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;
+  background:#f8fafc;border:1px dashed #cbd5e1;border-radius:9px;padding:10px;
+  font-size:12.6px;
+}
+.shift-box div strong{display:block;font-size:11.5px;color:#475569;margin-bottom:2px}
+.shift-box .after strong{color:var(--primary)}
+.risk-tip{
+  background:#fffbeb;border:1px solid #fde68a;border-radius:8px;
+  padding:8px 11px;font-size:12.6px;color:#78350f;
+}
+
+/* Interactive Matcher */
+.matcher-box{
+  background:linear-gradient(135deg,#f8fbff 0%,#f0fdfa 100%);
+  border:1px solid var(--primary-border);
+  border-radius:12px;padding:20px;margin-top:18px;
+}
+.matcher-controls{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0 16px}
+.matcher-controls label{display:block;font-size:12.5px;font-weight:800;color:#334155;margin-bottom:5px}
+.matcher-controls select{
+  width:100%;padding:9px 11px;border-radius:8px;
+  border:1px solid #cbd5e1;background:#fff;color:var(--navy);
+  font-size:13.5px;font-weight:600;
+}
+.match-results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.match-card{
+  background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;
+  border-top:3px solid var(--primary);
+}
+.match-card .m-rank{font-size:11.5px;font-weight:900;color:var(--primary);margin-bottom:3px}
+.match-card h4{margin:0 0 6px;font-size:14.5px;font-weight:800;color:var(--navy)}
+.match-card p{margin:0;font-size:12.8px;color:#475569;line-height:1.5}
+
+/* Footer */
+footer{
+  max-width:1260px;margin:0 auto;padding:0 16px 48px;
+  font-size:12.5px;color:var(--muted);
+}
+.src-box{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;
+}
+.src-box h3{margin:0 0 8px;font-size:14px;font-weight:800;color:var(--navy)}
+.src-box ul{margin:0;padding-left:18px;columns:2;column-gap:28px}
+.src-box li{margin-bottom:4px}
+
+@media (max-width:1024px){
+  .kpi-grid,.grid-4{grid-template-columns:repeat(2,1fr)}
+  .role-grid,.grid-3,.matcher-controls,.match-results{grid-template-columns:1fr}
+  .src-box ul{columns:1}
+}
+@media (max-width:720px){
+  .grid-2,.shift-box{grid-template-columns:1fr}
+  section.card{padding:18px 15px}
+  .kpi-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .kpi-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="top-bar">
+      <div class="nav-links">
+        <a href="index.html">← 메인 허브</a>
+        <a href="snu_vs_kaist.html">서울대 vs KAIST vs POSTECH</a>
+        <a href="univ2027.html">2027 이공계 입시 분석</a>
+      </div>
+      <span class="badge-pill">2026년 12월 기준 · 5년 전망 (2026→2031)</span>
+    </div>
+    <h1>2031 한국 반도체 취업시장 5년 전망 리포트</h1>
+    <p class="lead">
+      한국반도체산업협회(KSIA)·산업통상자원부·통계청·STEPI·글로벌 시장조사기관 및 2025~2026년 기업 공시 팩트를 기반으로,
+      향후 5년(2026→2031) 한국 반도체 산업의 인력 수급·AI 자동화 재편·글로벌 리스크와 <strong>12대 핵심 직무별 상세 전망</strong>을 분석합니다.
+    </p>
+
+    <div class="kpi-grid">
+      <div class="kpi-box">
+        <div class="k-label">2031년 총 필요 인력 (KSIA)</div>
+        <div class="k-val">30.4만 명</div>
+        <div class="k-sub">2021년 17.7만 명 대비 <strong>+12.7만 명</strong> 순증. 첨단 팹·HBM·패키징 확대 반영</div>
+      </div>
+      <div class="kpi-box">
+        <div class="k-label">2031년 예상 부족 인력</div>
+        <div class="k-val">5.4만 명</div>
+        <div class="k-sub">전체 수요의 약 <strong>18% 공백</strong>. 연간 신규 전공 공급(~5,000명)의 구조적 한계</div>
+      </div>
+      <div class="kpi-box">
+        <div class="k-label">용인 메가 클러스터 투자</div>
+        <div class="k-val">960조 원+</div>
+        <div class="k-sub">삼성(360조+) + SK하이닉스(600조 상향). 2027 첫 팹 개방 → 2030년 양산 본격화</div>
+      </div>
+      <div class="kpi-box">
+        <div class="k-label">인구·고급인력 절벽 분기점</div>
+        <div class="k-val">2030~2031년</div>
+        <div class="k-sub">학령인구 594만 명(2020 대비 -25%). 이공계 석사 2027·<strong>박사 2030 정점 후 감소</strong></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="subnav-wrap" aria-label="섹션 바로가기">
+  <div class="subnav">
+    <a href="#macro">1. 거시 수급 팩트</a>
+    <a href="#landscape">2. 산업 지형 변화</a>
+    <a href="#matrix">3. 12대 직무 총괄표</a>
+    <a href="#roles">4. 직무별 초정밀 분석</a>
+    <a href="#ai-impact">5. AI·자율팹 영향</a>
+    <a href="#companies">6. 기업군·연봉 비교</a>
+    <a href="#risks">7. 5대 구조적 리스크</a>
+    <a href="#strategy">8. 취업·진학 전략 & 매칭</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- 1. 거시 수급 팩트 -->
+<section id="macro" class="card">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-num">1</span> 거시 인력 수급 팩트체크 (2026 → 2031)</h2>
+      <p class="sec-sub">수요는 AI·HBM·용인 클러스터로 급팽창하는 반면, 공급은 학령인구 감소와 의대 쏠림으로 2030년 분기점을 맞습니다.</p>
+    </div>
+    <span class="source-tag">출처: KSIA · 산업통상자원부 · KIAT · 통계청 · STEPI</span>
+  </div>
+
+  <div class="grid-2">
+    <div class="panel blue">
+      <h3>국내 반도체 인력 규모 및 부족 전망 (2021 vs 2031)</h3>
+      <p>한국반도체산업협회(KSIA) 및 관계부처 합동 인재양성 방안에 따르면, 2031년 국내 반도체 인력 수요는 30만 명을 돌파하지만 현 공급 추세로는 5.4만 명이 부족합니다.</p>
+
+      <div class="chart-row">
+        <div class="chart-label"><span>2021년 기준 인력 규모</span><span>17.7만 명</span></div>
+        <div class="chart-track"><div class="chart-fill fill-slate" style="width:58%">17.7만</div></div>
+      </div>
+      <div class="chart-row">
+        <div class="chart-label"><span>2031년 예상 총 필요 인력</span><span>30.4만 명 (+71.8%)</span></div>
+        <div class="chart-track"><div class="chart-fill fill-navy" style="width:100%">30.4만 명</div></div>
+      </div>
+      <div class="chart-row">
+        <div class="chart-label"><span>2031년 예상 누적 부족 인력</span><span>5.4만 명 (부족률 ~18%)</span></div>
+        <div class="chart-track"><div class="chart-fill fill-rose" style="width:32%">5.4만 명 부족</div></div>
+      </div>
+
+      <ul>
+        <li><strong>정부 15만 명 양성 계획(2022~2031)의 한계:</strong> 정원 확대·계약학과·단기 교육으로 양적 확충을 추진 중이나, 감사원 및 산업계는 <strong>실무 투입 가능한 석·박사 및 숙련 설계·공정 인력의 질적 미스매치</strong>가 더 심각하다고 지적합니다.</li>
+        <li><strong>KIAT 산업기술인력 실태조사:</strong> 반도체 기술인력은 12대 주력 산업 중 가장 높은 증가세를 보이나, 수도권(경기 남부) 초집중과 지방·중소 소부장 구인난의 양극화가 고착화되었습니다.</li>
+      </ul>
+    </div>
+
+    <div class="panel teal">
+      <h3>2031년 학력별 필요 인력 구조 & 인구 절벽</h3>
+      <p>미세공정(2nm 이하)·3D 패키징·AI 칩 고도화로 <strong>학사 이상(특히 석·박사 R&amp;D)</strong> 비중이 구조적으로 확대되고 있습니다.</p>
+
+      <div class="stacked-bar" aria-label="2031년 학력별 필요 인력 비중">
+        <div class="stacked-seg" style="width:64.9%;background:#1d4ed8">학사 13.5만 (64.9%)</div>
+        <div class="stacked-seg" style="width:16.3%;background:#64748b">고졸 3.4만</div>
+        <div class="stacked-seg" style="width:11.1%;background:#7c3aed">석박 2.3만</div>
+        <div class="stacked-seg" style="width:7.7%;background:#0d9488">전문</div>
+      </div>
+      <div class="legend">
+        <span><i class="dot" style="background:#1d4ed8"></i>학사급 13.5만 (최대 비중)</span>
+        <span><i class="dot" style="background:#64748b"></i>고졸/직업계고 3.4만</span>
+        <span><i class="dot" style="background:#7c3aed"></i>석·박사급 2.3만 (최고 증가율)</span>
+        <span><i class="dot" style="background:#0d9488"></i>전문학사 1.6만</span>
+      </div>
+
+      <ul style="margin-top:14px">
+        <li><strong>학령인구 급감 (통계청):</strong> 전체 학령인구(6~21세)는 2020년 789만 명 → <strong>2030년 594만 명</strong>으로 축소. 대학 진학 연령(18~21세)은 2020년 대비 <strong>77~78% 수준</strong>으로 하락.</li>
+        <li><strong>고급 인력 정점 (STEPI):</strong> 이공계 석사 과정생은 <strong>2027년 정점</strong>, 박사 과정생은 <strong>2030년(약 4.9만 명대) 정점 후 2031년부터 본격 감소</strong> 국면 진입.</li>
+        <li><strong>정책 대응:</strong> 제5차 과학기술인재 육성·지원 기본계획(2026~2030)으로 한국형 스타이펜드·대통령과학장학금(1만 명 규모)·전문연구요원 연계 강화 중.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout">
+    <strong>핵심 결론 (Macro Takeaway):</strong> 5년 뒤(2031년) 한국 반도체 취업시장은 <strong>‘전체 일자리 부족’이 아니라 ‘고급·융합 인재의 극심한 공급 부족과 단순 직무의 자동화 축소’가 동시에 일어나는 양극화 시장</strong>입니다. 단순 스펙·일반 공채 경쟁자는 치열하지만, 첨단 패키징·AI 설계·데이터 기반 공정·소부장 R&amp;D 역량을 갖춘 인재는 <strong>역대급 공급자 우위(Seller's Market)</strong>를 누리게 됩니다.
+  </div>
+</section>
+
+<!-- 2. 산업 지형 4대 구조 변화 -->
+<section id="landscape" class="card">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-num">2</span> 2026~2031 한국 반도체 산업 지형 4대 구조 변화</h2>
+      <p class="sec-sub">앞으로 5년간 어떤 직무가 뜨고 질지를 결정하는 4가지 거시 동력입니다.</p>
+    </div>
+    <span class="source-tag">출처: WSTS · SEMI · McKinsey · 기업 발표 종합</span>
+  </div>
+
+  <div class="grid-4">
+    <div class="panel blue">
+      <h3>① 글로벌 1조 달러 시대 조기 진입</h3>
+      <p>McKinsey가 예측한 '2030년 1조 달러' 고지가 생성형·에이전틱·피지컬 AI(자율주행·로보틱스) 인프라 폭증으로 앞당겨지고 있습니다(WSTS).</p>
+      <ul>
+        <li>2030년 서버·데이터센터 반도체 비중 <strong>30% 초과</strong>(SEMI)</li>
+        <li>전체 D램 매출 중 <strong>HBM 비중 30% 상회</strong> 전망</li>
+      </ul>
+    </div>
+
+    <div class="panel rose">
+      <h3>② 전공정 한계 → 후공정(AVP) 전쟁</h3>
+      <p>2나노 이하 초미세 공정의 물리적·비용적 한계로 인해, <strong>2.5D/3D 적층·하이브리드 본딩·유리기판·칩렛</strong>이 칩 성능을 좌우하는 시대로 진입했습니다.</p>
+      <ul>
+        <li>HBM4(16단)→HBM5(20단+)로 진화하며 <strong>Base Die 파운드리 연계</strong> 필수화</li>
+        <li>패키징·테스트 인력 수요가 전 직군 중 가장 가파른 성장세</li>
+      </ul>
+    </div>
+
+    <div class="panel teal">
+      <h3>③ 용인 메가 클러스터 팹 가동</h3>
+      <p>2027년 SK하이닉스 원삼 1기 팹 클린룸 개방을 시작으로 2030년 전후 대규모 양산 라인이 본격 가동되며 경기 남부 초대형 고용 블랙홀이 형성됩니다.</p>
+      <ul>
+        <li>SK하이닉스 원삼 4기 팹: <strong>연 1.4~2만 명</strong> 고용 창출 추산</li>
+        <li>삼성 이동·남사 국가산단(360조+): 2030년대 순차 가동</li>
+      </ul>
+    </div>
+
+    <div class="panel violet">
+      <h3>④ 채용 방식의 완전한 패러다임 전환</h3>
+      <p>대규모 정기 공채와 획일적 스펙 평가가 해체되고, <strong>직무 세분화·수시 채용·AI/데이터 실무 검증</strong>이 표준으로 굳어집니다.</p>
+      <ul>
+        <li>학력·연령 제한 완화 및 프로젝트·인턴 기반 평가 확대</li>
+        <li>공정·설계 불문 <strong>Python·Spotfire·AI EDA</strong> 활용력이 기본 소양화</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 3. 12대 직무 총괄 매트릭스 -->
+<section id="matrix" class="card">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-num">3</span> 2031년 12대 반도체 핵심 직무 전망 총괄 매트릭스</h2>
+      <p class="sec-sub">5년 뒤 수요 성장성, 공급 부족도, AI 영향, 학력 장벽, 핵심 기업군을 한눈에 비교합니다.</p>
+    </div>
+    <span class="source-tag">12대 직무 · 5개 트랙 분류</span>
+  </div>
+
+  <div class="table-wrap">
+    <table class="data">
+      <thead>
+        <tr>
+          <th>트랙</th>
+          <th>세부 직무</th>
+          <th>2031 수요 전망</th>
+          <th>공급 부족도</th>
+          <th>AI·자동화 영향</th>
+          <th>주력 학력</th>
+          <th>핵심 채용 기업군</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>① 설계</strong></td>
+          <td><strong>1. SoC · AI 가속기(NPU) 아키텍처</strong></td>
+          <td><span class="pill pill-hot">폭발적 성장</span></td>
+          <td><span class="pill pill-hot">극심</span></td>
+          <td>AI 증강 (고부가화)</td>
+          <td>석·박사 중심</td>
+          <td>리벨리온, 퓨리오사AI, 삼성 S.LSI, 빅테크 ASIC</td>
+        </tr>
+        <tr>
+          <td><strong>① 설계</strong></td>
+          <td><strong>2. RTL 디지털 · AMS / 고속 I/O 설계</strong></td>
+          <td><span class="pill pill-high">고성장</span></td>
+          <td><span class="pill pill-hot">극심</span></td>
+          <td>단순 코딩 자동화 + 고난도 집중</td>
+          <td>학사·석사</td>
+          <td>삼성/SK(HBM4 PHY), 가온칩스, 에이디테크놀로지</td>
+        </tr>
+        <tr>
+          <td><strong>① 설계</strong></td>
+          <td><strong>3. 설계 검증(Verification) · EDA / DTCO</strong></td>
+          <td><span class="pill pill-high">고성장·격상</span></td>
+          <td><span class="pill pill-high">높음</span></td>
+          <td>에이전트 AI 조율·메타 검증화</td>
+          <td>학사·석사</td>
+          <td>삼성/SK, 팹리스, Synopsys·Cadence 코리아</td>
+        </tr>
+        <tr>
+          <td><strong>② 전공정</strong></td>
+          <td><strong>4. 소자·공정개발 (R&amp;D / PI)</strong></td>
+          <td><span class="pill pill-high">고성장</span></td>
+          <td><span class="pill pill-hot">극심</span></td>
+          <td>TCAD·AI 시뮬레이션 증강</td>
+          <td>석·박사 필수</td>
+          <td>삼성전자 DS, SK하이닉스 선행연구/개발</td>
+        </tr>
+        <tr>
+          <td><strong>② 전공정</strong></td>
+          <td><strong>5. 양산 공정기술 (PE: Photo/Etch/CVD)</strong></td>
+          <td><span class="pill pill-high">대규모 안정</span></td>
+          <td><span class="pill pill-mid">보통~높음</span></td>
+          <td>데이터·수율 분석 고도화</td>
+          <td>학사 중심·석사</td>
+          <td>삼성(평택·용인), SK하이닉스(이천·청주·용인)</td>
+        </tr>
+        <tr>
+          <td><strong>② 전공정</strong></td>
+          <td><strong>6. 설비기술 (TE) · 팹 인프라/유틸리티</strong></td>
+          <td><span class="pill pill-shift">대규모·양극화</span></td>
+          <td><span class="pill pill-mid">보통</span></td>
+          <td>단순정비 축소 / PdM·자율팹 확대</td>
+          <td>학사·전문학사</td>
+          <td>삼성/SK 팹, 클린룸·가스·전력 인프라사</td>
+        </tr>
+        <tr>
+          <td><strong>③ 후공정</strong></td>
+          <td><strong>7. 첨단 패키징 (AVP: HBM·3D·유리기판)</strong></td>
+          <td><span class="pill pill-hot">최고 성장률</span></td>
+          <td><span class="pill pill-hot">극심</span></td>
+          <td>열·응력 시뮬레이션 증강</td>
+          <td>학사·석·박사</td>
+          <td>삼성 AVP, SK P&amp;T, 앰코, 스태츠칩팩, 삼성전기</td>
+        </tr>
+        <tr>
+          <td><strong>③ 후공정</strong></td>
+          <td><strong>8. 테스트(Test) · 불량분석(FA) · 신뢰성</strong></td>
+          <td><span class="pill pill-high">고성장</span></td>
+          <td><span class="pill pill-high">높음</span></td>
+          <td>AI 비전검사 도입 + KGD 고난도화</td>
+          <td>학사·석사</td>
+          <td>삼성/SK, 두산테스나, 네패스아크, OSAT</td>
+        </tr>
+        <tr>
+          <td><strong>④ AI·SW</strong></td>
+          <td><strong>9. 반도체 AI·SW · 컴파일러 · 펌웨어</strong></td>
+          <td><span class="pill pill-hot">폭발적 성장</span></td>
+          <td><span class="pill pill-hot">극심</span></td>
+          <td>SW 스택이 칩 경쟁력 결정</td>
+          <td>학사·석·박사</td>
+          <td>리벨리온, 퓨리오사AI, 삼성/SK(CXL·SSD·NPU)</td>
+        </tr>
+        <tr>
+          <td><strong>④ AI·SW</strong></td>
+          <td><strong>10. 자율팹(Autonomous Fab) · 수율 DS</strong></td>
+          <td><span class="pill pill-hot">폭발적 성장</span></td>
+          <td><span class="pill pill-high">높음</span></td>
+          <td>AI 전환의 직접 수혜 직군</td>
+          <td>학사·석사</td>
+          <td>삼성 DS AI센터/혁신센터, SK하이닉스 DT/AI</td>
+        </tr>
+        <tr>
+          <td><strong>⑤ 소부장</strong></td>
+          <td><strong>11. 장비사 R&amp;D · CSE/FSE · FAE</strong></td>
+          <td><span class="pill pill-high">고성장</span></td>
+          <td><span class="pill pill-high">높음</span></td>
+          <td>원격 진단 확대 + 공정 지원 고도화</td>
+          <td>학사·석·박사</td>
+          <td>ASML·AMAT·Lam·TEL·KLA, 한미·원익·넥스틴</td>
+        </tr>
+        <tr>
+          <td><strong>⑤ 소부장</strong></td>
+          <td><strong>12. 첨단 소재·부품 R&amp;D · 품질(QA/SQE)</strong></td>
+          <td><span class="pill pill-high">안정·고성장</span></td>
+          <td><span class="pill pill-high">높음</span></td>
+          <td>AI 소재 탐색(MI) 증강</td>
+          <td>석·박사(R&amp;D) / 학사(QA)</td>
+          <td>SK실트론, 동진쎄미켐, 솔브레인, 앱솔릭스, 대기업 SQE</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 4. 12대 세부 직무별 초정밀 분석 -->
+<section id="roles" class="card">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-num">4</span> 12대 세부 직무별 초정밀 분석 (2026 → 2031)</h2>
+      <p class="sec-sub">트랙 버튼을 눌러 관심 분야만 필터링할 수 있습니다. 각 직무의 5년 뒤 업무 변화, 필수 스킬, 커리어 리스크까지 담았습니다.</p>
+    </div>
+    <span class="source-tag" id="roleCountBadge">전체 12개 직무 표시 중</span>
+  </div>
+
+  <div class="filter-bar" role="tablist" aria-label="직무 트랙 필터">
+    <button class="filter-btn active" data-filter="all">전체 보기 (12)</button>
+    <button class="filter-btn" data-filter="t1">① 설계·아키텍처 (3)</button>
+    <button class="filter-btn" data-filter="t2">② 전공정·제조 (3)</button>
+    <button class="filter-btn" data-filter="t3">③ 후공정·패키징·테스트 (2)</button>
+    <button class="filter-btn" data-filter="t4">④ AI·SW·자율팹 (2)</button>
+    <button class="filter-btn" data-filter="t5">⑤ 소부장·장비·소재/품질 (2)</button>
+  </div>
+
+  <div class="role-grid" id="roleGrid">
+
+    <!-- Role 1 -->
+    <article class="role-card" data-track="t1">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t1">① 설계·아키텍처</span>
+          <span class="pill pill-hot">2031 수요 최상 · 공급 극심 부족</span>
+        </div>
+        <h3 class="role-title">1. SoC · AI 가속기(NPU) 시스템 아키텍처</h3>
+        <div class="role-eng">AI Accelerator / Custom ASIC / CXL · PIM System Architect</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">96 / 100</div>
+            <div class="mini-bar"><div style="width:96%;background:#be123c"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">매우 낮음</div>
+            <div class="mini-bar"><div style="width:12%;background:#15803d"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">석·박사 중심</div>
+            <div class="mini-bar"><div style="width:90%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>빅테크(구글·아마존·메타·오픈AI)의 자체 Custom ASIC 개발, 국내 AI 팹리스(리벨리온·퓨리오사AI)의 양산 확대, 그리고 메모리 기업들의 <strong>HBM4+ 베이스 다이(Base Die)·CXL·PIM</strong> 융합으로 아키텍트 몸값이 천정부지로 치솟고 있습니다. 2031년에도 국내 공급이 수요의 절반도 못 미칠 대표 희소 직군입니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>단일 칩(Monolithic) SoC 스펙 정의, PPA(전력·성능·면적) 트레이드오프 설계</div>
+          <div class="after"><strong>2031 변화</strong>멀티다이 칩렛(Chiplet)·UCIe 인터커넥트·메모리-연산 통합(PIM/CXL) 시스템 아키텍처 설계</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">전자전기/컴퓨터공학</span>
+            <span class="skill-chip">Computer Architecture</span>
+            <span class="skill-chip">C++ / SystemC / gem5</span>
+            <span class="skill-chip">Transformer/LLM 연산 구조</span>
+            <span class="skill-chip">NoC / UCIe / CXL</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 학부 단독 진입이 매우 어렵습니다. 석·박사 연구실 트랙(컴퓨터구조·AI반도체)과 Tape-out(실제 칩 제작) 경험, 또는 글로벌 빅테크/국내 NPU 스타트업 인턴 경력이 결정적입니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 2 -->
+    <article class="role-card" data-track="t1">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t1">① 설계·아키텍처</span>
+          <span class="pill pill-high">2031 고성장 · 숙련자 품귀</span>
+        </div>
+        <h3 class="role-title">2. RTL 디지털 회로 &amp; 아날로그(AMS) · 고속 I/O 설계</h3>
+        <div class="role-eng">Digital RTL Design / Analog &amp; Mixed-Signal / High-Speed SerDes &amp; PHY</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">88 / 100</div>
+            <div class="mini-bar"><div style="width:88%;background:#1d4ed8"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">낮음~중간</div>
+            <div class="mini-bar"><div style="width:32%;background:#d97706"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사~석사</div>
+            <div class="mini-bar"><div style="width:72%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>HBM4·차세대 AI 가속기에서 데이터 전송 병목이 최대 이슈가 되면서 <strong>고속 인터페이스(SerDes, HBM PHY, PCIe Gen7, UCIe) 및 저전력 아날로그·PMIC 설계</strong> 수요가 폭증합니다. 국내 디자인하우스(가온칩스·에이디테크놀로지 등)의 선단 공정(2~3nm) 수주 확대도 채용 저변을 넓히고 있습니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>Verilog/SystemVerilog 직접 코딩, 블록 단위 합성·타이밍 클로저</div>
+          <div class="after"><strong>2031 변화</strong>단순 RTL 생성은 AI 보조 활용, 엔지니어는 초고속 신호무결성(SI/PI)·저전력(UPF)·GAA 공정 최적화에 집중</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">SystemVerilog / VHDL</span>
+            <span class="skill-chip">FPGA Prototyping</span>
+            <span class="skill-chip">Virtuoso / HSPICE (AMS)</span>
+            <span class="skill-chip">STA / Synthesis</span>
+            <span class="skill-chip">Low Power (UPF)</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 단순 RTL 코딩만 하는 주니어는 AI 코드 생성 도구와 경쟁하게 됩니다. 아날로그/고속 I/O나 2nm GAA 기반 저전력/타이밍 클로저 전문성을 확보하면 대체 불가능한 포지션이 됩니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 3 -->
+    <article class="role-card" data-track="t1">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t1">① 설계·아키텍처</span>
+          <span class="pill pill-purple">AI 시대 역할 격상</span>
+        </div>
+        <h3 class="role-title">3. 설계 검증(Verification) · EDA / Physical Design(DTCO)</h3>
+        <div class="role-eng">DV (UVM/Formal) / Backend P&amp;R / DTCO &amp; AI EDA Specialist</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">86 / 100</div>
+            <div class="mini-bar"><div style="width:86%;background:#6d28d9"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">재편 (양극화)</div>
+            <div class="mini-bar"><div style="width:45%;background:#d97706"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사~석사</div>
+            <div class="mini-bar"><div style="width:68%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>칩 설계 전체 비용·기간의 60~70%가 검증에 투입됩니다. Cadence ChipStack·Synopsys.ai·서울대/삼성 Rule2DRC 등 <strong>에이전틱 AI EDA</strong>가 단순 테스트벤치·DRC 스크립트 작성을 빠르게 자동화하는 반면, AI 결과물의 신뢰성을 보증하는 <strong>메타 검증(Meta-Verification) 및 설계-공정 동시최적화(DTCO)</strong> 아키텍트 가치는 급상승합니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>수동 UVM 테스트벤치 작성, 로그 디버깅, 2D 칩 P&amp;R·DRC 검증</div>
+          <div class="after"><strong>2031 변화</strong>AI 검증 에이전트 지휘·오류(Hallucination) 교정, 3D IC 열·응력·수율 연계 DTCO 동시 검증</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">UVM / Formal Verification</span>
+            <span class="skill-chip">Python / Tcl / Perl</span>
+            <span class="skill-chip">Synopsys / Cadence EDA</span>
+            <span class="skill-chip">3D IC P&amp;R / STA</span>
+            <span class="skill-chip">AI EDA 튜닝</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> "스크립트만 짜는 검증/백엔드"는 5년 내 인력이 줄어듭니다. 칩 전체 시스템 동작 이해 + 파운드리 2nm/3D 공정 수율 피드백을 연결하는 DTCO 역량이 핵심입니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 4 -->
+    <article class="role-card" data-track="t2">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t2">② 전공정·제조</span>
+          <span class="pill pill-high">초격차 핵심 · 석박사 격전지</span>
+        </div>
+        <h3 class="role-title">4. 소자·공정개발 (R&amp;D / PI: Process Integration)</h3>
+        <div class="role-eng">Device Physics / Process Integration / Next-Gen Memory &amp; Logic R&amp;D</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">85 / 100</div>
+            <div class="mini-bar"><div style="width:85%;background:#096878"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">매우 낮음</div>
+            <div class="mini-bar"><div style="width:15%;background:#15803d"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">석·박사 필수</div>
+            <div class="mini-bar"><div style="width:94%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>중국 CXMT의 추격을 따돌리기 위한 유일한 해법은 <strong>3D DRAM, 10nm 이하 차세대 D램, 400단+ NAND, 1.4nm GAA/CFET, 후면전력공급(BSPDN)</strong> 등 차세대 소자 구조 혁신입니다. 2030년 국내 이공계 박사 정점 후 감소와 맞물려, 삼성·SK하이닉스 선행연구 조직의 박사급 영입 전쟁이 최고조에 달합니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>FinFET→GAA 전환, 1c D램 개발, 물리 실험 기반 TCAD 시뮬레이션</div>
+          <div class="after"><strong>2031 변화</strong>CFET·3D DRAM·신소재(2D 채널·강유전체) 상용화, AI 기반 TCAD·가상 팹 실험 설계</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">전자/물리/신소재/화공</span>
+            <span class="skill-chip">반도체 소자물리</span>
+            <span class="skill-chip">Sentaurus TCAD</span>
+            <span class="skill-chip">신뢰성(BTI/HCI/TDDB)</span>
+            <span class="skill-chip">AI 대리모델(Surrogate)</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 국내 양대 IDM 의존도가 높고 R&amp;D 강도가 높습니다. 글로벌 학회(IEDM, VLSI) 논문 실적과 AI 기반 TCAD 최적화 역량을 갖추면 해외 빅테크·장비사 본사 R&amp;D로도 이직 폭이 넓어집니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 5 -->
+    <article class="role-card" data-track="t2">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t2">② 전공정·제조</span>
+          <span class="pill pill-high">최대 채용 규모 · 상시 수요</span>
+        </div>
+        <h3 class="role-title">5. 양산 공정기술 (PE: Photo / Etch / CVD / CMP / Implant)</h3>
+        <div class="role-eng">Process Engineering / Yield Enhancement / Unit Process Specialist</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">84 / 100</div>
+            <div class="mini-bar"><div style="width:84%;background:#096878"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">낮음~중간</div>
+            <div class="mini-bar"><div style="width:30%;background:#d97706"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사 중심·석사</div>
+            <div class="mini-bar"><div style="width:55%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>평택 팹 확장과 <strong>용인 반도체 클러스터(2027 SK하이닉스 1기 가동 → 2030 양산 확대, 삼성 국가산단 순차 가동)</strong>로 인해 향후 5년간 절대 채용 인원(Headcount)이 가장 큰 직무입니다. 경기 사이클과 무관하게 웨이퍼 수율(Yield) 안정화와 불량 트러블슈팅은 상시 필수 업무입니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>단위 공정 레시피 튜닝, 랏(Lot) 홀드 대응, Spotfire·통계 기반 수율 분석</div>
+          <div class="after"><strong>2031 변화</strong>High-NA EUV·초고종횡비(HARC) 식각·ALD 난이도 급증, 자율팹 APC/FDC AI 모델 해석·의사결정</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">화공/신소재/전자/물리/기계</span>
+            <span class="skill-chip">8대 공정 심화(1개 특화)</span>
+            <span class="skill-chip">Spotfire / JMP / Minitab</span>
+            <span class="skill-chip">Python / SQL / DOE·SPC</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> "8대 공정 전반" 수준의 얕은 이해로는 합격이 어렵습니다. Photo(EUV), Etch(플라즈마), CVD/ALD 중 <strong>1개 단위 공정에 집중한 실습·데이터 분석 프로젝트</strong>가 서류·면접 통과를 가릅니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 6 -->
+    <article class="role-card" data-track="t2">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t2">② 전공정·제조</span>
+          <span class="pill pill-shift">대규모 채용 · 직무 양극화</span>
+        </div>
+        <h3 class="role-title">6. 설비기술 (TE) · 팹 인프라 / 유틸리티 엔지니어</h3>
+        <div class="role-eng">Equipment Engineering / Predictive Maintenance / Fab Facility &amp; Utility</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">76 / 100</div>
+            <div class="mini-bar"><div style="width:76%;background:#d97706"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">중간~높음 (단순)</div>
+            <div class="mini-bar"><div style="width:62%;background:#be123c"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사·전문학사</div>
+            <div class="mini-bar"><div style="width:45%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>용인·평택 초대형 팹 신설로 물리적 설비 수와 전력·초순수·특수가스·클린룸 인프라 수요는 2030년까지 대폭 늘어납니다. 다만 팹 무인화·자율팹 전환에 따라 <strong>단순 오퍼레이터·반복 PM 인력 비중은 줄고, 센서 기반 예지보전(PdM)·설비 개조·에너지 효율화 엔지니어</strong>로 수요가 이동합니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>교대근무 기반 설비 다운(Down) 복구, 주기적 예방정비(PM), 부품 교체</div>
+          <div class="after"><strong>2031 변화</strong>AI 예지보전(PdM) 이상징후 분석, High-NA EUV 등 초고가 설비 가동률(OEE) 최적화, RE100/탄소저감 인프라</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">기계/전기전자/메카트로닉스</span>
+            <span class="skill-chip">진공·플라즈마·열유체</span>
+            <span class="skill-chip">PLC / 제어 / 센서 데이터</span>
+            <span class="skill-chip">전력·가스·클린룸(인프라)</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 단순 유지보수 포지션은 자동화·외주화 압력이 큽니다. 장비 구조 이해 + 데이터 기반 예지보전 역량을 쌓거나, 추후 <strong>글로벌 장비사(ASML·AMAT·Lam) CSE/FSE</strong>로 커리어를 확장하는 전략이 유효합니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 7 -->
+    <article class="role-card" data-track="t3">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t3">③ 후공정·패키징·테스트</span>
+          <span class="pill pill-hot">5년 내 가장 가파른 성장세</span>
+        </div>
+        <h3 class="role-title">7. 첨단 패키징 R&amp;D 및 공정 (AVP: HBM · 2.5D/3D · 유리기판)</h3>
+        <div class="role-eng">Advanced Packaging / TSV · MR-MUF · Hybrid Bonding · Glass Substrate</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">98 / 100</div>
+            <div class="mini-bar"><div style="width:98%;background:#be123c"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">매우 낮음</div>
+            <div class="mini-bar"><div style="width:14%;background:#15803d"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사~박사 전방위</div>
+            <div class="mini-bar"><div style="width:65%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p><strong>2026~2031년 한국 반도체 취업시장 최대 승자 직군</strong>입니다. 과거 '후공정=저부가가치' 공식이 완전히 깨졌으며, HBM4/HBM5(16~20단+)의 <strong>TSV, MR-MUF, 하이브리드 본딩(Cu-Cu), CoWoS급 인터포저, 유리기판(TGV)</strong>이 기업 실적의 승부처가 되었습니다. 삼성 AVP·SK하이닉스 P&amp;T·삼성전기·OSAT(앰코·스태츠칩팩) 모두 대규모 증원 중입니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>HBM3E/HBM4 12~16단 적층, TC본딩·MR-MUF 수율 안정화, Si 인터포저</div>
+          <div class="after"><strong>2031 변화</strong>하이브리드 본딩 전면 도입, 유리기판·CPO(광패키징) 상용화, 초고발열(1,000W+) 칩 열관리·워피지 제어</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">기계/재료/화공/전자 융합</span>
+            <span class="skill-chip">ANSYS (열·응력·워피지 해석)</span>
+            <span class="skill-chip">SI/PI (신호·전력무결성)</span>
+            <span class="skill-chip">TSV / Bonding / Substrate</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 기계공학(열전달·고체역학)·재료공학(야금·고분자)·전자공학(SI/PI) 전공자에게 가장 열려 있는 황금 트랙입니다. 미국 인디애나(SK)·테일러(삼성)·TSMC·인텔 등 글로벌 이직 시장도 매우 큽니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 8 -->
+    <article class="role-card" data-track="t3">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t3">③ 후공정·패키징·테스트</span>
+          <span class="pill pill-high">KGD 핵심 · 고성장</span>
+        </div>
+        <h3 class="role-title">8. 테스트(Test) · 불량분석(FA) · 신뢰성(Reliability)</h3>
+        <div class="role-eng">ATE Test Engineering / Failure Analysis / KGD &amp; Burn-in Reliability</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">83 / 100</div>
+            <div class="mini-bar"><div style="width:83%;background:#be123c"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">낮음~중간</div>
+            <div class="mini-bar"><div style="width:35%;background:#d97706"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사 중심·석사</div>
+            <div class="mini-bar"><div style="width:55%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>수십 개의 칩을 하나로 쌓는 HBM·칩렛 시대에는 단 하나의 불량 다이(Die)가 수천만 원짜리 AI 모듈 전체를 폐기시킵니다. 이에 따라 <strong>적층 전 양품 선별(KGD: Known Good Die), 초고속 ATE 테스트 프로그램 개발, 3D 비파괴 X-ray/초음파 불량분석(FA)</strong> 인력 수요가 크게 늘고 있습니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>단품 웨이퍼/패키지 테스트, SEM/TEM 물리적 단면 불량분석</div>
+          <div class="after"><strong>2031 변화</strong>시스템 레벨 테스트(SLT)·HBM 고속 번인, AI 기반 결함 분류 및 3D 적층 내부 비파괴 계측</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">전자/컴공/재료/물리</span>
+            <span class="skill-chip">C / C++ / Python (ATE)</span>
+            <span class="skill-chip">Advantest / Teradyne</span>
+            <span class="skill-chip">SEM / TEM / X-ray / DFT</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 단순 육안 검사·수동 측정 업무는 AI 비전으로 대체됩니다. 테스트 SW(C++/Python) 코딩 능력이나 설계 측 DFT(Design for Test) 이해를 결합하면 연봉과 커리어 확장성이 크게 올라갑니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 9 -->
+    <article class="role-card" data-track="t4">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t4">④ AI·SW·자율팹</span>
+          <span class="pill pill-hot">최고 연봉군 · 극심한 인재난</span>
+        </div>
+        <h3 class="role-title">9. 반도체 AI·SW · 컴파일러 · 펌웨어 엔지니어</h3>
+        <div class="role-eng">AI Compiler (MLIR/LLVM) / NPU SDK / CXL &amp; eSSD Firmware</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">95 / 100</div>
+            <div class="mini-bar"><div style="width:95%;background:#6d28d9"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">매우 낮음</div>
+            <div class="mini-bar"><div style="width:18%;background:#15803d"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사~박사</div>
+            <div class="mini-bar"><div style="width:70%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>엔비디아의 해자가 하드웨어가 아닌 CUDA 소프트웨어 스택이듯, 2031년 AI 반도체 승패는 <strong>컴파일러·런타임·커널 최적화 SW</strong>에서 갈립니다. 리벨리온·퓨리오사AI 같은 국내 AI 팹리스는 물론, 삼성·SK하이닉스도 AI용 초고용량 eSSD·CXL 메모리 컨트롤러 펌웨어 인력을 최우선 영입 중입니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>PyTorch 모델의 NPU 포팅, 기본 펌웨어/드라이버 개발</div>
+          <div class="after"><strong>2031 변화</strong>HW-SW Co-Design, 멀티모달/에이전틱 AI용 자동 커널 최적화 컴파일러, CXL 메모리 풀링 OS/펌웨어</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">컴퓨터공학/전자공학</span>
+            <span class="skill-chip">C / C++ / Rust / CUDA</span>
+            <span class="skill-chip">LLVM / MLIR / TVM</span>
+            <span class="skill-chip">Linux Kernel / RTOS / NVMe</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 일반 웹·앱 개발자 시장은 포화되었으나, <strong>하드웨어 구조(메모리 계층·캐시·레지스터)를 이해하는 시스템 SW·컴파일러 개발자</strong>는 국내외 빅테크 어디서나 최상위 대우를 받습니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 10 -->
+    <article class="role-card" data-track="t4">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t4">④ AI·SW·자율팹</span>
+          <span class="pill pill-hot">2030 무인팹 선언 직접 수혜</span>
+        </div>
+        <h3 class="role-title">10. 자율팹(Autonomous Fab) · 스마트팩토리 · 수율 데이터 사이언스</h3>
+        <div class="role-eng">Fab AI / Digital Twin / CIM · MES / Yield Data Science &amp; MLOps</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">92 / 100</div>
+            <div class="mini-bar"><div style="width:92%;background:#6d28d9"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">매우 낮음 (주도)</div>
+            <div class="mini-bar"><div style="width:10%;background:#15803d"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사·석사</div>
+            <div class="mini-bar"><div style="width:65%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>삼성전자와 SK하이닉스는 2030년을 목표로 <strong>무인·자율팹(Autonomous Fab)</strong> 전환을 공식화했습니다. 하루 수십 테라바이트씩 쏟아지는 웨이퍼 맵, 설비 센서 로그, 계측 이미지를 실시간 분석해 불량을 예측하고 공정을 자동 보정하는 AI·데이터 엔지니어 수요가 폭증합니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>룰(Rule) 기반 FDC/APC, 사후 불량 이미지 분류, 부분 자동화(OHT 물류)</div>
+          <div class="after"><strong>2031 변화</strong>Physical AI 기반 팹 전체 디지털 트윈, 에이전틱 AI 자율 스케줄링·레시피 자동 보정</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">산업공학/컴공/통계/AI</span>
+            <span class="skill-chip">Python / PyTorch / SQL</span>
+            <span class="skill-chip">Computer Vision (결함검출)</span>
+            <span class="skill-chip">시계열 이상탐지 / MLOps</span>
+            <span class="skill-chip">MES / CIM 도메인</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 순수 캐글(Kaggle) 모델링만으로는 부족합니다. <strong>반도체 공정 도메인 지식(왜 이 센서가 튀면 수율이 떨어지는지)</strong>과 대용량 실시간 파이프라인(MLOps) 구축 경험을 결합해야 합니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 11 -->
+    <article class="role-card" data-track="t5">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t5">⑤ 소부장·장비·소재/품질</span>
+          <span class="pill pill-high">빅4 연 ~1,000명 + 국산화</span>
+        </div>
+        <h3 class="role-title">11. 반도체 장비사 R&amp;D · CSE/FSE · 공정응용(FAE)</h3>
+        <div class="role-eng">Equipment R&amp;D / Field Service (CSE·FSE) / Process Application (FAE)</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">87 / 100</div>
+            <div class="mini-bar"><div style="width:87%;background:#b45309"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">낮음</div>
+            <div class="mini-bar"><div style="width:22%;background:#15803d"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">학사(CS) / 석박(R&amp;D)</div>
+            <div class="mini-bar"><div style="width:60%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>ASML(화성 뉴캠퍼스), 램리서치(용인 KTC), AMAT, TEL 등 <strong>글로벌 장비 빅4</strong>가 삼성·SK 용인 클러스터에 맞춰 한국 R&amp;D·트레이닝 거점을 확대하며 합산 연간 1,000명 안팎을 꾸준히 채용합니다. 동시에 <strong>국내 장비사(한미반도체·넥스틴·원익IPS·제우스 등)</strong>도 하이브리드 본더·광학 계측·장비 제어 SW 인력을 공격적으로 채용 중입니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>장비 셋업·유지보수(CSE/FSE), 고객사 공정 레시피 지원(FAE)</div>
+          <div class="after"><strong>2031 변화</strong>한국 내 원천 공정 R&amp;D 기능 강화, High-NA EUV·하이브리드 본더·장비 제어 SW/데이터 분석 비중 급증</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">기계/전자/물리/화공/SW</span>
+            <span class="skill-chip">비즈니스 영어 (외국계 필수)</span>
+            <span class="skill-chip">광학/플라즈마/정밀제어</span>
+            <span class="skill-chip">장비 제어 SW (C#/C++)</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 외국계 장비사는 수평적 문화·글로벌 순환근무·높은 워라밸이 강점이지만, 고객사(삼성/SK) 팹 상주 및 영어 커뮤니케이션 역량이 필수입니다. FAE·R&amp;D 포지션은 향후 고객사나 해외 본사로의 이직성이 매우 뛰어납니다.</div>
+      </div>
+    </article>
+
+    <!-- Role 12 -->
+    <article class="role-card" data-track="t5">
+      <div class="role-head">
+        <div class="role-meta">
+          <span class="track-tag t5">⑤ 소부장·장비·소재/품질</span>
+          <span class="pill pill-mid">자립화 정책 · 안정 고성장</span>
+        </div>
+        <h3 class="role-title">12. 첨단 소재·부품 R&amp;D &amp; 고객 품질(QA / SQE)</h3>
+        <div class="role-eng">Materials R&amp;D (PR/Precursor/Glass) / Quality Assurance &amp; Supplier Quality</div>
+      </div>
+      <div class="role-body">
+        <div class="score-row">
+          <div class="score-item">
+            <div class="s-k">5년 수요 성장</div>
+            <div class="s-v">81 / 100</div>
+            <div class="mini-bar"><div style="width:81%;background:#b45309"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">AI 대체 위험</div>
+            <div class="s-v">낮음</div>
+            <div class="mini-bar"><div style="width:20%;background:#15803d"></div></div>
+          </div>
+          <div class="score-item">
+            <div class="s-k">진입 학력 장벽</div>
+            <div class="s-v">석·박사(R&amp;D) / 학사(QA)</div>
+            <div class="mini-bar"><div style="width:62%;background:#1d4ed8"></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="role-sec-h">2031 전망 &amp; 팩트 근거</div>
+          <p>정부의 2030 소부장 자립화 정책과 첨단 공정 전환으로 <strong>EUV 포토레지스트(PR), 차세대 ALD 전구체, CMP 슬러리, 유리기판 소재, 고방열 TIM/EMC</strong> R&amp;D 수요가 탄탄합니다. 또한 엔비디아·애플 등 글로벌 빅테크 고객사의 까다로운 퀄(Qual) 인증을 전담하는 <strong>품질보증(QA)·협력사 품질(SQE)</strong>의 위상도 크게 높아졌습니다.</p>
+        </div>
+        <div class="shift-box">
+          <div><strong>2026 현재</strong>기존 소재 고순도화·국산화 평가, 양산 품질 이슈 대응(8D 리포트)</div>
+          <div class="after"><strong>2031 변화</strong>AI 소재정보학(MI) 기반 신소재 탐색, 유리기판·친환경 PFAS-free 소재 개발, 글로벌 고객사 직대응 기술 QA</div>
+        </div>
+        <div>
+          <div class="role-sec-h">핵심 전공 &amp; 필수 기술 스택</div>
+          <div class="skill-chips">
+            <span class="skill-chip">화학/화공/고분자/신소재</span>
+            <span class="skill-chip">분석기기 (ICP-MS/GC/FTIR)</span>
+            <span class="skill-chip">Materials Informatics (AI)</span>
+            <span class="skill-chip">6 Sigma / SPC / IATF·JEDEC</span>
+          </div>
+        </div>
+        <div class="risk-tip"><strong>차별화 &amp; 리스크:</strong> 중소·중견 소재사는 지방 거점이 많아 대기업 대비 초봉 격차가 있으나, 핵심 소재(EUV·패키징 소재) R&amp;D 경력을 쌓으면 글로벌 화학/소재 기업(머크·듀폰·도쿄오카 등)이나 대기업 구매/소재개발로 도약할 수 있습니다.</div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- 5. AI & 자율팹 직무 재편 -->
+<section id="ai-impact" class="card">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-num">5</span> AI·자율팹(Autonomous Fab)이 바꾸는 2031년 직무 지형</h2>
+      <p class="sec-sub">AI는 반도체 엔지니어를 일괄 대체하지 않고, ‘단순 반복 업무 축소’와 ‘고난도 시스템 조율자 증강’으로 뚜렷하게 양분합니다.</p>
+    </div>
+    <span class="source-tag">출처: EDA 3사 · 삼성/SK 2030 자율팹 로드맵</span>
+  </div>
+
+  <div class="grid-3">
+    <div class="panel rose">
+      <h3>축소·자동화 압력 영역</h3>
+      <p>AI 에이전트와 팹 무인화(OHT·로봇·비전검사)가 가장 먼저 대체하는 영역입니다.</p>
+      <ul>
+        <li><strong>단순 팹 오퍼레이터·수동 육안 검사:</strong> 딥러닝 비전 검사 및 완전 자동 반송 시스템으로 신규 채용 축소.</li>
+        <li><strong>매뉴얼 반복 설비 점검:</strong> 센서 기반 예지보전(PdM) 및 원격 진단으로 전환.</li>
+        <li><strong>단순 테스트벤치·DRC 스크립트 작성:</strong> Cadence ChipStack, Rule2DRC 등 에이전틱 AI EDA가 자동 생성.</li>
+      </ul>
+    </div>
+
+    <div class="panel blue">
+      <h3>AI 증강(Augmentation) 영역</h3>
+      <p>AI를 도구로 활용해 1인당 생산성과 연봉이 크게 올라가는 주력 영역입니다.</p>
+      <ul>
+        <li><strong>공정기술(PE) · 수율 분석:</strong> 방대한 FDC/APC 센서 로그를 AI로 필터링하고 물리적 근본 원인(Root Cause)을 판단.</li>
+        <li><strong>설계 검증(DV) · 백엔드(P&amp;R):</strong> AI가 생성한 방대한 검증 시나리오와 레이아웃의 오류를 잡아내는 <strong>메타 검증자</strong>로 격상.</li>
+        <li><strong>소자/소재 R&amp;D:</strong> AI TCAD·소재정보학(MI)으로 실험 횟수를 1/10로 단축하고 핵심 가설 설계에 집중.</li>
+      </ul>
+    </div>
+
+    <div class="panel violet">
+      <h3>신규 폭발(New Frontier) 영역</h3>
+      <p>과거에는 존재하지 않았거나 소수였던 융합 포지션이 핵심 채용군으로 부상합니다.</p>
+      <ul>
+        <li><strong>DTCO 아키텍트:</strong> 2nm 이하 설계와 팹 공정·3D 패키징 수율을 동시에 최적화.</li>
+        <li><strong>Physical AI / 팹 디지털 트윈:</strong> 가상 팹 환경에서 공정 편차·물류·에너지를 실시간 시뮬레이션.</li>
+        <li><strong>AI 반도체 컴파일러·시스템 SW:</strong> NPU/CXL/PIM 하드웨어 성능을 극한까지 끌어내는 소프트웨어 스택.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. 기업군별 채용·보상·커리어 비교 -->
+<section id="companies" class="card">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-num">6</span> 기업군별 채용·연봉·커리어 특성 비교 (2025~2026 팩트 기준)</h2>
+      <p class="sec-sub">대기업 IDM만이 답이 아닙니다. 2031년까지 글로벌 장비사, AI 팹리스, 핵심 소부장의 위상이 크게 높아집니다.</p>
+    </div>
+    <span class="source-tag">출처: 2025 결산/2026 공시 사업보고서 · 국민연금 · 입시 통계</span>
+  </div>
+
+  <div class="table-wrap">
+    <table class="data">
+      <thead>
+        <tr>
+          <th>기업군</th>
+          <th>대표 기업</th>
+          <th>보상·연봉 수준 (2025~2026 팩트)</th>
+          <th>채용 규모·트렌드</th>
+          <th>강점 &amp; 주의점</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>국내 IDM 양강</strong></td>
+          <td><strong>SK하이닉스 / 삼성전자 DS</strong></td>
+          <td>
+            대졸 기본 초봉 ~5,300~5,400만 원 유사.<br>
+            <strong>평균 연봉(2025 결산):</strong> SK하이닉스 <strong>~1.85억</strong>(HBM 특수·PS 상한 폐지), 삼성전자 <strong>~1.58억</strong>(OPI 회복세)
+          </td>
+          <td>용인 클러스터·HBM·AVP 중심 최대 채용. 계약학과(삼성 7개교, SK 3개교·2026 수시 평균 30:1+, 서강대 48:1+)</td>
+          <td>압도적 보상·브랜드·대규모 인프라. 단, 업황·성과급 변동성 및 치열한 내부 경쟁, 경기 남부 근무 집중</td>
+        </tr>
+        <tr>
+          <td><strong>글로벌 장비 빅4 코리아</strong></td>
+          <td><strong>ASML · AMAT · Lam · TEL</strong> (+KLA)</td>
+          <td>초봉·연봉 국내 대기업 상위권 준수 + 글로벌 스톡(ESPP) 및 복지 우수</td>
+          <td>화성 뉴캠퍼스·용인 KTC 등 R&amp;D 거점 확대. <strong>빅4 합산 연 ~1,000명 안팎</strong> 상시·공채</td>
+          <td>높은 워라밸·수평 문화·해외 본사 이동 기회. 영어 역량 및 고객사 팹 대응력 필수</td>
+        </tr>
+        <tr>
+          <td><strong>국내 AI 팹리스 · 디자인하우스</strong></td>
+          <td><strong>리벨리온 · 퓨리오사AI</strong> / 가온칩스·에이디테크</td>
+          <td>시니어 아키텍트·SW 개발자 초고액 연봉 + <strong>스톡옵션</strong> (딥테크 투자 집중)</td>
+          <td>리벨리온(~300명), 퓨리오사AI(~200명 중반, RNGD 양산) 등 타 스타트업 대비 채용 가파른 확대</td>
+          <td>엔비디아 대항마·글로벌 AI 칩 핵심 경험. 단, 높은 실력 장벽(경력·석박 선호)과 상용화·수주 리스크 공존</td>
+        </tr>
+        <tr>
+          <td><strong>국내 핵심 소부장 · OSAT</strong></td>
+          <td><strong>한미반도체 · 원익IPS · 넥스틴 · 앰코 · 스태츠칩팩</strong></td>
+          <td>선도 중견사 기준 대기업의 75~95% 수준 (핵심 수혜사는 파격 성과급)</td>
+          <td>HBM 본더·유리기판·검사장비·OSAT 후공정 라인 증설로 R&amp;D·공정 인력 지속 확대</td>
+          <td>특화 기술로 빠른 실무 성장 가능. 기업 간 체급·근무지(수도권 vs 지방) 편차가 크므로 선별 필수</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 7. 5대 구조적 리스크 -->
+<section id="risks" class="card">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-num">7</span> 장밋빛 전망 이면의 5대 구조적 리스크 (2026~2031)</h2>
+      <p class="sec-sub">취업·진로 의사결정 시 반드시 감안해야 할 하방 변수와 대응 방향입니다.</p>
+    </div>
+    <span class="source-tag">리스크 팩트체크</span>
+  </div>
+
+  <div class="grid-2">
+    <div class="panel rose">
+      <h3>1. 중국 CXMT 추격과 레거시 시장 잠식</h3>
+      <p>중국 창신메모리(CXMT)가 2026년 글로벌 D램 점유율 <strong>9~10%대</strong>까지 올라서며 범용 D램과 HBM 영역을 거세게 압박하고 있습니다. 핵심 인력 유출 사건까지 겹치며 기술 격차가 축소되는 중입니다.</p>
+      <ul>
+        <li><strong>취업 시사점:</strong> 범용·레거시 메모리 단순 양산 직무의 부가가치는 하락합니다. 반드시 <strong>HBM4+/커스텀 메모리·첨단 패키징·선단 공정</strong> 포지션을 겨냥해야 합니다.</li>
+      </ul>
+    </div>
+
+    <div class="panel amber">
+      <h3>2. 미국 현지 팹 투자 부담 &amp; 해외 인력 유출</h3>
+      <p>삼성전자 테일러 팹(파운드리·패키징), SK하이닉스 인디애나 팹(HBM 패키징) 등 미국 현지 투자가 확대되는 가운데, 현지에서 TSMC·테슬라 등 빅테크의 인재 영입 공세로 숙련 인력 이탈과 인건비 폭등이 발생하고 있습니다.</p>
+      <ul>
+        <li><strong>취업 시사점:</strong> 국내 엔지니어의 미국 파견·주재원 수요가 늘어나는 기회인 동시에, 국내 팹 투자 여력 분산 여부를 주시해야 합니다.</li>
+      </ul>
+    </div>
+
+    <div class="panel soft">
+      <h3>3. 선단 파운드리 격차 &amp; AI CapEx 사이클 변동성</h3>
+      <p>TSMC와의 선단 파운드리 점유율 격차, 그리고 글로벌 빅테크의 AI 데이터센터 투자(CapEx) 속도 조절 가능성은 단기적인 채용 축소·동결을 유발할 수 있는 최대 변수입니다.</p>
+      <ul>
+        <li><strong>취업 시사점:</strong> 특정 기업 1곳에 올인하기보다 <strong>글로벌 호환성이 높은 기술 스택(패키징·EDA·AI SW·장비 공정)</strong>을 확보해 사이클 내성을 길러야 합니다.</li>
+      </ul>
+    </div>
+
+    <div class="panel soft">
+      <h3>4. 수도권 초집중 미스매치 &amp; R&amp;D 제도 이슈</h3>
+      <p>용인·화성·평택·이천 등 경기 남부권으로 인력과 인프라가 극단적으로 쏠리는 반면 지방 팹·중소 소부장은 구인난을 겪고 있습니다. 또한 글로벌 빅테크 대비 주 52시간 R&amp;D 유연성 논쟁과 2030년 이후 박사 공급 절벽이 장기 경쟁력 변수로 꼽힙니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 취업·진학 실전 전략 + 인터랙티브 직무 매칭 -->
+<section id="strategy" class="card">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-num">8</span> 2026→2031 대상별 실전 전략 &amp; 직무 매칭 시뮬레이터</h2>
+      <p class="sec-sub">현재 위치(학부생·대학원생·현직자)에 맞춰 5년 뒤 가장 희소해질 포지션을 선점하는 로드맵입니다.</p>
+    </div>
+    <span class="source-tag">Action Plan</span>
+  </div>
+
+  <div class="grid-3">
+    <div class="panel blue">
+      <h3>예비 대학생 · 학부생</h3>
+      <ul>
+        <li><strong>전공 선택:</strong> 전자전기·컴공뿐 아니라 <strong>기계(열/응력)·신소재·화공</strong>도 첨단 패키징(AVP)·소부장 트랙으로 매우 유리합니다.</li>
+        <li><strong>계약학과 vs 일반학과:</strong> 안정적 대기업 보장(특히 SK하이닉스·삼성 계약학과)이 강점이지만, AI 팹리스·글로벌 빅테크·대학원 진학 자유도는 서울대/KAIST/POSTECH 등 일반 최상위 학과가 넓습니다.</li>
+        <li><strong>필수 스펙 2가지:</strong> ① 1개 특화 공정/설계 실습 프로젝트 ② <strong>Python·데이터 분석(Spotfire/SQL)</strong> 역량.</li>
+      </ul>
+    </div>
+
+    <div class="panel violet">
+      <h3>석·박사 진학 고민자</h3>
+      <ul>
+        <li><strong>2030 박사 정점 효과:</strong> 2030~2031년 졸업하는 이공계 석·박사는 공급 감소와 첨단 R&amp;D 수요 폭증이 겹치는 <strong>황금 세대</strong>가 될 확률이 높습니다.</li>
+        <li><strong>유망 연구실 키워드:</strong> AI 가속기/칩렛 아키텍처, HBM/하이브리드 본딩·유리기판 패키징, 3D DRAM/CFET 소자, AI EDA/DTCO, NPU 컴파일러(MLIR).</li>
+        <li><strong>장학·병역 활용:</strong> 제5차 과기인재 기본계획의 한국형 스타이펜드·산학장학생·전문연구요원을 적극 연계하세요.</li>
+      </ul>
+    </div>
+
+    <div class="panel teal">
+      <h3>취준생 · 현직 이직 준비자</h3>
+      <ul>
+        <li><strong>수시·인턴 공략:</strong> 정기 공채 비중이 줄어드는 만큼 채용연계형 인턴, K-Digital 반도체 직무 실습, 산학 프로젝트를 선제적으로 활용하세요.</li>
+        <li><strong>AI 역량 증명:</strong> "AI 툴을 쓸 줄 안다"가 아니라, <strong>센서 로그 이상탐지·수율 예측·검증 자동화 스크립트</strong>를 직접 구현한 포트폴리오가 합격을 결정합니다.</li>
+        <li><strong>글로벌 확장:</strong> 영어 커뮤니케이션을 갖추면 국내 IDM ↔ 외국계 장비 빅4 ↔ 미국/대만 빅테크 간 커리어 점프가 가능합니다.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Interactive Matcher -->
+  <div class="matcher-box">
+    <h3 style="margin:0 0 4px;font-size:17px;font-weight:900;color:var(--navy)">나에게 맞는 2031 유망 반도체 직무 매칭</h3>
+    <p style="margin:0;font-size:13.2px;color:#475569">전공 계열, 목표 학력, 선호 업무 성향을 선택하면 5년 뒤 시장성과 적합도가 가장 높은 Top 3 직무를 추천합니다.</p>
+
+    <div class="matcher-controls">
+      <div>
+        <label for="mMajor">전공 계열</label>
+        <select id="mMajor">
+          <option value="ee">전자전기 · 반도체공학</option>
+          <option value="cs">컴퓨터공학 · AI · 산업공학</option>
+          <option value="me">기계 · 메카트로닉스</option>
+          <option value="mat">신소재 · 화공 · 물리 · 화학</option>
+        </select>
+      </div>
+      <div>
+        <label for="mDeg">목표 학력</label>
+        <select id="mDeg">
+          <option value="bs">학사 졸업 취업</option>
+          <option value="ms">석사 졸업 취업</option>
+          <option value="phd">박사 졸업 (R&amp;D)</option>
+        </select>
+      </div>
+      <div>
+        <label for="mStyle">선호 업무 스타일</label>
+        <select id="mStyle">
+          <option value="rnd">선행 R&amp;D · 설계 · 아키텍처</option>
+          <option value="data">코딩 · AI · 데이터 분석</option>
+          <option value="field">공정 · 장비 · 현장 문제해결</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="match-results" id="matchResults"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="src-box">
+    <h3>주요 출처 및 팩트 기준 안내 (2026년 12월 작성)</h3>
+    <ul>
+      <li>한국반도체산업협회(KSIA) · 관계부처 합동 「반도체 관련 인재 양성 방안」 (2021→2031 인력 수급·학력별 전망)</li>
+      <li>산업통상자원부 · 한국산업기술진흥원(KIAT) 「산업기술인력 수급 실태조사」</li>
+      <li>통계청 「장래인구추계」 및 과학기술정책연구원(STEPI) 이공계 석·박사 인력 추계 (2027/2030 분기점)</li>
+      <li>과학기술정보통신부 「제5차 과학기술인재 육성·지원 기본계획 (2026~2030)」</li>
+      <li>WSTS · SEMI · McKinsey 글로벌 반도체 1조 달러 시장 및 HBM/데이터센터 비중 전망</li>
+      <li>삼성전자·SK하이닉스 2025년 결산(2026 공시) 사업보고서, 용인 메가 클러스터 투자 발표 및 주요 언론 보도 종합</li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 1. Role Track Filter
+  const btns = document.querySelectorAll('.filter-btn');
+  const cards = document.querySelectorAll('.role-card');
+  const badge = document.getElementById('roleCountBadge');
+
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      let visible = 0;
+      cards.forEach(c => {
+        const show = (f === 'all' || c.dataset.track === f);
+        c.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      badge.textContent = (f === 'all' ? '전체 ' : '선택 트랙 ') + visible + '개 직무 표시 중';
+    });
+  });
+
+  // 2. Interactive Job Matcher
+  const rolesDB = [
+    { id:1, name:'SoC · AI 가속기(NPU) 아키텍처', majors:['ee','cs'], degs:['ms','phd'], styles:['rnd','data'], growth:96,
+      tip:'컴퓨터구조·AI반도체 연구실 진학 및 Tape-out 경험 확보. 리벨리온·퓨리오사AI·삼성 S.LSI·빅테크 ASIC 타겟.' },
+    { id:2, name:'RTL 디지털 · AMS / 고속 I/O 설계', majors:['ee'], degs:['bs','ms','phd'], styles:['rnd'], growth:88,
+      tip:'SystemVerilog/FPGA 또는 고속 SerDes·HBM4 PHY 설계 특화. IDM·팹리스·디자인하우스 폭넓은 진입 가능.' },
+    { id:3, name:'설계 검증(DV) · EDA / DTCO', majors:['ee','cs'], degs:['bs','ms'], styles:['data','rnd'], growth:86,
+      tip:'UVM/Formal 검증 + Python 자동화 + AI EDA 활용 역량 결합. 3D IC·공정 연계 DTCO로 커리어 격상.' },
+    { id:4, name:'소자·공정개발 (R&D / PI)', majors:['ee','mat'], degs:['ms','phd'], styles:['rnd'], growth:85,
+      tip:'3D DRAM·GAA/CFET·신소재 연구 및 TCAD 시뮬레이션 실적. 2030년 박사 공급 감소의 최대 수혜 포지션.' },
+    { id:5, name:'양산 공정기술 (PE: Photo/Etch/CVD)', majors:['ee','mat','me'], degs:['bs','ms'], styles:['field','data'], growth:84,
+      tip:'용인·평택 신규 팹 최대 채용 직군. 1개 단위 공정 심화 + Spotfire/Python 수율 데이터 분석 프로젝트 필수.' },
+    { id:6, name:'설비기술 (TE) · 팹 인프라', majors:['me','ee'], degs:['bs'], styles:['field'], growth:76,
+      tip:'단순 정비를 넘어 센서 기반 예지보전(PdM)·제어 역량 확보. 추후 외국계 장비사 CSE/FSE로 확장 유리.' },
+    { id:7, name:'첨단 패키징 (AVP: HBM·3D·유리기판)', majors:['me','mat','ee'], degs:['bs','ms','phd'], styles:['rnd','field'], growth:98,
+      tip:'향후 5년 최고 성장 직군. ANSYS 열·응력 해석, TSV/하이브리드 본딩, 유리기판 이해로 삼성 AVP·SK P&T·OSAT 공략.' },
+    { id:8, name:'테스트(Test) · 불량분석(FA) · 신뢰성', majors:['ee','mat','cs'], degs:['bs','ms'], styles:['field','data'], growth:83,
+      tip:'HBM·칩렛 KGD 선별 핵심. C++/Python ATE 테스트 프로그래밍 또는 3D 비파괴 분석 역량이 차별화 포인트.' },
+    { id:9, name:'반도체 AI·SW · 컴파일러 · 펌웨어', majors:['cs','ee'], degs:['bs','ms','phd'], styles:['data','rnd'], growth:95,
+      tip:'C/C++/CUDA·LLVM/MLIR·Linux 커널 역량. 일반 SW 대비 진입장벽이 높아 최상위 연봉·이직 시장 형성.' },
+    { id:10, name:'자율팹(Autonomous Fab) · 수율 DS', majors:['cs','ee','me','mat'], degs:['bs','ms'], styles:['data'], growth:92,
+      tip:'2030 무인팹 선언 직접 수혜. Python·비전 결함검출·시계열 이상탐지 + 반도체 공정 도메인 이해 결합.' },
+    { id:11, name:'장비사 R&D · CSE/FSE · FAE (빅4+소부장)', majors:['me','ee','mat','cs'], degs:['bs','ms','phd'], styles:['field','rnd'], growth:87,
+      tip:'ASML·AMAT·Lam·TEL 한국 거점 확대. 비즈니스 영어 + 플라즈마/광학/장비제어SW 역량으로 글로벌 커리어 구축.' },
+    { id:12, name:'첨단 소재·부품 R&D · 품질(QA/SQE)', majors:['mat','me'], degs:['bs','ms','phd'], styles:['rnd','field'], growth:81,
+      tip:'EUV PR·전구체·유리기판·방열소재 R&D(석박) 또는 글로벌 빅테크 고객사 퀄 대응 SQE(학사) 트랙 공략.' }
+  ];
+
+  const mMajor = document.getElementById('mMajor');
+  const mDeg = document.getElementById('mDeg');
+  const mStyle = document.getElementById('mStyle');
+  const out = document.getElementById('matchResults');
+
+  function renderMatch(){
+    const maj = mMajor.value, deg = mDeg.value, sty = mStyle.value;
+    const scored = rolesDB.map(r => {
+      let s = r.growth * 0.4;
+      if (r.majors.includes(maj)) s += 35;
+      if (r.degs.includes(deg)) s += 25;
+      if (r.styles.includes(sty)) s += 25;
+      return Object.assign({}, r, { score: s });
+    }).sort((a,b) => b.score - a.score).slice(0, 3);
+
+    out.innerHTML = scored.map((r, i) => `
+      <div class="match-card">
+        <div class="m-rank">추천 ${i+1}순위 · 2031 수요지수 ${r.growth}점</div>
+        <h4>${r.name}</h4>
+        <p>${r.tip}</p>
+      </div>
+    `).join('');
+  }
+
+  [mMajor, mDeg, mStyle].forEach(el => el.addEventListener('change', renderMatch));
+  renderMatch();
+})();
+</script>
+</body>
+</html>
