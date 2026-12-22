@@ -311,7 +311,9 @@ footer{
 }
 .src-box h3{margin:0 0 8px;font-size:14px;font-weight:800;color:var(--navy)}
 .src-box ul{margin:0;padding-left:18px;columns:2;column-gap:28px}
-.src-box li{margin-bottom:4px}
+.src-box li{margin-bottom:6px;break-inside:avoid}
+.src-box a{color:var(--primary);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.src-box a:hover{color:var(--teal)}
 
 @media (max-width:1024px){
   .kpi-grid,.grid-4{grid-template-columns:repeat(2,1fr)}
@@ -350,17 +352,17 @@ footer{
       <div class="kpi-box">
         <div class="k-label">2031년 총 필요 인력 (KSIA)</div>
         <div class="k-val">30.4만 명</div>
-        <div class="k-sub">2021년 17.7만 명 대비 <strong>+12.7만 명</strong> 순증. 첨단 팹·HBM·패키징 확대 반영</div>
+        <div class="k-sub">2021년 17.7만 명 대비 +12.7만 명 전망 (대기업+소부장+생산직 합산)</div>
       </div>
       <div class="kpi-box">
-        <div class="k-label">2031년 예상 부족 인력</div>
-        <div class="k-val">5.4만 명</div>
-        <div class="k-sub">전체 수요의 약 <strong>18% 공백</strong>. 연간 신규 전공 공급(~5,000명)의 구조적 한계</div>
+        <div class="k-label">실제 기술인력 부족률 (KIAT)</div>
+        <div class="k-val">1.7% (1,977명)</div>
+        <div class="k-sub">2025.12 국가승인통계 기준. 12대 주력산업 평균(2.6%)보다 낮음 → <strong>대기업 학사 경쟁 치열</strong></div>
       </div>
       <div class="kpi-box">
-        <div class="k-label">용인 메가 클러스터 투자</div>
-        <div class="k-val">960조 원+</div>
-        <div class="k-sub">삼성(360조+) + SK하이닉스(600조 상향). 2027 첫 팹 개방 → 2030년 양산 본격화</div>
+        <div class="k-label">용인 클러스터 투자 · 직접고용</div>
+        <div class="k-val">960조+ / 팹당 ~2천명</div>
+        <div class="k-sub">간접 유발 346만 명은 장기 건설·파급 합산. 실제 팹 1기당 직접 고용은 ~2,000명 수준</div>
       </div>
       <div class="kpi-box">
         <div class="k-label">인구·고급인력 절벽 분기점</div>
@@ -445,8 +447,18 @@ footer{
     </div>
   </div>
 
+  <div class="callout danger">
+    <strong>⚠️ 냉정한 현실 팩트체크 (과도한 낙관 주의):</strong> 거시 지표만 보면 "무조건 인력이 부족한 황금시장"처럼 보이지만, 공신력 있는 국책 통계는 훨씬 복잡한 현실을 보여줍니다.
+    <ul style="margin:8px 0 0;padding-left:18px">
+      <li><strong>KIAT 국가승인통계(제115016호, 2025.12 발표):</strong> 2024년 말 반도체 산업기술인력은 <strong>11만 8,721명(+4.3%, 12대 주력산업 1위)</strong>으로 증가했지만, 실제 <strong>부족률은 1.7%(부족인원 1,977명)</strong>로 12대 주력산업 평균(2.6%)·전 산업 평균(2.2%)보다 <strong>오히려 낮습니다</strong>. 대기업은 고임금으로 지원자가 몰려 학사 신입 문턱이 여전히 매우 높습니다.</li>
+      <li><strong>감사원 「4차 산업혁명 대응 점검」 추계 논란:</strong> 산업부·KSIA의 '2031년 12.7만 명 수요·5.4만 명 부족' 추계는 퇴직 대체수요(8.9만 명)를 누락했고, 교육부 15만 명 양성 계획도 재직자 교육을 포함해 공급을 5만 명 과다 산정했다고 감사원이 지적했습니다. 또한 이 수치는 <strong>고졸·전문학사·지방 중소 소부장 생산직까지 모두 합산</strong>한 생태계 전체 규모입니다.</li>
+      <li><strong>KDI · 산업연구원(KIET) · 고용정보원(KEIS):</strong> 학사 정원 확대로 양적 공급은 늘었으나 현장 즉시 투입 역량이 부족해(2~3년 재교육 필요) 미스매치가 발생하며, 자동화(자율팹)·해외 팹 이전으로 투자 대비 국내 직접 고용 탄력성은 둔화되는 추세입니다.</li>
+      <li><strong>용인 클러스터 '346만 명'의 함정:</strong> 346만 명은 수십 년간의 건설·간접·유발 고용을 경제 모형으로 합산한 수치이며, 실제 <strong>팹 1기당 대기업 직접 고용은 약 2,000명 안팎</strong> 수준입니다.</li>
+    </ul>
+  </div>
+
   <div class="callout">
-    <strong>핵심 결론 (Macro Takeaway):</strong> 5년 뒤(2031년) 한국 반도체 취업시장은 <strong>‘전체 일자리 부족’이 아니라 ‘고급·융합 인재의 극심한 공급 부족과 단순 직무의 자동화 축소’가 동시에 일어나는 양극화 시장</strong>입니다. 단순 스펙·일반 공채 경쟁자는 치열하지만, 첨단 패키징·AI 설계·데이터 기반 공정·소부장 R&amp;D 역량을 갖춘 인재는 <strong>역대급 공급자 우위(Seller's Market)</strong>를 누리게 됩니다.
+    <strong>균형 잡힌 결론 (Balanced Takeaway):</strong> 2031년 한국 반도체 시장은 <strong>‘누구나 쉽게 들어가는 시장’이 아니라, ‘일반 학사 공채 경쟁은 치열하되, 석·박사 R&amp;D·첨단 패키징·AI 설계·시스템 SW·데이터 기반 공정 등 상위 특화 직군만 공급자 우위(Seller's Market)’</strong>가 형성되는 극심한 양극화 시장입니다.
   </div>
 </section>
 
@@ -644,6 +656,10 @@ footer{
       <p class="sec-sub">트랙 버튼을 눌러 관심 분야만 필터링할 수 있습니다. 각 직무의 5년 뒤 업무 변화, 필수 스킬, 커리어 리스크까지 담았습니다.</p>
     </div>
     <span class="source-tag" id="roleCountBadge">전체 12개 직무 표시 중</span>
+  </div>
+
+  <div class="callout warn" style="margin-top:0;margin-bottom:16px">
+    <strong>지표 해석 주의:</strong> 아래 각 직무 카드의 <strong>‘5년 수요 성장 점수(0~100)’는 정부·협회 공식 통계가 아니라</strong>, 산업 투자 방향·채용 공고·학력/전공 진입장벽을 종합해 직무 간 상대적 유망도를 비교하기 위해 작성한 <strong>정성적 상대 지표</strong>입니다. 실제 채용 규모는 경기 사이클에 따라 크게 변동할 수 있습니다.
   </div>
 
   <div class="filter-bar" role="tablist" aria-label="직무 트랙 필터">
@@ -1393,6 +1409,11 @@ footer{
       <h3>4. 수도권 초집중 미스매치 &amp; R&amp;D 제도 이슈</h3>
       <p>용인·화성·평택·이천 등 경기 남부권으로 인력과 인프라가 극단적으로 쏠리는 반면 지방 팹·중소 소부장은 구인난을 겪고 있습니다. 또한 글로벌 빅테크 대비 주 52시간 R&amp;D 유연성 논쟁과 2030년 이후 박사 공급 절벽이 장기 경쟁력 변수로 꼽힙니다.</p>
     </div>
+
+    <div class="panel rose" style="grid-column:1 / -1">
+      <h3>5. 시클리컬(경기 변동) 채용 동결 &amp; 학사 신입 경쟁 심화</h3>
+      <p>반도체는 대표적인 경기 순환 산업입니다. 2023~2024년 메모리 다운턴 시기에 주요 대기업들이 신입 채용을 대폭 축소·동결했던 것처럼, AI 데이터센터 투자(CapEx) 사이클이 꺾이면 단기 채용 문은 순식간에 좁아집니다. 또한 KIAT 국가승인통계상 반도체 전체 부족률이 <strong>1.7%</strong>에 그치듯, <strong>연봉이 높은 수도권 대기업 학사 신입 포지션은 향후 5년간도 높은 경쟁률</strong>이 유지될 가능성이 높습니다.</p>
+    </div>
   </div>
 </section>
 
@@ -1475,14 +1496,14 @@ footer{
 
 <footer>
   <div class="src-box">
-    <h3>주요 출처 및 팩트 기준 안내 (2026년 12월 작성)</h3>
+    <h3>공신력 있는 주요 출처 및 원문 확인 링크 (2026년 12월 기준)</h3>
     <ul>
-      <li>한국반도체산업협회(KSIA) · 관계부처 합동 「반도체 관련 인재 양성 방안」 (2021→2031 인력 수급·학력별 전망)</li>
-      <li>산업통상자원부 · 한국산업기술진흥원(KIAT) 「산업기술인력 수급 실태조사」</li>
-      <li>통계청 「장래인구추계」 및 과학기술정책연구원(STEPI) 이공계 석·박사 인력 추계 (2027/2030 분기점)</li>
-      <li>과학기술정보통신부 「제5차 과학기술인재 육성·지원 기본계획 (2026~2030)」</li>
-      <li>WSTS · SEMI · McKinsey 글로벌 반도체 1조 달러 시장 및 HBM/데이터센터 비중 전망</li>
-      <li>삼성전자·SK하이닉스 2025년 결산(2026 공시) 사업보고서, 용인 메가 클러스터 투자 발표 및 주요 언론 보도 종합</li>
+      <li><strong>산업통상자원부 · KIAT</strong> 「산업기술인력 수급 실태조사」 (국가승인통계 제115016호, 반도체 현원 11.87만명·부족률 1.7%): <a href="https://kosis.kr" target="_blank" rel="noopener">KOSIS 국가통계포털 ↗</a> · <a href="https://www.kiat.or.kr" target="_blank" rel="noopener">KIAT ↗</a> · <a href="https://www.motie.go.kr" target="_blank" rel="noopener">산업통상자원부 ↗</a></li>
+      <li><strong>감사원(BAI)</strong> 「4차 산업혁명 대응 점검(인력 양성 분야)」 (반도체 인력 수급 추계 오류·대체수요 누락 지적): <a href="https://www.bai.go.kr" target="_blank" rel="noopener">감사원 감사보고서 ↗</a></li>
+      <li><strong>한국반도체산업협회(KSIA) · 관계부처 합동</strong> 「반도체 관련 인재 양성 방안」 (2021→2031 인력 수급·학력별 전망): <a href="https://www.ksia.or.kr" target="_blank" rel="noopener">KSIA ↗</a> · <a href="https://www.korea.kr" target="_blank" rel="noopener">대한민국 정책브리핑 ↗</a></li>
+      <li><strong>한국개발연구원(KDI) · 산업연구원(KIET) · 한국고용정보원(KEIS)</strong> (반도체 학사 미스매치·중장기 인력수급전망): <a href="https://www.kdi.re.kr" target="_blank" rel="noopener">KDI ↗</a> · <a href="https://www.kiet.re.kr" target="_blank" rel="noopener">KIET ↗</a> · <a href="https://www.keis.or.kr" target="_blank" rel="noopener">KEIS ↗</a></li>
+      <li><strong>통계청 · 과학기술정책연구원(STEPI) · 과기정통부</strong> (장래인구추계·2027/2030 이공계 석박사 분기점·제5차 과기인재 기본계획): <a href="https://kosis.kr" target="_blank" rel="noopener">통계청 KOSIS ↗</a> · <a href="https://www.stepi.re.kr" target="_blank" rel="noopener">STEPI ↗</a> · <a href="https://www.msit.go.kr" target="_blank" rel="noopener">과기정통부 ↗</a></li>
+      <li><strong>글로벌 시장 전망 · 기업 공시</strong> (1조 달러 시장·HBM 비중·2025 결산/2026 공시 사업보고서): <a href="https://www.wsts.org" target="_blank" rel="noopener">WSTS ↗</a> · <a href="https://www.semi.org" target="_blank" rel="noopener">SEMI ↗</a> · <a href="https://www.mckinsey.com" target="_blank" rel="noopener">McKinsey ↗</a> · <a href="https://dart.fss.or.kr" target="_blank" rel="noopener">금융감독원 DART ↗</a></li>
     </ul>
   </div>
 </footer>
