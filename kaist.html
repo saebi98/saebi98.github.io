@@ -5,22 +5,265 @@
 <title>KAIST 2027 | 입학 준비 일정</title>
 <style>
 :root{font-family:Arial,'Malgun Gothic',sans-serif;color:#202b32;background:#f5f7f8;font-size:16px;line-height:1.65;letter-spacing:0}*{box-sizing:border-box}body{margin:0}a{color:#096878;text-underline-offset:3px}button,input,select{font:inherit}button,a,input{touch-action:manipulation}button{cursor:pointer}header{background:#fff;border-bottom:1px solid #d9e2e5;padding:30px 24px}header .inner,main,footer{max-width:1100px;margin:auto}.brand{font-size:15px;font-weight:bold;color:#096878}h1{font-size:32px;line-height:1.25;margin:8px 0 12px}h2{font-size:22px;margin:0 0 16px}h3{font-size:19px;margin:4px 0 8px}p{margin:6px 0}.sub{color:#53646c}.header-meta{display:flex;gap:10px;flex-wrap:wrap}.tag{font-size:13px;padding:3px 8px;background:#e9f3f3;border-radius:4px;color:#19615e}.tag.required{background:#fff0ea;color:#a74326}.tag.optional{background:#edf0f4;color:#596577}.tag.conditional{background:#fff4d7;color:#89630c}main{padding:24px}.focus{background:#e7f3f1;border-left:4px solid #137c71;padding:18px 20px;margin-bottom:24px}.focus strong{font-size:20px}.focus a{display:inline-block;margin-top:8px}.overview{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;border-block:1px solid #dbe3e6;padding:20px 0;margin:20px 0}.overview b{display:block;font-size:25px}.overview span{color:#596a72;font-size:14px}.toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#f5f7f8;padding:14px 0;position:sticky;top:0;z-index:2;border-bottom:1px solid #dbe3e6}.tabs{display:flex;gap:4px;flex-wrap:wrap}.tabs button{border:1px solid #cdd8dd;background:#fff;border-radius:4px;padding:7px 11px}.tabs button[aria-pressed=true]{background:#136b70;color:white;border-color:#136b70}.hide{display:flex;align-items:center;gap:7px;font-size:14px}.tools{margin-left:auto;display:flex;gap:8px}.tools button{background:white;border:1px solid #ccd8de;padding:6px 11px;border-radius:4px}.month{margin:24px 0 10px;display:flex;gap:12px;align-items:center;color:#116775;font-size:20px}.month:after{content:'';height:1px;background:#cbdadd;flex:1}.task{display:grid;grid-template-columns:150px 1fr;gap:20px;border-bottom:1px solid #dbe3e6;background:white;padding:20px;border-left:3px solid #88adae}.task.done{border-left-color:#2a876b}.date{font-size:17px;font-weight:bold;color:#344b57}.date small{display:block;font-size:13px;font-weight:normal}.task-head{display:flex;align-items:flex-start;gap:12px}.check{width:22px;height:22px;margin:7px 0;flex:none;accent-color:#19796e}.task.done h3{text-decoration:line-through;color:#71817f}.detail{margin-left:34px}.detail ul{padding-left:20px;margin:8px 0}.detail li{margin:5px 0}.source{font-size:13px;color:#6b7b83;margin-top:12px}.action{display:inline-block;border-bottom:1px solid #096878;text-decoration:none;font-weight:bold;margin-top:8px}.empty{padding:30px;text-align:center}.reference{border-top:1px solid #ccd8dd;margin-top:36px;padding-top:24px}.reference-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.reference ul{padding-left:20px}.reference details{margin-top:16px;border-top:1px solid #dbe3e6;padding-top:14px}.reference summary{cursor:pointer;font-weight:bold}.note{font-size:14px;color:#586970}footer{padding:24px;color:#667981;font-size:13px}.progress{height:5px;background:#dde8e7;margin-top:12px}.progress div{background:#1b8173;height:100%;transition:width .2s}input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d69f32;outline-offset:3px}.day-program{display:grid;grid-template-columns:120px 1fr;gap:5px 12px;font-size:15px;margin-top:12px}.day-program dt{font-weight:bold}.day-program dd{margin:0}.notice{border-left:3px solid #c59631;padding-left:12px;margin-top:12px;font-size:14px}
+.nav-row{margin-bottom:20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#fff;border:1px solid #cbd5e1;border-radius:6px;font-weight:700;color:#1e293b;text-decoration:none;font-size:14px}
+.nav-btn:hover{background:#f1f5f9}
+.dorm-section{border-top:2px solid #cbdadd;margin-top:38px;padding-top:28px;scroll-margin-top:16px}
+.dorm-section>h2{font-size:24px;color:#0b3b44;margin:0 0 6px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dorm-lead{color:#475569;font-size:14.5px;margin:0 0 18px}
+.dorm-highlight{background:#ecfdf5;border:1.5px solid #6ee7b7;border-left:5px solid #059669;border-radius:10px;padding:16px 18px;margin-bottom:20px;font-size:14.5px;color:#064e3b}
+.dorm-highlight strong{color:#065f46;font-size:15.5px;display:block;margin-bottom:6px}
+.dorm-highlight ul{margin:6px 0 0;padding-left:20px}
+.dorm-highlight li{margin:4px 0}
+.dorm-card{background:#fff;border:1px solid #d5e2e6;border-radius:12px;padding:20px 22px;margin-bottom:20px;box-shadow:0 2px 10px rgba(15,23,42,.04)}
+.dorm-card h3{margin:0 0 6px;color:#0b3b44;font-size:18.5px}
+.dorm-card .sub-desc{margin:0 0 14px;color:#586970;font-size:13.5px}
+.table-scroll{overflow-x:auto;border:1px solid #dce6e9;border-radius:8px}
+.dorm-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:760px}
+.dorm-table th,.dorm-table td{padding:10px 11px;border-bottom:1px solid #e2ecef;text-align:left;vertical-align:top}
+.dorm-table thead th{background:#f0f6f7;color:#0f2a30;font-weight:800;border-bottom:2px solid #c3d6db}
+.dorm-table tbody tr:last-child td{border-bottom:none}
+.dorm-table tbody tr:hover{background:#f8fbfc}
+.dorm-table tr.freshman-row{background:#f0fdfa}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:800;white-space:nowrap}
+.badge.green{background:#dcfce7;color:#166534;border:1px solid #86efac}
+.badge.teal{background:#ccfbf1;color:#115e59;border:1px solid #5eead4}
+.badge.blue{background:#dbeafe;color:#1e40af;border:1px solid #93c5fd}
+.badge.amber{background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+.badge.purple{background:#f3e8ff;color:#6b21a8;border:1px solid #d8b4fe}
+.badge.gray{background:#f1f5f9;color:#475569;border:1px solid #cbd5e1}
+.two-col-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.three-col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.plan-card{background:#f8fbfc;border:1px solid #dce6e9;border-radius:10px;padding:15px 16px}
+.plan-card h4{margin:0 0 8px;font-size:15.5px;color:#0b3b44}
+.plan-card ul{margin:6px 0 0;padding-left:18px;font-size:13.8px}
+.plan-card li{margin:4px 0}
+.map-box{margin-top:14px;border:1px solid #d5e2e6;border-radius:10px;overflow:hidden;background:#fff}
+.map-box img{width:100%;height:auto;display:block}
+.map-caption{padding:10px 14px;background:#f0f6f7;font-size:12.8px;color:#334155;border-top:1px solid #dce6e9}
+.dorm-footnote{font-size:12.5px;color:#64748b;margin-top:10px}
+@media(max-width:780px){.two-col-grid,.three-col-grid{grid-template-columns:1fr}}
 @media(max-width:650px){header{padding:24px 18px}h1{font-size:28px}main{padding:18px}.overview{gap:10px}.overview b{font-size:22px}.overview span{font-size:12px}.task{grid-template-columns:1fr;gap:8px;padding:17px 14px}.date{font-size:16px}.date small{display:inline;margin-left:8px}.detail{font-size:16px}.task h3{font-size:19px;line-height:1.5}.toolbar{position:static}.tools{margin-left:0}.reference-grid{grid-template-columns:1fr}.day-program{grid-template-columns:100px 1fr;font-size:14px}.focus strong{font-size:19px}}
 @media print{.toolbar,.check,.focus a,.tools{display:none}body{background:white}.task{break-inside:avoid;padding:12px}.task.done h3{text-decoration:none}header{padding:10px}main{padding:0}.overview{padding:10px}.reference{break-before:page}}
 </style>
 </head>
 <body>
-<header><div class="inner"><div class="brand">KAIST · 2027 ADMISSION</div><h1>입학 준비 일정</h1><p class="sub">학교장추천전형 · 새내기과정학부(무학과) · 국비장학생</p><div class="header-meta"><span class="tag">2026.10.12 합격 · 등록 완료</span><span class="tag">기준일 2026.12.20</span></div></div></header>
+<header><div class="inner"><div class="brand">KAIST · 2027 ADMISSION</div><h1>입학 준비 일정 &amp; 기숙사 안내</h1><p class="sub">학교장추천전형 · 새내기과정학부(무학과) · 국비장학생</p><div class="header-meta"><span class="tag">2026.10.12 합격 · 등록 완료</span><span class="tag">기준일 2026.12.24</span></div></div></header>
 <main>
-<nav aria-label="메인 이동" style="margin-bottom:20px;display:flex;gap:14px;flex-wrap:wrap;align-items:center"><a href="index.html" style="display:inline-flex;align-items:center;gap:6px;padding:8px 14px;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:6px;font-weight:bold;color:#1e293b;text-decoration:none">🏠 메인으로 돌아가기</a></nav>
-<section class="focus"><strong>남은 입학 준비 일정 (2026.12.20 기준)</strong><p><b>현재 진행 중(선택):</b> 온라인 AP 브릿지 상시 신청·수강 가능 (~2027.02.26 · 미적분학/일반물리/일반화학)</p><p><b>다음 필수 일정 (내일 마감):</b> <b>~12월 21일(월) 18:00</b> 영어능력평가시험 신청(또는 공인성적 대체) · <b>12월 24일(목)~12월 31일(목)</b> 학번 확인 및 Portal ID 생성 (※ 서울대 진학 확정 시 등록포기 절차 확인)</p><a href="https://etest.chosun.com/kaistpay" target="_blank" rel="noopener">영어능력평가 접수 ↗</a> &nbsp;·&nbsp; <a href="https://portal.kaist.ac.kr" target="_blank" rel="noopener">KAIST 포털 ↗</a> &nbsp;·&nbsp; <a href="https://onlineap.kaist.ac.kr" target="_blank" rel="noopener">온라인 AP 브릿지 ↗</a></section>
-<section class="overview" aria-label="진행 현황"><div><b id="count">0 / 0</b><span>남은 필수 항목 완료</span><div class="progress"><div id="progress"></div></div></div><div><b>12.21 18:00</b><span>영어능력평가 신청 마감</span></div><div><b>01.15 18:00</b><span>추가서류 도착 마감</span></div></section>
+<nav class="nav-row" aria-label="페이지 이동">
+  <a class="nav-btn" href="index.html">🏠 메인으로 돌아가기</a>
+  <a class="nav-btn" href="univ2027.html">🏫 2027 수시 현황</a>
+  <a class="nav-btn" href="snu_vs_kaist.html">⚖️ 서울대 vs KAIST</a>
+  <a class="nav-btn" href="vacation.html">📅 통합 캘린더</a>
+  <a class="nav-btn" href="#dorm-guide" style="border-color:#096878;color:#096878;background:#f0fdfa">🏢 KAIST 기숙사 정밀 분석 ↓</a>
+</nav>
+<section class="focus"><strong>남은 입학 준비 일정 (2026.12.24 기준)</strong><p><b>지금 시작! 학번 확인 &amp; Portal ID 생성:</b> <b>12월 24일(목) 09:00 ~ 12월 31일(목) 23:59</b> (Bridge Program 신청 희망 시 12.27 전 완료)</p><p><b>1월 핵심 일정:</b> 학생증 온라인 신청(<code>01.04~01.17</code>) · 봄학기 수강신청(<code>01.11~01.15</code>) · <b>추가서류 원본 도착 마감(<code>01.15 18:00</code>)</b> · <b>생활관 입사 신청·납부(<code>01.14~01.27</code>)</b> (※ 서울대 최종 진학 확정 시 <code>02.23</code> 이내 등록포기서 제출)</p><a href="https://portal.kaist.ac.kr" target="_blank" rel="noopener">KAIST 포털 ↗</a> &nbsp;·&nbsp; <a href="https://kds.kaist.ac.kr" target="_blank" rel="noopener">KAIST 생활관(KDS) ↗</a> &nbsp;·&nbsp; <a href="https://efl.kaist.ac.kr" target="_blank" rel="noopener">EFL 영어평가 ↗</a> &nbsp;·&nbsp; <a href="https://onlineap.kaist.ac.kr" target="_blank" rel="noopener">온라인 AP 브릿지 ↗</a></section>
+<section class="overview" aria-label="진행 현황"><div><b id="count">0 / 0</b><span>남은 필수 항목 완료</span><div class="progress"><div id="progress"></div></div></div><div><b>12.24 ~ 12.31</b><span>학번 확인 · Portal ID 생성</span></div><div><b>01.14 ~ 01.27</b><span>생활관 신청 · 납부</span></div></section>
 <div class="toolbar"><div class="tabs" aria-label="일정 분류"><button data-filter="all" aria-pressed="true">전체</button><button data-filter="required" aria-pressed="false">필수</button><button data-filter="conditional" aria-pressed="false">해당자</button><button data-filter="optional" aria-pressed="false">선택</button></div><label class="hide"><input id="hideDone" type="checkbox">완료 숨김</label><div class="tools"><button id="calendar" title="전체 일정을 캘린더 파일로 다운로드">캘린더 저장</button><button id="print" title="일정표 인쇄">인쇄</button></div></div>
 <div id="timeline" aria-live="polite"></div>
+
+<section id="dorm-guide" class="dorm-section">
+  <h2>🏢 KAIST 대전 본원 기숙사(생활관) 정밀 분석</h2>
+  <p class="dorm-lead">2027학년도 학사과정(남학생 · 국비장학생 · 구미 거주) 기준으로 KAIST 학생생활관(KDS)의 전체 건물 종류·호실 형태·생활관비·입소 가능성·캠퍼스 동선 및 서울대 관악사와의 차이를 총정리했습니다.</p>
+
+  <div class="dorm-highlight">
+    <strong>✅ 핵심 결론: 정규 8학기 사실상 100% 수용 · 학자금으로 기숙사비 상쇄 · 통금 없음</strong>
+    <ul>
+      <li><b>압도적 입소 보장:</b> KAIST는 <b>재학 8학기 이내 학사과정 학생을 1순위</b>로 배정합니다. 소득분위·거리 컷으로 탈락자가 발생하는 서울대와 달리, <b>입학부터 졸업(4년)까지 교내 기숙사 거주가 사실상 100% 보장</b>됩니다. (특정 인기 동 추첨에서 떨어져도 잔여 기숙사로 자동 배정)</li>
+      <li><b>실질 주거비 '0원' 수준 (국비장학생):</b> 국가장학금만 신청하면 소득구간과 무관하게 지급되는 <b>KAIST 학사학자금(월 14.5만 원 × 4개월 = 학기당 58만 원)</b>이 북측 학부 기숙사비(학기 44.4만 원)보다 오히려 많아 주거비 부담이 사실상 없습니다.</li>
+      <li><b>자유로운 생활 + 연속 거주:</b> 공식 <b>통금 시간 없음</b>(24시간 RF카드 출입) · <b>방학 중에도 KDS 연장 신청으로 1년 내내 연속 거주</b> 가능.</li>
+    </ul>
+  </div>
+
+  <!-- 1. 전체 기숙사 종류 및 동별 비교 -->
+  <div class="dorm-card">
+    <h3>1. KAIST 학부 생활관 전체 종류 · 호실 형태 · 생활관비 비교</h3>
+    <p class="sub-desc">KAIST 대전 본원 생활관은 크게 <b>북측(새내기·학부 주력)</b>, <b>서측(현대식 원룸·개별욕실)</b>, <b>동측(세종관·연구실 인접)</b>으로 나뉩니다. 남학생 1학년은 북측 새내기동에서 시작해, 2학년부터 원하는 동(2인실·원룸형·1인실)으로 이동할 수 있습니다.</p>
+    <div class="table-scroll">
+      <table class="dorm-table">
+        <thead>
+          <tr>
+            <th style="width:19%">구역 · 생활관 (동번호)</th>
+            <th style="width:11%">대상 · 성별</th>
+            <th style="width:13%">호실 형태</th>
+            <th style="width:14%">화장실 · 샤워실</th>
+            <th style="width:17%">생활관비 (4개월 기준*)</th>
+            <th style="width:26%">특징 · 학생 평가</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="freshman-row">
+            <td><b>북측 새내기동</b><br>사랑관(N14) · 소망관(N16)<br><span class="badge teal">1학년 남학생 주력</span></td>
+            <td>학사 1학년<br><b>남학생</b></td>
+            <td><b>일반 3인실</b><br>(2층 침대 1 +<br>단층 침대 1)</td>
+            <td><b>층별 공용</b><br>화장실·샤워실</td>
+            <td><b>월 11.1만 원</b><br>(학기 <b>44.4만 원</b>)</td>
+            <td>남학생 새내기가 입학 첫해 배정되는 대표 생활관. 프락터(선배 조교)·반 동기들과 공동체 생활. 북측 식당 카이마루(N11) 바로 앞.</td>
+          </tr>
+          <tr>
+            <td><b>북측 학부 일반동</b><br>성실관(N17) · 진리관(N18)<br>신뢰관(N20) · 지혜관(N21)<br><span class="badge blue">2~4학년 남 주력</span></td>
+            <td>학사 재학생<br><b>남학생</b></td>
+            <td><b>일반 2인실</b></td>
+            <td><b>층별 공용</b><br>화장실·샤워실<br>(순차 리모델링)</td>
+            <td><b>월 11.1만 원</b><br>(학기 <b>44.4만 원</b>)</td>
+            <td>북측 2인실 라인. 연식은 있으나 진리·신뢰·지혜관 등 순차 리모델링으로 쾌적도 개선. 3인실 벗어나 가성비 최강 2인실로 옮길 때 인기.</td>
+          </tr>
+          <tr>
+            <td><b>북측 여학생동</b><br>아름관(N19)<br><span class="badge gray">참고 · 여학생</span></td>
+            <td>학사 1~4학년<br>여학생</td>
+            <td>일반 2인실</td>
+            <td>층별 공용<br>화장실·샤워실</td>
+            <td>월 11만 원대<br>(학기 약 44만 원대)</td>
+            <td>여학생 새내기가 주로 배정되는 북측 대표 생활관.</td>
+          </tr>
+          <tr>
+            <td><b>서측 원룸형 (인기)</b><br>희망관(W4-4 · 남)<br>다솜관(W4-3 · 여)<br><span class="badge purple">개별 욕실 · 고선호</span></td>
+            <td>학사·대학원<br>남/여 분리</td>
+            <td><b>원룸형 2인실</b> /<br><b>원룸형 1인실</b></td>
+            <td><b>호실 내 개별</b><br>화장실·샤워실</td>
+            <td>희망 2인: <b>66.4만</b> (월 16.6만)<br>희망 1인: <b>115.2만</b> (월 28.8만)<br><small>다솜 1인: 128.4만</small></td>
+            <td>아파트형 원룸 구조로 호실 내 전용 욕실 구비! 2학년 이상 학부생·대학원생 사이에서 <b>시설 만족도와 경쟁률이 매우 높은 상위 티어</b>.</td>
+          </tr>
+          <tr>
+            <td><b>서측 현대식 (최상급)</b><br>미르관(W6 · 남)<br>나래관(W6 · 여)<br><span class="badge amber">최상위 시설 티어</span></td>
+            <td>학사·대학원<br>남/여 분리</td>
+            <td><b>원룸형 2인실</b> /<br><b>원룸형 1인실</b></td>
+            <td><b>호실 내 개별</b><br>화장실·샤워실</td>
+            <td>2인실: <b>72.4만</b> (월 18.1만)<br>1인실: <b>128.4만</b> (월 32.1만)</td>
+            <td>서측의 현대식 원룸 생활관. 희망관과 함께 개별 화장실·깔끔한 컨디션으로 <b>최상위 선호도</b>. (단, 동측 강의동과는 거리가 있어 자전거/셔틀 활용)</td>
+          </tr>
+          <tr>
+            <td><b>동측 랩세권</b><br>세종관(E8)<br><span class="badge green">EE·연구실 인접</span></td>
+            <td>학사·대학원<br>남/여 동별 분리</td>
+            <td>일반 2인실 /<br>2인실 1인 사용</td>
+            <td>층별 공용<br>화장실·샤워실</td>
+            <td>2인실: <b>44.4만</b> (월 11.1만)<br>1인 사용: <b>79.6만</b> (월 19.9만)</td>
+            <td>동측 자연과학동·정보전자공학동(EE, E3-2)과 가장 가까운 <b>'랩세권'</b>. 방이 다소 아담하고 공용 욕실이나 연구실·수업 이동 동선이 최강.</td>
+          </tr>
+          <tr>
+            <td><b>기타 · 대학원/연구동</b><br>갈릴레이(W3) · 여울(W4-1)<br>나들(W4-2) · 우정 나눔관</td>
+            <td>대학원·연구자<br>위주</td>
+            <td>1인실 · 2인실 ·<br>가족형</td>
+            <td>건물별 상이</td>
+            <td>대학원 별도 기준</td>
+            <td>대학원 진학 이후 주로 이용하는 생활관(나눔관은 부영그룹 200억 기부 리모델링으로 '우정 나눔 연구동' 재단장).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="dorm-footnote">* 생활관비는 KAIST 생활관(KDS) 공식 정규학기(4개월 기준) 고지 금액 참고치이며, 학기·연도별 자치회 협의 및 물가에 따라 소폭 변동될 수 있습니다. 6개월(방학 포함) 계약 시 1.5배 수준으로 산정되며, 식비는 별도(카이마루 N11 · 서측식당 W2 · 동측식당 등 이용)입니다.</p>
+  </div>
+
+  <!-- 2. 캠퍼스 지도 & 동선 분석 -->
+  <div class="dorm-card">
+    <h3>2. 캠퍼스 지도 &amp; 전공(EE)·식당 생활 동선 분석</h3>
+    <p class="sub-desc">KAIST 대전 본원은 평지 캠퍼스라 도보·자전거·교내 무료 셔틀(OLRV) 이동이 매우 수월합니다. 지도에서 기숙사 구역(<b>N14~N21 북측</b> · <b>W4~W6 서측</b> · <b>E8 동측</b>)과 핵심 학습동(<b>E11 창의학습관</b> · <b>E3-2 정보전자공학동 EE</b>) 위치를 확인하세요.</p>
+    <div class="three-col-grid">
+      <div class="plan-card" style="border-color:#5eead4;background:#f0fdfa">
+        <h4>🧭 북측 (사랑 N14 · 소망 N16 · 성실~지혜)</h4>
+        <ul>
+          <li><b>학생식당:</b> 카이마루(N11) <b>도보 1~3분</b></li>
+          <li><b>새내기 수업:</b> 창의학습관(E11) <b>도보 8~10분</b></li>
+          <li><b>EE 전공동(E3-2):</b> 도보 15~18분 / <b>자전거 5분</b></li>
+          <li><b>장점:</b> 1학년 새내기 생활·식사·동기 모임의 중심지.</li>
+        </ul>
+      </div>
+      <div class="plan-card">
+        <h4>🛏️ 서측 (희망 W4-4 · 미르 W6)</h4>
+        <ul>
+          <li><b>학생식당:</b> 서측 학생회관(W2) 인접</li>
+          <li><b>창의학습관(E11) / EE동(E3-2):</b> 도보 15~22분 / <b>자전거 5~7분</b></li>
+          <li><b>장점:</b> <b>개별 화장실·샤워실</b> 갖춘 최상급 주거 쾌적도. 2학년 이후 자전거 1대 장만하면 완벽!</li>
+        </ul>
+      </div>
+      <div class="plan-card">
+        <h4>🔬 동측 (세종관 E8)</h4>
+        <ul>
+          <li><b>EE 전공동(E3-2):</b> <b>도보 5~7분</b> (최단 거리)</li>
+          <li><b>장점:</b> 3~4학년 전공 실험·URP 연구실·대학원 진학 시 최고의 '랩세권' 입지.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="map-box">
+      <img src="kaist-campus-map.png" alt="KAIST 대전 본원 캠퍼스맵 — 북측(N14~N21), 서측(W4~W6), 동측(E8) 생활관 및 E11 창의학습관, E3-2 정보전자공학동 위치">
+      <div class="map-caption"><b>KAIST 대전 본원 공식 캠퍼스맵</b> (등록안내문 [붙임1]) · 북측(N14 사랑관, N16 소망관, N17~21 성실·진리·아름·신뢰·지혜관) / 서측(W4-3 다솜, W4-4 희망, W6 미르·나래) / 동측(E8 세종관, E11 창의학습관, E3-2 정보전자공학동)</div>
+    </div>
+  </div>
+
+  <!-- 3. 배정 구조 · 생활 규정 · 입사 준비물 -->
+  <div class="dorm-card">
+    <h3>3. 입소 가능성 · 학년별 이동 · 생활 규정 &amp; 입사 주의사항</h3>
+    <div class="two-col-grid">
+      <div class="plan-card">
+        <h4>📊 배정 우선순위 &amp; 학년별 거주 로드맵</h4>
+        <ul>
+          <li><b>입소 우선순위:</b> ① <b>정규 8학기 이내 학사과정(1순위)</b> → ② 연차 내 대학원생(2순위) → ③ 건강진단서 미제출자(3순위) → ④ 8학기 초과 연차초과자(4순위).</li>
+          <li><b>1학년(새내기):</b> 남학생은 대부분 <b>사랑관(N14)·소망관(N16) 3인실</b> 배정. 프락터·새내기반 동기들과 함께 적응하는 시기.</li>
+          <li><b>2~4학년 이동:</b> 매 학기 KDS 신청 시 <b>성실·진리·신뢰·지혜(2인실)</b> 또는 <b>희망·미르관(개별욕실 원룸형 2인실/1인실)</b> 지원 가능. 인기 동 추첨에서 떨어져도 잔여 동에 자동 배정되므로 주거 공백 없음.</li>
+          <li><b>룸메이트 매칭:</b> KDS <b>'가상방'</b> 기능으로 뜻이 맞는 친구와 같은 방 신청 가능(미지정 시 임의 배정).</li>
+        </ul>
+      </div>
+      <div class="plan-card">
+        <h4>📌 생활 규정 · 방학 거주 · 입사 필수 체크</h4>
+        <ul>
+          <li><b>통금 없음 / 강력 벌점 주의:</b> 24시간 자유 출입이나, <b>이성 출입·관내 흡연·전열기(전기장판·전기밥솥·커피포트 등) 반입</b>은 영구 퇴사 수준의 중대 위반.</li>
+          <li><b>방학 연속 거주:</b> 여름·겨울방학 전 KDS 연장 신청·납부만으로 퇴거 없이 계속 거주 가능.</li>
+          <li><b>건강서류 필수:</b> <b>2026.08.20 이후 촬영한 흉부 X-ray 정상 소견(직인 필수)</b>을 KDS에 업로드·승인받아야 입사 가능.</li>
+          <li><b>입사 시 주의 (등록안내문):</b> ① <b>학부모 포함 외부인 생활관 내부 출입 불가</b>(짐은 건물 앞까지만 운반) · ② 남학생 매트리스 규격 <b>970×2000×220mm</b>에 맞는 침구 준비.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. 서울대 관악사 vs KAIST 생활관 비교 -->
+  <div class="dorm-card">
+    <h3>4. 서울대 관악사 vs KAIST 생활관 주거 조건 한눈에 비교</h3>
+    <p class="sub-desc">서울대와 KAIST 진학 결정을 앞두고 주거·비용·생활 안정성만 따로 비교한 표입니다. (서울대 기숙사 상세 분석은 <a href="snu.html#dorm-guide" style="font-weight:700">snu.html 기숙사 가이드 →</a> 참고)</p>
+    <div class="table-scroll">
+      <table class="dorm-table" style="min-width:680px">
+        <thead>
+          <tr>
+            <th style="width:18%">비교 항목</th>
+            <th style="width:41%">🎓 KAIST 대전 생활관 (KDS)</th>
+            <th style="width:41%">🏛️ 서울대 관악학생생활관 (관악사)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>1학년 입소 가능성</b></td>
+            <td><span class="badge green">사실상 100% 보장</span> (8학기 이내 1순위 · 소득/거리 컷 없음)</td>
+            <td>소득 60 + 거리 40(구미 만점) 선발. <b>2027년 남학생 921~924동 재건축</b>으로 9~10구간(80점)은 최초 불확실·추합 승부.</td>
+          </tr>
+          <tr>
+            <td><b>1학년 남학생 호실</b></td>
+            <td>사랑·소망관 <b>3인 1실</b> (공용 욕실) → 2학년부터 2인실·개별욕실 원룸형 자유 지원</td>
+            <td>일반동(925~926) 2인실 / 919동 6인 3실 / LnL 906동 2인실(전용욕실·필수교과)</td>
+          </tr>
+          <tr>
+            <td><b>월 기숙사비</b></td>
+            <td>북측 <b>월 11.1만 원</b> / 서측 개별욕실 2인실 <b>월 16.6~18.1만 원</b><br>→ <b>국비 학사학자금(월 14.5만)으로 북측 비용 전액 상쇄!</b></td>
+            <td>월 <b>19.2만 ~ 32.3만 원</b> (미배정 시 관악구 원룸 월 45~65만+관리비 또는 구미학숙 월 17만+통학 1시간)</td>
+          </tr>
+          <tr>
+            <td><b>2~4학년 연장</b></td>
+            <td><b>8학기(4년) 자동 1순위 보장</b> (성적 컷 없음 · 방학 연속 거주 자유)</td>
+            <td>매년 재선발(<b>소득 60 + 거리 20 + 성적 20</b>, 평점 2.4+·경쟁률 1.7~1.9:1+)</td>
+          </tr>
+          <tr>
+            <td><b>구미 본가 접근성</b></td>
+            <td>KTX/차량 <b>약 45~60분</b> (주말 귀가·짐 이동 매우 간편)</td>
+            <td>KTX+지하철 <b>약 1시간 40분~2시간+</b></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
 <section class="reference"><h2>등록 서류 & 장학 안내</h2><div class="reference-grid"><div><h3>1월에 입학처로 보낼 서류</h3><ul><li><b>공통:</b> 고교 마지막 학기 성적이 포함된 학교생활기록부 원본.</li><li><b>지원 때 업로드한 경우:</b> 자기소개서 증빙자료 학교장 확인서 원본, 외부 추천 교사 학교장 확인서 원본, 모의평가 성적표.</li><li>자기소개서 증빙자료의 개별 원본(상장·수료증)은 제출 불필요.</li><li>각 장의 원본 확인이 가능해야 하며, 불가피한 사본은 학교장 직인으로 원본대조필 확인.</li><li>봉투 겉면과 서류별 앞장 우측 상단에 전형명·수험번호·성명을 직접 기입.</li></ul><p><b>34141</b> 대전광역시 유성구 대학로 291<br>KAIST 양분순빌딩(E16-1) 102호 입학전형팀</p><p class="note">등기우편 또는 개별 방문 · 평일 09:00~18:00, 점심 12:00~13:00 제외 · 042-350-4810</p></div><div><h3>국비장학생</h3><p>합격증서의 장학구분은 국비장학생입니다. 8학기 등록금과 학기 중 학자금 지원 대상이며, 1학년 등록금은 전액 지원, 2학년부터는 성적 기준에 따라 일부 차등 지원됩니다.</p><p>국가장학금을 신청한 학생에게 학자금 지원구간과 관계없이 학교 학사학자금이 지원됩니다. 안내문 기준 월 145,000원, 학기당 4개월입니다.</p><p class="notice">국가장학금 신청 기간은 첨부 안내문에 명시되어 있지 않습니다. 한국장학재단의 2027년 1학기 공고를 확인하고 가구원 동의까지 완료하세요.</p><p><a href="https://www.kosaf.go.kr/" target="_blank" rel="noopener">한국장학재단 ↗</a> · 장학복지팀 042-350-4712</p><details><summary>다른 신입생 장학제도</summary><p>KPF 총장장학생과 PSS 과학기술대학장 장학생은 별도 선발·장학증서가 필요한 제도입니다. 현재 확정 장학으로 표시하지 않았습니다. 삼성반도체 장학은 반도체시스템공학과 합격자 대상입니다.</p></details></div></div>
 <details><summary>입학 후 수강신청에서 확인할 사항</summary><p>기초필수과목은 대체로 일괄 배정됩니다. 일반화학 I 및 일반화학실험 I는 직접 수강신청해야 합니다. 전체 12학점 이상을 유지하고 배정 과목을 취소하기 전에 변경 절차를 확인하세요. 영어 과목은 입학 후 4학기 내 이수가 필요합니다.</p></details>
 <details><summary>등록포기 안내</summary><p>등록 후 입학을 포기하는 경우 입학정보시스템에서 2027.02.23까지 등록포기서를 제출합니다. 타 대학 등록 시 이중등록 여부를 확인하세요.</p></details>
-<p class="source">출처: 등록안내문(37쪽), 신입생 장학제도 안내(1쪽), 자기소개서 증빙자료 안내(2쪽), 합격증서 (2026.12.20 기준 잔여 일정). 세부 일정은 학내 사정에 따라 변경될 수 있습니다.</p>
+<p class="source">출처: 등록안내문(37쪽), 신입생 장학제도 안내(1쪽), 자기소개서 증빙자료 안내(2쪽), 합격증서, KAIST 생활관(kds.kaist.ac.kr) 공식 배정·생활관비 안내 (2026.12.24 기준). 세부 일정과 기숙사비는 학내 사정에 따라 변경될 수 있으므로 포털·KDS 공지를 함께 확인하세요.</p>
 </section>
 </main><footer>완료 기록은 이 브라우저에 저장됩니다. · 입학전형팀 042-350-4810 · admission@kaist.ac.kr · <a href="index.html" style="font-weight:bold;color:#096878">🏠 메인으로 돌아가기</a></footer>
 <script>
