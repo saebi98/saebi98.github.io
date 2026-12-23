@@ -893,11 +893,11 @@
 <header class="header-shell">
   <div class="header-inner">
     <div class="top-meta">
-      <span class="badge-today">현재 기준일: 2026. 12. 20. (일)</span>
+      <span class="badge-today">현재 기준일: 2026. 12. 24. (목)</span>
       <span style="font-size:13px; color:var(--text-muted);">가족 입시·입학·윈터스쿨 연계 통합 휴가 일정표</span>
     </div>
     <h1>2026.12 ~ 2027.02 가족 휴가 계획 캘린더</h1>
-    <p class="sub-title">2026.12.20 기준 서울대 입학·KAIST·대입 수시·고입·윈터스쿨 잔여 일정을 대조하여 <strong>비어있는 황금 휴가 기간</strong>을 한눈에 파악합니다.</p>
+    <p class="sub-title">2026.12.24 기준 서울대 입학·KAIST·대입 수시·고입·윈터스쿨 잔여 일정을 대조하여 <strong>비어있는 황금 휴가 기간</strong>을 한눈에 파악합니다.</p>
     
     <nav class="nav-tabs" aria-label="메인 이동">
       <a href="index.html">🏠 메인으로 돌아가기</a>
@@ -1050,7 +1050,7 @@ const OFFICIAL_EVENTS = [
   { s: '2026-12-23', e: '2026-12-25', cat: 'kaist', title: 'KAIST 영어능력평가 응시', desc: '선택한 1개 슬롯 대전 창의학습관 E11 304호 응시' },
   { s: '2026-12-24', e: '2026-12-27', cat: 'kaist', title: 'KAIST Bridge Program 신청 (선택)', desc: 'Portal ID 생성 후 온라인 대학물리·화학 과정 신청 (23:59 마감)' },
   { s: '2026-12-24', e: '2026-12-31', cat: 'kaist', title: 'KAIST 학번 확인 & 포털 ID 생성', desc: '12.24 09:00부터 학번 확인 · 인적사항 입력 · Portal ID 생성 (23:59 마감)' },
-  { s: '2026-12-24', e: '2026-12-30', cat: 'univ', title: '수시 충원(추합) 발표 및 등록', desc: '한양대(예비 2번) · 연세대(예비 20번) · UNIST 반도체(예비 B그룹) 12.24~12.30 충원 발표·등록 (univ2027.html)' },
+  { s: '2026-12-24', e: '2026-12-30', cat: 'univ', title: '수시 충원(추합) 발표 및 등록', desc: '한양대(예비 2번) · 연세대(예비 20번) 12.24~12.30 충원 발표·등록 (univ2027.html)' },
   { s: '2026-12-29', e: '2027-02-09', cat: 'univ', title: '⚠️ 서울대 특별시험(영어·수학) 접수', desc: '12.29(화) 10:00 ~ 2.9(화) 23:59 무료 접수 · 첨단융합학부 영어(TEPS)·수학 모두 필수(동일 고사장 선택, snu.html)' },
   { s: '2026-12-30', e: '2026-12-30', cat: 'kaist', title: '영어평가 결과 발표 & 대체성적 마감', desc: 'TOEFL/IELTS 원본 대전 도착 마감 및 영어캠프 대상 여부 확인' },
   { s: '2026-12-30', e: '2027-01-12', cat: 'high', title: '👔 오상고 교복 치수 계측 (스쿨룩스 구미점)', desc: '12.30(수)~1.12(화) 11:00~18:00 (12.31 16시~1.1 휴무) · 동복 307,000원 · 윈터 입소 전날(12.30) 또는 졸업식 외출일(1.6) 방문 권장 (high.html)' },
@@ -1138,7 +1138,7 @@ function isDateInRange(ymd, startYmd, endYmd) {
 
 // Generate Month Data (2026-12 ~ 2027-02)
 const MONTHS_CONFIG = [
-  { year: 2026, month: 12, name: '2026년 12월', badge: '🎉 서·카·포·디·유 5관왕 & 문서등록 & 입소' },
+  { year: 2026, month: 12, name: '2026년 12월', badge: '서울대·KAIST 등록 & 윈터 입소' },
   { year: 2027, month: 1,  name: '2027년 1월', badge: '윈터스쿨(졸업외출) & 서울대 OT신청' },
   { year: 2027, month: 2,  name: '2027년 2월', badge: '설 연휴 & 서울대 등록금·특별시험·기숙사' }
 ];
@@ -1147,7 +1147,7 @@ function renderCalendar() {
   const container = document.getElementById('calendarApp');
   container.innerHTML = '';
 
-  const todayStr = '2026-12-22';
+  const todayStr = '2026-12-24';
 
   MONTHS_CONFIG.forEach(cfg => {
     const monthKey = `${cfg.year}-${String(cfg.month).padStart(2, '0')}`;
