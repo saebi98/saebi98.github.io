@@ -14,6 +14,8 @@
       --line-dark: #cbd5e1;
       --primary: #096878;
       --primary-soft: #e6f4f6;
+      --snu: #0f3b8c;
+      --snu-bg: #e0e7ff;
       --kaist: #0369a1;
       --kaist-bg: #e0f2fe;
       --univ: #7c3aed;
@@ -324,6 +326,42 @@
       border-radius: 50%;
       display: inline-block;
     }
+    .filter-btn.is-disabled {
+      opacity: 0.45;
+      text-decoration: line-through;
+      background: #f1f5f9;
+      color: #64748b;
+    }
+    .kaist-toggle-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1.5px solid #cbd5e1;
+      background: #ffffff;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #334155;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s;
+    }
+    .kaist-toggle-btn:hover {
+      background: #f1f5f9;
+    }
+    .kaist-toggle-btn.kaist-off {
+      background: #fef2f2;
+      border-color: #fca5a5;
+      color: #b91c1c;
+    }
+    .kaist-toggle-btn.kaist-on {
+      background: #e0f2fe;
+      border-color: #7dd3fc;
+      color: #0369a1;
+    }
+    .legend-item.is-disabled {
+      opacity: 0.4;
+      text-decoration: line-through;
+    }
     .tool-actions {
       display: flex;
       gap: 8px;
@@ -592,11 +630,31 @@
       border-bottom-right-radius: 0;
       border-right: 2px dashed rgba(0,0,0,0.25);
     }
+    .event-span-bar.snu {
+      background: #e0e7ff;
+      color: #0f3b8c;
+      border-color: #a5b4fc;
+      font-weight: 700;
+    }
     .event-span-bar.kaist {
       background: #e0f2fe;
       color: #0369a1;
       border-color: #bae6fd;
     }
+    .event-pill {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .event-pill.snu { background: #e0e7ff; color: #0f3b8c; }
+    .event-pill.kaist { background: #e0f2fe; color: #0369a1; }
+    .event-pill.winter { background: #d1fae5; color: #065f46; }
+    .event-pill.univ { background: #f3e8ff; color: #6b21a8; }
+    .event-pill.high { background: #ffedd5; color: #c2410c; }
+    .event-pill.holiday { background: #fee2e2; color: #b91c1c; }
     .event-span-bar.winter {
       background: #d1fae5;
       color: #065f46;
@@ -893,11 +951,11 @@
 <header class="header-shell">
   <div class="header-inner">
     <div class="top-meta">
-      <span class="badge-today">현재 기준일: 2026. 12. 24. (목)</span>
-      <span style="font-size:13px; color:var(--text-muted);">가족 입시·입학·윈터스쿨 연계 통합 휴가 일정표</span>
+      <span class="badge-today">현재 기준일: 2026. 12. 25. (금)</span>
+      <span style="font-size:13px; color:var(--text-muted);">서울대 진학 확정 · 고입 · 윈터스쿨 연계 통합 휴가 일정표</span>
     </div>
     <h1>2026.12 ~ 2027.02 가족 휴가 계획 캘린더</h1>
-    <p class="sub-title">2026.12.24 기준 서울대 입학·KAIST·대입 수시·고입·윈터스쿨 잔여 일정을 대조하여 <strong>비어있는 황금 휴가 기간</strong>을 한눈에 파악합니다.</p>
+    <p class="sub-title">2026.12.25 기준 <strong>서울대 첨단융합학부 진학 확정</strong> 일정과 오상고·윈터스쿨 잔여 일정을 대조합니다. <strong>서울대 전용 필터</strong>와 <strong>KAIST 일정 비활성화 토글</strong>을 지원합니다.</p>
     
     <nav class="nav-tabs" aria-label="메인 이동">
       <a href="index.html">🏠 메인으로 돌아가기</a>
@@ -937,11 +995,11 @@
     <h3>📊 남은 가족 일정 진행 로드맵 (2026.12.20 ~ 2027.02)</h3>
     <div class="timeline-bars">
       <div class="timeline-row">
-        <div class="timeline-label">고3 (서울대/KAIST)</div>
+        <div class="timeline-label">고3 (서울대 확정)</div>
         <div class="timeline-track">
-          <div class="timeline-block" style="width:35%; background:#7c3aed;" title="서울대 문서등록(12.21~23) · 특별시험 접수(12.29~) · KAIST 영어평가">12월: 서울대 문서등록·특별시험접수</div>
-          <div class="timeline-block" style="width:35%; background:#0369a1;" title="서울대 예비대학·OT신청(1.5~7) · KAIST 서류">1월: 서울대 예비대학·OT신청</div>
-          <div class="timeline-block" style="width:30%; background:#096878;" title="서울대 기숙사·등록금(2.10~12)·특별시험(2.13)·수강신청(2.19~24)">2월: 등록금·특별시험·기숙사입주</div>
+          <div class="timeline-block" style="width:35%; background:#0f3b8c;" title="서울대 문서등록 완료 · 특별시험 접수(12.29~)">12월: 서울대 확정·특별시험접수</div>
+          <div class="timeline-block" style="width:35%; background:#1d4ed8;" title="서울대 예비대학(1.4~29) · OT신청(1.5~7) · 병역판정(1.7)">1월: 서울대 예비대학·OT신청</div>
+          <div class="timeline-block" style="width:30%; background:#096878;" title="서울대 기숙사(2.1~11)·등록금(2.10~12)·특별시험(2.13)·수강신청(2.19~24)·KAIST포기(~2.23)">2월: 등록금·특별시험·기숙사입주</div>
         </div>
       </div>
       <div class="timeline-row">
@@ -966,11 +1024,13 @@
 
     <div class="filter-group">
       <button class="filter-btn active" data-filter="all">전체 일정</button>
+      <button class="filter-btn" data-filter="snu"><span class="dot" style="background:var(--snu)"></span>🏛️ 서울대만</button>
       <button class="filter-btn" data-filter="my-vacation"><span class="dot" style="background:#f59e0b"></span>🏖️ 등록한 휴가만</button>
-      <button class="filter-btn" data-filter="kaist"><span class="dot" style="background:var(--kaist)"></span>🎓 KAIST</button>
       <button class="filter-btn" data-filter="winter"><span class="dot" style="background:var(--winter)"></span>❄️ 윈터스쿨</button>
-      <button class="filter-btn" data-filter="univ"><span class="dot" style="background:var(--univ)"></span>🏫 대입/수능</button>
       <button class="filter-btn" data-filter="high"><span class="dot" style="background:var(--high)"></span>🎒 고입전형</button>
+      <button class="filter-btn" data-filter="univ"><span class="dot" style="background:var(--univ)"></span>🏫 기타 대입·병역</button>
+      <button class="filter-btn" data-filter="kaist" id="btnFilterKaist"><span class="dot" style="background:var(--kaist)"></span>🎓 KAIST</button>
+      <button type="button" class="kaist-toggle-btn kaist-off" id="btnToggleKaist" aria-pressed="true" title="KAIST 일정을 캘린더·상세창·ICS 내보내기에서 숨기거나 다시 표시합니다">🚫 KAIST 비활성화됨</button>
     </div>
 
     <div class="tool-actions">
@@ -982,12 +1042,13 @@
   <!-- Legend -->
   <div class="legend-bar">
     <span style="font-weight:700; color:#334155;">범례:</span>
+    <span class="legend-item"><span class="legend-box" style="background:#e0e7ff; border-color:#0f3b8c;"></span> 🏛️ 서울대 공식 일정</span>
     <span class="legend-item"><span class="legend-box" style="background:#fef3c7; border-color:#f59e0b;"></span> 🏖️ 내가 등록한 휴가 일정</span>
     <span class="legend-item"><span class="legend-box" style="background:#fee2e2; border-color:#dc2626;"></span> 🔴 공휴일/연휴</span>
-    <span class="legend-item"><span class="legend-box" style="background:#e0f2fe; border-color:#0369a1;"></span> 🎓 KAIST 공식 일정</span>
     <span class="legend-item"><span class="legend-box" style="background:#d1fae5; border-color:#059669;"></span> ❄️ 윈터스쿨 일정</span>
-    <span class="legend-item"><span class="legend-box" style="background:#f3e8ff; border-color:#7c3aed;"></span> 🏫 대입 수시/수능</span>
-    <span class="legend-item"><span class="legend-box" style="background:#ffedd5; border-color:#fed7aa;"></span> 🎒 고입전형 (비평준화 일반고)</span>
+    <span class="legend-item"><span class="legend-box" style="background:#ffedd5; border-color:#fed7aa;"></span> 🎒 고입전형 (오상고)</span>
+    <span class="legend-item"><span class="legend-box" style="background:#f3e8ff; border-color:#7c3aed;"></span> 🏫 기타 대입·병역</span>
+    <span class="legend-item" id="legendKaist"><span class="legend-box" style="background:#e0f2fe; border-color:#0369a1;"></span> 🎓 KAIST (비활성화 가능)</span>
   </div>
 
   <!-- Calendar Container -->
@@ -1021,10 +1082,10 @@
 
 <footer>
   <div>
-    <strong>가족 휴가 플래너</strong> · KAIST 2027 학교장추천전형 국비장학생 & 강남대성기숙 QUETTA 고1 윈터스쿨 기준
+    <strong>가족 휴가 플래너</strong> · 서울대 첨단융합학부 2027 진학 확정 &amp; 오상고·강남대성기숙 QUETTA 고1 윈터스쿨 기준
   </div>
   <div>
-    일정 메모는 브라우저 로컬 저장소에 안전하게 보관됩니다.
+    일정 메모 및 KAIST 비활성화 설정은 브라우저 로컬 저장소에 보관됩니다.
   </div>
 </footer>
 
@@ -1042,16 +1103,16 @@ const HOLIDAYS = {
 // Master Official Events (2026-12-20 이후 잔여 일정)
 const OFFICIAL_EVENTS = [
   // 12월 (12.20 이후)
-  { s: '2026-12-18', e: '2026-12-28', cat: 'univ', title: '서울대 예비대학 신청 (선택)', desc: '수시 합격자 기초교과(수학·물리·화학·컴퓨팅·영어 등 12과목) 선행학습 신청 (진행 1.4~1.29, snu.html)' },
-  { s: '2026-12-18', e: '2026-12-21', cat: 'kaist', title: 'KAIST 영어평가 신청 (18:00 마감)', desc: '12.18 12:00 ~ 12.21 18:00 응시료 결제 및 시험 시간 선택 (서울대 진학 확정 시 KAIST 등록포기 확인)' },
+  { s: '2026-12-18', e: '2026-12-28', cat: 'snu', title: '서울대 예비대학 신청 (선택)', desc: '수시 합격자 기초교과(수학·물리·화학·컴퓨팅·영어 등 12과목) 선행학습 신청 (진행 1.4~1.29, snu.html)' },
+  { s: '2026-12-18', e: '2026-12-21', cat: 'kaist', title: 'KAIST 영어평가 신청 (18:00 마감)', desc: '12.18 12:00 ~ 12.21 18:00 응시료 결제 및 시험 시간 선택 (서울대 진학 확정으로 KAIST 등록포기 예정)' },
   { s: '2026-12-21', e: '2026-12-21', cat: 'winter', title: '✅ 윈터스쿨 반배치고사 제출 완료', desc: '✅ 2026.12.21(월) 오전 8시 마감 전 영어·수학 반배치고사 답안 제출 완료! (winter.html)' },
   { s: '2026-12-21', e: '2026-12-22', cat: 'high', title: '비평준화 일반고 추가합격 등록', desc: '미등록 결원 발생 시 추가합격자 등록' },
-  { s: '2026-12-21', e: '2026-12-23', cat: 'univ', title: '✅ 서울대 온라인 문서등록 완료 (합격증 ~12.23)', desc: '✅ 서울대 입학본부 온라인 문서등록 완료! (기간: 12.21 09:00 ~ 12.23 16:00 · 합격증 출력·보관은 기한 내 필수 · 이중등록 금지, snu.html)' },
+  { s: '2026-12-21', e: '2026-12-23', cat: 'snu', title: '✅ 서울대 온라인 문서등록 완료', desc: '✅ 서울대 첨단융합학부 온라인 문서등록 완료! 최종 진학 확정 (snu.html)' },
   { s: '2026-12-23', e: '2026-12-25', cat: 'kaist', title: 'KAIST 영어능력평가 응시', desc: '선택한 1개 슬롯 대전 창의학습관 E11 304호 응시' },
   { s: '2026-12-24', e: '2026-12-27', cat: 'kaist', title: 'KAIST Bridge Program 신청 (선택)', desc: 'Portal ID 생성 후 온라인 대학물리·화학 과정 신청 (23:59 마감)' },
   { s: '2026-12-24', e: '2026-12-31', cat: 'kaist', title: 'KAIST 학번 확인 & 포털 ID 생성', desc: '12.24 09:00부터 학번 확인 · 인적사항 입력 · Portal ID 생성 (23:59 마감)' },
-  { s: '2026-12-24', e: '2026-12-30', cat: 'univ', title: '수시 충원(추합) 발표 및 등록', desc: '한양대(예비 2번) · 연세대(예비 20번) 12.24~12.30 충원 발표·등록 (univ2027.html)' },
-  { s: '2026-12-29', e: '2027-02-09', cat: 'univ', title: '⚠️ 서울대 특별시험(영어·수학) 접수', desc: '12.29(화) 10:00 ~ 2.9(화) 23:59 무료 접수 · 첨단융합학부 영어(TEPS)·수학 모두 필수(동일 고사장 선택, snu.html)' },
+  { s: '2026-12-24', e: '2026-12-25', cat: 'univ', title: '🎉 한양 1차 추합 · 연세 2차 추합 (미등록)', desc: '한양대(1차 추합)·연세대(2차 추합) 모두 합격! 미등록하고 서울대 첨단융합학부로 최종 진학 확정 (univ2027.html)' },
+  { s: '2026-12-29', e: '2027-02-09', cat: 'snu', title: '⚠️ 서울대 특별시험(영어·수학) 접수', desc: '12.29(화) 10:00 ~ 2.9(화) 23:59 무료 접수 · 첨단융합학부 영어(TEPS)·수학 모두 필수(동일 고사장 선택, snu.html)' },
   { s: '2026-12-30', e: '2026-12-30', cat: 'kaist', title: '영어평가 결과 발표 & 대체성적 마감', desc: 'TOEFL/IELTS 원본 대전 도착 마감 및 영어캠프 대상 여부 확인' },
   { s: '2026-12-30', e: '2027-01-12', cat: 'high', title: '👔 오상고 교복 치수 계측 (스쿨룩스 구미점)', desc: '12.30(수)~1.12(화) 11:00~18:00 (12.31 16시~1.1 휴무) · 동복 307,000원 · 윈터 입소 전날(12.30) 또는 졸업식 외출일(1.6) 방문 권장 (high.html)' },
   { s: '2026-12-30', e: '2026-12-30', cat: 'winter', title: '윈터스쿨 짐 챙기기 & 서류 최종 확인', desc: '✅ 흉부 X-ray 촬영·예방접종증명서 출력 완료 — 입소일 지참 서류·침구·의류 최종 확인 (택배 발송 시 4~5일 전 확인)' },
@@ -1061,53 +1122,91 @@ const OFFICIAL_EVENTS = [
   // 1월
   { s: '2027-01-04', e: '2027-01-04', cat: 'high', title: '고입 후기 추가모집 공고', desc: '결원 발생 고등학교 추가모집 인원 및 일정 공고' },
   { s: '2027-01-04', e: '2027-01-15', cat: 'high', title: '🚌 오상고 통학버스·기숙사 신청', desc: '통학버스 네이버 폼(https://m.site.naver.com/2n9iC) 신청 · 기숙사 행정실(054-471-5037) 개별 신청 (high.html)' },
+  { s: '2027-01-04', e: '2027-01-29', cat: 'snu', title: '서울대 예비대학 수강 (선택 · 4주)', desc: '12월 신청 과목 인트로 특강·온라인 콘텐츠·조교세션 참여 (snu.html)' },
   { s: '2027-01-04', e: '2027-01-06', cat: 'kaist', title: 'KAIST 영어캠프 신청 (해당자)', desc: '12.30 결과 캠프 대상자 판정 시 신청 (캠프 기간 1.10 입사 ~ 1.27)' },
   { s: '2027-01-04', e: '2027-01-17', cat: 'kaist', title: 'KAIST 학생증(ID-CARD) 온라인 신청', desc: '우리WON뱅킹 앱 온라인 신청 (01.04 09:00 ~ 01.17 23:00 마감 · 필수)' },
   { s: '2027-01-05', e: '2027-01-05', cat: 'kaist', title: 'KAIST 최종 제출서류 목록 확인', desc: '합격자 시스템에서 개인별 제출 서류 목록 확인' },
-  { s: '2027-01-05', e: '2027-01-07', cat: 'univ', title: '서울대 새내기대학(OT) 신청 (17:00 마감)', desc: '마이스누 가입 후 SNU 비교과(extra.snu.ac.kr) 신청 · 1차 2.1(월) / 2차 2.4(목) 권장 (snu.html)' },
+  { s: '2027-01-05', e: '2027-01-07', cat: 'snu', title: '서울대 새내기대학(OT) 신청 (17:00 마감)', desc: '마이스누 가입 후 SNU 비교과(extra.snu.ac.kr) 신청 · 1차 2.1(월) / 2차 2.4(목) 권장 (snu.html)' },
   { s: '2027-01-05', e: '2027-01-06', cat: 'winter', title: '🚗 졸업식 외출 (1.5 저녁 픽업 → 1.6 복귀)', desc: '1.5(화) 저녁 이천 기숙학원에서 딸 픽업 → 1.6(수) 옥계동부중학교 졸업식 참석 후 당일 학원 복귀 (사전 외출·외박 신청 필수, winter.html)' },
   { s: '2027-01-06', e: '2027-01-06', cat: 'high', title: '🎓 옥계동부중학교 졸업식', desc: '옥계동부중학교 졸업식 참석 후 당일 윈터스쿨 복귀' },
-  { s: '2027-01-07', e: '2027-01-07', cat: 'univ', title: '🪖 2027 병역판정검사 본인선택 오픈 (10:00)', desc: '2008년생 대상 · 1.7(목) 10:00 선착순 신청 (병무청 누리집/앱) · 검사기간 1.13~12.23 · 대구경북청(대구 동구 안심역 인근) 또는 대학 소재지 지방청 선택 가능' },
+  { s: '2027-01-07', e: '2027-01-07', cat: 'univ', title: '🪖 2027 병역판정검사 본인선택 오픈 (10:00)', desc: '2008년생 대상 · 1.7(목) 10:00 선착순 신청 (병무청 누리집/앱) · 검사기간 1.13~12.23 · 대구경북청(대구 동구 안심역 인근) 또는 서울청 선택 가능' },
   { s: '2027-01-11', e: '2027-01-15', cat: 'kaist', title: 'KAIST 봄학기 수강신청', desc: '일괄배정과목 확인 및 일반화학 I·실험 등 신청 (12학점 이상 유지)' },
   { s: '2027-01-12', e: '2027-01-15', cat: 'kaist', title: '⚠️ KAIST 원본서류 대전 도착 마감', desc: '마지막 학기 성적 포함 학생부 등 01.15 18:00 도착 마감 (등기우편/방문)' },
   { s: '2027-01-14', e: '2027-01-15', cat: 'high', title: '고입 후기 추가모집 원서접수', desc: '결원 고교 추가모집 원서접수' },
   { s: '2027-01-14', e: '2027-01-27', cat: 'kaist', title: 'KAIST 생활관 입사 신청 & 납부', desc: '생활관 거주 희망자 신청·납부 및 흉부 X-ray 제출·승인 확인 (kds.kaist.ac.kr)' },
   { s: '2027-01-21', e: '2027-01-21', cat: 'high', title: '고입 추가모집 합격자 발표', desc: '추가모집 합격자 공고' },
   { s: '2027-01-21', e: '2027-01-22', cat: 'high', title: '고입 추가모집 합격자 등록', desc: '추가모집 최종 등록' },
+  { s: '2027-01-25', e: '2027-02-15', cat: 'snu', title: '서울대 물리·화학 특별시험 접수 (선택)', desc: '고급물리학·고급화학 수강 희망자만 선택 접수(14:00 마감 · 미응시 불이익 없음, snu.html)' },
   { s: '2027-01-27', e: '2027-01-27', cat: 'kaist', title: 'KAIST 건강서류 & 정신건강검사', desc: '흉부 X-ray, 홍역서류 제출 및 온라인 정신건강검사 완료 (18:00 마감)' },
   { s: '2027-01-30', e: '2027-01-30', cat: 'winter', title: '🎉 윈터스쿨 퇴소 및 수료!', desc: '고1 윈터스쿨 4주 과정 무사 수료 및 귀가 (2월 말까지 복습 영상 제공)' },
 
   // 2월
   { s: '2027-02-01', e: '2027-02-01', cat: 'kaist', title: '국가장학금 신청 확인', desc: '한국장학재단 2027-1학기 공고 확인 및 가구원 동의' },
-  { s: '2027-02-01', e: '2027-02-11', cat: 'univ', title: '🏠 서울대 기숙사(관악학생생활관) 신청', desc: '2.1(월) 10:00 ~ 2.11(목) 18:00 마이스누 신청 · 지방(구미) 거리 40점 + 국가장학금 구간 (snu.html)' },
-  { s: '2027-02-01', e: '2027-02-12', cat: 'univ', title: '서울대 새내기대학(OT) 참석 (차수 택1)', desc: '1차 2.1(월) · 2차 2.4(목) · 3차 2.10(수) · 4차 2.12(금) 중 신청 차수 참석 (71동 체육관, snu.html)' },
+  { s: '2027-02-01', e: '2027-02-11', cat: 'snu', title: '🏠 서울대 기숙사(관악학생생활관) 신청', desc: '2.1(월) 10:00 ~ 2.11(목) 18:00 마이스누 신청 · 지방(구미) 거리 40점 + 국가장학금 구간 (snu.html#dorm-guide)' },
+  { s: '2027-02-01', e: '2027-02-12', cat: 'snu', title: '서울대 새내기대학(OT) 참석 (차수 택1)', desc: '1차 2.1(월) · 2차 2.4(목) · 3차 2.10(수) · 4차 2.12(금) 중 신청 차수 참석 (71동 체육관, snu.html)' },
   { s: '2027-02-06', e: '2027-02-09', cat: 'holiday', title: '🧧 2027 설날 4일 연휴', desc: '2/6(토)~2/9(화 대체공휴일) 온 가족 명절 및 황금연휴' },
   { s: '2027-02-10', e: '2027-02-12', cat: 'kaist', title: 'KAIST 새로배움터 참가비 납부', desc: '새터 회비 70,000원 납부 (선택)' },
-  { s: '2027-02-10', e: '2027-02-12', cat: 'univ', title: '⚠️ 서울대 등록금 납부 (16:00 마감)', desc: '2.10(수) 09:00 ~ 2.12(금) 16:00 가상계좌/농협·우리·신한 납부 (분할 불가 · 미납 시 입학포기, snu.html)' },
-  { s: '2027-02-13', e: '2027-02-13', cat: 'univ', title: '⚠️ 서울대 특별시험 [영어·수학] 응시', desc: '영어(TEPS) 14:20~16:45 · 수학 17:10~19:10 · 첨단융합학부 필수 (성적 2.18 발표, snu.html)' },
-  { s: '2027-02-15', e: '2027-02-19', cat: 'univ', title: '서울대 기숙사 발표(2.15 11시) & 등록', desc: '2.15(월) 11:00 발표 · 2.15~2.19 평일 10:00~17:00 등록 (900동 서류접수처, snu.html)' },
-  { s: '2027-02-19', e: '2027-02-24', cat: 'univ', title: '서울대 1학기 신입생 수강신청', desc: '영어(TEPS)·수학 특별시험 결과 기반 1학기 수강신청 (변경기간 3.2~3.8, snu.html)' },
-  { s: '2027-02-19', e: '2027-02-26', cat: 'univ', title: '서울대 업로드 서류 원본 제출 (해당자)', desc: '온라인 업로드 서류 원본 우편/방문 제출 (입학본부 150동 401호, snu.html)' },
+  { s: '2027-02-10', e: '2027-02-12', cat: 'snu', title: '⚠️ 서울대 등록금 납부 (16:00 마감)', desc: '2.10(수) 09:00 ~ 2.12(금) 16:00 가상계좌/농협·우리·신한 납부 (분할 불가 · 미납 시 입학포기, snu.html)' },
+  { s: '2027-02-13', e: '2027-02-13', cat: 'snu', title: '⚠️ 서울대 특별시험 [영어·수학] 응시', desc: '영어(TEPS) 14:20~16:45 · 수학 17:10~19:10 · 첨단융합학부 필수 (성적 2.18 발표, snu.html)' },
+  { s: '2027-02-15', e: '2027-02-19', cat: 'snu', title: '서울대 기숙사 발표(2.15 11시) & 등록', desc: '2.15(월) 11:00 발표 · 2.15~2.19 평일 10:00~17:00 등록 (900동 서류접수처, snu.html)' },
+  { s: '2027-02-19', e: '2027-02-24', cat: 'snu', title: '서울대 1학기 신입생 수강신청', desc: '영어(TEPS)·수학 특별시험 결과 기반 1학기 수강신청 (변경기간 3.2~3.8, snu.html)' },
+  { s: '2027-02-19', e: '2027-02-26', cat: 'snu', title: '서울대 업로드 서류 원본 제출 (해당자)', desc: '온라인 업로드 서류 원본 우편/방문 제출 (입학본부 150동 401호, snu.html)' },
   { s: '2027-02-20', e: '2027-02-23', cat: 'kaist', title: 'KAIST 생활관(기숙사) 입사', desc: '권장 입사 기간. 대전 기숙사 짐 풀기' },
-  { s: '2027-02-22', e: '2027-02-25', cat: 'univ', title: '서울대 신입생 글쓰기 평가 (온라인)', desc: '2.22(월) 또는 2.25(목) 14:00~16:30 중 1회 온라인 응시 (1,800~2,000자, snu.html)' },
+  { s: '2027-02-22', e: '2027-02-25', cat: 'snu', title: '서울대 신입생 글쓰기 평가 (온라인)', desc: '2.22(월) 또는 2.25(목) 14:00~16:30 중 1회 온라인 응시 (1,800~2,000자, snu.html)' },
   { s: '2027-02-22', e: '2027-02-26', cat: 'kaist', title: '의료상조회비 납부 & 학점시험신청', desc: '고지서 납부 및 학점인정시험 신청' },
+  { s: '2027-02-23', e: '2027-02-23', cat: 'univ', title: '⚠️ KAIST 등록포기서 제출 마감 (이중등록 정리)', desc: '서울대 최종 진학 확정 → 2027.02.23 이내 KAIST 입학정보시스템에서 등록포기서 제출 필수 (가급적 빠른 처리 권장)' },
   { s: '2027-02-23', e: '2027-02-23', cat: 'high', title: '🏫 오상고 학반·기숙사 배정 발표', desc: '학반 배정 홈페이지 발표 · 기숙사 배정 10:00 이후 문자 안내 (취소 마감 2.25 16:00, high.html)' },
   { s: '2027-02-24', e: '2027-02-24', cat: 'kaist', title: 'KAIST 2027 입학식 & 신입생 OT', desc: '입학식 및 신입생 오리엔테이션 (대강당 E15)' },
   { s: '2027-02-24', e: '2027-02-26', cat: 'kaist', title: 'KAIST 새로배움터(새터)', desc: '2박 3일 신입생 환영 행사 참여' },
-  { s: '2027-02-25', e: '2027-02-27', cat: 'univ', title: '🏠 서울대 기숙사(관악학생생활관) 입주', desc: '배정 동 조교실 방문 입주 예정 (snu.html)' },
+  { s: '2027-02-25', e: '2027-02-27', cat: 'snu', title: '🏠 서울대 기숙사(관악학생생활관) 입주', desc: '배정 동 조교실 방문 입주 예정 (snu.html)' },
   { s: '2027-02-28', e: '2027-02-28', cat: 'kaist', title: '윤리 및 안전 교육 이수 완료', desc: '개강 전 온라인 강의 및 시험 완료' },
   { s: '2027-03-01', e: '2027-03-01', cat: 'kaist', title: '🌸 2027학년도 봄학기 개강', desc: 'KAIST 1학년 1학기 수업 시작' },
   { s: '2027-03-01', e: '2027-03-01', cat: 'high', title: '🛏️ 오상고 기숙사 입실 (18:30~19:30)', desc: '입실원서 + 건강진단서(결핵·B형간염) 제출 (high.html)' },
-  { s: '2027-03-02', e: '2027-03-03', cat: 'high', title: '🏫 오상고 입학식(3.2) & 신입생 OT', desc: '08:00 등교(교복·교과서 가방 지참) · 11:00 입학식 · 18:30 하교 (high.html)' }
+  { s: '2027-03-02', e: '2027-03-03', cat: 'high', title: '🏫 오상고 입학식(3.2) & 신입생 OT', desc: '08:00 등교(교복·교과서 가방 지참) · 11:00 입학식 · 18:30 하교 (high.html)' },
+  { s: '2027-03-02', e: '2027-03-08', cat: 'snu', title: '🌸 서울대 1학기 개강 & 수강신청 변경', desc: '2027학년도 1학기 개강 및 최종 시간표 확정 (snu.html)' }
 ];
 
-// LocalStorage Key for User Vacation Plans
+// LocalStorage Key for User Vacation Plans & KAIST Toggle
 const USER_PLAN_KEY = 'saebi_vacation_user_plans_v1';
+const HIDE_KAIST_KEY = 'saebi_vacation_hide_kaist_v1';
 let userPlans = [];
 try {
   userPlans = JSON.parse(localStorage.getItem(USER_PLAN_KEY) || '[]');
 } catch (e) {
   userPlans = [];
+}
+let hideKaist = true;
+try {
+  const savedHide = localStorage.getItem(HIDE_KAIST_KEY);
+  if (savedHide !== null) hideKaist = (savedHide === 'true');
+} catch (e) {}
+
+function saveHideKaist() {
+  try {
+    localStorage.setItem(HIDE_KAIST_KEY, String(hideKaist));
+  } catch (e) {}
+}
+
+function getActiveOfficialEvents() {
+  return hideKaist ? OFFICIAL_EVENTS.filter(e => e.cat !== 'kaist') : OFFICIAL_EVENTS;
+}
+
+function syncKaistToggleUI() {
+  const toggleBtn = document.getElementById('btnToggleKaist');
+  const kaistFilterBtn = document.getElementById('btnFilterKaist');
+  const legendKaist = document.getElementById('legendKaist');
+  if (toggleBtn) {
+    toggleBtn.classList.toggle('kaist-off', hideKaist);
+    toggleBtn.classList.toggle('kaist-on', !hideKaist);
+    toggleBtn.setAttribute('aria-pressed', String(hideKaist));
+    toggleBtn.textContent = hideKaist ? '🚫 KAIST 비활성화됨' : '✅ KAIST 활성화됨';
+  }
+  if (kaistFilterBtn) {
+    kaistFilterBtn.classList.toggle('is-disabled', hideKaist);
+  }
+  if (legendKaist) {
+    legendKaist.classList.toggle('is-disabled', hideKaist);
+  }
 }
 
 function saveUserPlans() {
@@ -1138,7 +1237,7 @@ function isDateInRange(ymd, startYmd, endYmd) {
 
 // Generate Month Data (2026-12 ~ 2027-02)
 const MONTHS_CONFIG = [
-  { year: 2026, month: 12, name: '2026년 12월', badge: '서울대·KAIST 등록 & 윈터 입소' },
+  { year: 2026, month: 12, name: '2026년 12월', badge: '서울대 진학 확정 & 윈터 입소' },
   { year: 2027, month: 1,  name: '2027년 1월', badge: '윈터스쿨(졸업외출) & 서울대 OT신청' },
   { year: 2027, month: 2,  name: '2027년 2월', badge: '설 연휴 & 서울대 등록금·특별시험·기숙사' }
 ];
@@ -1147,7 +1246,7 @@ function renderCalendar() {
   const container = document.getElementById('calendarApp');
   container.innerHTML = '';
 
-  const todayStr = '2026-12-24';
+  const todayStr = '2026-12-25';
 
   MONTHS_CONFIG.forEach(cfg => {
     const monthKey = `${cfg.year}-${String(cfg.month).padStart(2, '0')}`;
@@ -1207,10 +1306,11 @@ function renderCalendar() {
       weeks.push(w);
     }
 
-    // Filter candidate events based on active category
+    // Filter candidate events based on active category & KAIST toggle
+    const activeOfficial = getActiveOfficialEvents();
     let candidates = [];
     if (activeCatFilter === 'all') {
-      candidates = [...OFFICIAL_EVENTS];
+      candidates = [...activeOfficial];
       // Append user registered vacations
       userPlans.forEach(up => {
         candidates.push({
@@ -1234,7 +1334,7 @@ function renderCalendar() {
         });
       });
     } else {
-      candidates = OFFICIAL_EVENTS.filter(e => e.cat === activeCatFilter);
+      candidates = activeOfficial.filter(e => e.cat === activeCatFilter);
     }
 
     // Render each week
@@ -1548,7 +1648,7 @@ function openDayModal(ymd) {
 
   // Events list
   const eventsListEl = document.getElementById('modalEventsList');
-  const dayEvents = OFFICIAL_EVENTS.filter(e => isDateInRange(ymd, e.s, e.e));
+  const dayEvents = getActiveOfficialEvents().filter(e => isDateInRange(ymd, e.s, e.e));
 
   if (dayEvents.length === 0) {
     eventsListEl.innerHTML = '<p style="color:var(--text-muted); font-size:13px; margin:4px 0;">등록된 공식 대입/입학 일정이 없는 여유로운 날입니다.</p>';
@@ -1572,7 +1672,7 @@ function openDayModal(ymd) {
 }
 
 function getCatName(cat) {
-  const map = { kaist: 'KAIST', winter: '윈터스쿨', univ: '대입수시', high: '고입전형', holiday: '공휴일/연휴', 'my-vacation': '가족휴가' };
+  const map = { snu: '서울대', kaist: 'KAIST', winter: '윈터스쿨', univ: '기타대입·병역', high: '고입전형', holiday: '공휴일/연휴', 'my-vacation': '가족휴가' };
   return map[cat] || '기타';
 }
 
@@ -1627,12 +1727,35 @@ document.querySelectorAll('.month-tab-btn').forEach(btn => {
 // Controls: Category Filters
 document.querySelectorAll('.filter-btn').forEach(btn => {
   btn.addEventListener('click', () => {
+    const targetFilter = btn.dataset.filter;
+    if (targetFilter === 'kaist' && hideKaist) {
+      hideKaist = false;
+      saveHideKaist();
+      syncKaistToggleUI();
+    }
     document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
-    activeCatFilter = btn.dataset.filter;
+    activeCatFilter = targetFilter;
     renderCalendar();
   });
 });
+
+// Controls: KAIST Disable/Enable Toggle
+const btnToggleKaist = document.getElementById('btnToggleKaist');
+if (btnToggleKaist) {
+  btnToggleKaist.addEventListener('click', () => {
+    hideKaist = !hideKaist;
+    saveHideKaist();
+    if (hideKaist && activeCatFilter === 'kaist') {
+      activeCatFilter = 'all';
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.filter === 'all');
+      });
+    }
+    syncKaistToggleUI();
+    renderCalendar();
+  });
+}
 
 // Print
 document.getElementById('btnPrint').addEventListener('click', () => window.print());
@@ -1654,12 +1777,16 @@ document.getElementById('btnExportIcal').addEventListener('click', () => {
     'CALSCALE:GREGORIAN'
   ];
 
-  // Official Events
-  OFFICIAL_EVENTS.forEach((e, idx) => {
+  // Official Events (respects KAIST disable toggle & active filter if SNU-only)
+  const exportEvents = activeCatFilter === 'snu'
+    ? getActiveOfficialEvents().filter(e => e.cat === 'snu')
+    : getActiveOfficialEvents();
+
+  exportEvents.forEach((e, idx) => {
     lines.push(
       'BEGIN:VEVENT',
       `UID:event-${idx}-${compact(e.s)}@saebi-family`,
-      `DTSTAMP:20261220T000000Z`,
+      `DTSTAMP:20261225T000000Z`,
       `DTSTART;VALUE=DATE:${compact(e.s)}`,
       `DTEND;VALUE=DATE:${nextDay(e.e)}`,
       `SUMMARY:${escapeIcs('[' + getCatName(e.cat) + '] ' + e.title)}`,
@@ -1673,7 +1800,7 @@ document.getElementById('btnExportIcal').addEventListener('click', () => {
     lines.push(
       'BEGIN:VEVENT',
       `UID:${p.id || 'userplan-' + idx}@saebi-family`,
-      `DTSTAMP:20261220T000000Z`,
+      `DTSTAMP:20261225T000000Z`,
       `DTSTART;VALUE=DATE:${compact(p.s)}`,
       `DTEND;VALUE=DATE:${nextDay(p.e || p.s)}`,
       `SUMMARY:${escapeIcs('[가족휴가] ' + p.title)}`,
@@ -1687,12 +1814,13 @@ document.getElementById('btnExportIcal').addEventListener('click', () => {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = '2026-2027-가족휴가-일정표.ics';
+  a.download = activeCatFilter === 'snu' ? '2027-서울대-일정표.ics' : '2026-2027-가족휴가-일정표.ics';
   a.click();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
 
 // Initial Render
+syncKaistToggleUI();
 renderVacationList();
 renderCalendar();
 </script>
