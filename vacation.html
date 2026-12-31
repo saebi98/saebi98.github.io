@@ -611,6 +611,7 @@
     .event-pill.univ { background: #f3e8ff; color: #6b21a8; }
     .event-pill.high { background: #ffedd5; color: #c2410c; }
     .event-pill.holiday { background: #fee2e2; color: #b91c1c; }
+    .event-pill.my-vacation { background: #fef3c7; color: #92400e; }
     .event-span-bar.winter {
       background: #d1fae5;
       color: #065f46;
@@ -981,7 +982,7 @@
     <div class="filter-group">
       <button class="filter-btn active" data-filter="all">전체 일정</button>
       <button class="filter-btn" data-filter="snu"><span class="dot" style="background:var(--snu)"></span>🏛️ 서울대만</button>
-      <button class="filter-btn" data-filter="my-vacation"><span class="dot" style="background:#f59e0b"></span>🏖️ 등록한 휴가만</button>
+      <button class="filter-btn" data-filter="my-vacation"><span class="dot" style="background:#f59e0b"></span>🏖️ 가족 휴가·여행</button>
       <button class="filter-btn" data-filter="winter"><span class="dot" style="background:var(--winter)"></span>❄️ 윈터스쿨</button>
       <button class="filter-btn" data-filter="high"><span class="dot" style="background:var(--high)"></span>🎒 고입전형</button>
       <button class="filter-btn" data-filter="univ"><span class="dot" style="background:var(--univ)"></span>🏫 기타 대입·병역</button>
@@ -997,7 +998,7 @@
   <div class="legend-bar">
     <span style="font-weight:700; color:#334155;">범례:</span>
     <span class="legend-item"><span class="legend-box" style="background:#e0e7ff; border-color:#0f3b8c;"></span> 🏛️ 서울대 공식 일정</span>
-    <span class="legend-item"><span class="legend-box" style="background:#fef3c7; border-color:#f59e0b;"></span> 🏖️ 내가 등록한 휴가 일정</span>
+    <span class="legend-item"><span class="legend-box" style="background:#fef3c7; border-color:#f59e0b;"></span> 🏖️ 가족 휴가·여행 일정</span>
     <span class="legend-item"><span class="legend-box" style="background:#fee2e2; border-color:#dc2626;"></span> 🔴 공휴일/연휴</span>
     <span class="legend-item"><span class="legend-box" style="background:#d1fae5; border-color:#059669;"></span> ❄️ 윈터스쿨 일정</span>
     <span class="legend-item"><span class="legend-box" style="background:#ffedd5; border-color:#fed7aa;"></span> 🎒 고입전형 (오상고)</span>
@@ -1075,6 +1076,7 @@ const OFFICIAL_EVENTS = [
   { s: '2027-01-14', e: '2027-01-15', cat: 'high', title: '고입 후기 추가모집 원서접수', desc: '결원 고교 추가모집 원서접수' },
   { s: '2027-01-21', e: '2027-01-21', cat: 'high', title: '고입 추가모집 합격자 발표', desc: '추가모집 합격자 공고' },
   { s: '2027-01-21', e: '2027-01-22', cat: 'high', title: '고입 추가모집 합격자 등록', desc: '추가모집 최종 등록' },
+  { s: '2027-01-22', e: '2027-01-24', cat: 'my-vacation', title: '⛷️ 하이원 리조트 스키 여행 (2박 3일)', desc: '2027.01.22(금) ~ 01.24(일) 하이원 리조트 가족 스키 여행' },
   { s: '2027-01-25', e: '2027-02-15', cat: 'snu', title: '서울대 물리·화학 특별시험 접수 (선택)', desc: '고급물리학·고급화학 수강 희망자만 선택 접수(14:00 마감 · 미응시 불이익 없음, snu.html)' },
   { s: '2027-01-30', e: '2027-01-30', cat: 'winter', title: '🎉 윈터스쿨 퇴소 및 수료!', desc: '고1 윈터스쿨 4주 과정 무사 수료 및 귀가 (2월 말까지 복습 영상 제공)' },
 
@@ -1137,7 +1139,7 @@ function isDateInRange(ymd, startYmd, endYmd) {
 // Generate Month Data (2026-12 ~ 2027-02)
 const MONTHS_CONFIG = [
   { year: 2026, month: 12, name: '2026년 12월', badge: '서울대 확정·예비대학 신청 & 윈터 입소' },
-  { year: 2027, month: 1,  name: '2027년 1월', badge: '윈터스쿨(졸업외출) & 서울대 예비대학·OT신청' },
+  { year: 2027, month: 1,  name: '2027년 1월', badge: '윈터스쿨 · 서울대 OT신청 · 1.22~24 하이원 스키' },
   { year: 2027, month: 2,  name: '2027년 2월', badge: '설 연휴 & 서울대 등록금·특별시험·기숙사' }
 ];
 
@@ -1222,6 +1224,7 @@ function renderCalendar() {
         });
       });
     } else if (activeCatFilter === 'my-vacation') {
+      candidates = activeOfficial.filter(e => e.cat === 'my-vacation');
       userPlans.forEach(up => {
         candidates.push({
           id: up.id,
@@ -1267,7 +1270,7 @@ function renderCalendar() {
         if (ymd < todayStr) dayCell.classList.add('past');
         if (!isCurrentMonth) dayCell.classList.add('other-month');
 
-        const hasMyVac = userPlans.some(p => isDateInRange(ymd, p.s, p.e || p.s));
+        const hasMyVac = userPlans.some(p => isDateInRange(ymd, p.s, p.e || p.s)) || OFFICIAL_EVENTS.some(e => e.cat === 'my-vacation' && isDateInRange(ymd, e.s, e.e || e.s));
         if (hasMyVac) {
           dayCell.classList.add('has-my-vacation');
         }
@@ -1415,7 +1418,7 @@ function renderCalendar() {
 function getMonthSummaryText(monthKey) {
   const map = {
     '2026-12': '✅ 서울대 문서등록·예비대학 신청·윈터 입소 완료',
-    '2027-01': '1.5~6 졸업식 외출, 1.5~7 서울대 OT신청, 1.4~29 예비대학, 1.30 윈터 퇴소',
+    '2027-01': '1.5~6 졸업식 외출, 1.5~7 서울대 OT신청, 1.22~24 하이원 스키, 1.30 윈터 퇴소',
     '2027-02': '2.1~11 서울대 기숙사, 2.6~9 설 연휴, 2.10~12 등록금, 2.13 특별시험, 2.19~24 수강신청'
   };
   return map[monthKey] || '';
@@ -1527,7 +1530,10 @@ function openDayModal(ymd) {
 
   // Status Box
   const statusBox = document.getElementById('modalStatusBox');
-  const myPlans = userPlans.filter(p => isDateInRange(ymd, p.s, p.e || p.s));
+  const myPlans = [
+    ...OFFICIAL_EVENTS.filter(e => e.cat === 'my-vacation' && isDateInRange(ymd, e.s, e.e || e.s)),
+    ...userPlans.filter(p => isDateInRange(ymd, p.s, p.e || p.s))
+  ];
   const isWinter = isDateInRange(ymd, '2026-12-31', '2027-01-30');
 
   if (myPlans.length > 0) {
