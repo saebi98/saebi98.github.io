@@ -907,11 +907,11 @@
 <header class="header-shell">
   <div class="header-inner">
     <div class="top-meta">
-      <span class="badge-today">현재 기준일: 2026. 12. 28. (월)</span>
-      <span style="font-size:13px; color:var(--text-muted);">서울대 진학 확정 · 오상고 · 윈터스쿨 연계 통합 휴가 일정표</span>
+      <span class="badge-today">현재 기준일: 2027. 01. 01. (금)</span>
+      <span style="font-size:13px; color:var(--text-muted);">서울대 진학 확정 · 오상고 · 윈터스쿨 재원 연계 통합 휴가 일정표</span>
     </div>
     <h1>2026.12 ~ 2027.02 가족 휴가 계획 캘린더</h1>
-    <p class="sub-title">2026.12.28 기준 <strong>서울대 첨단융합학부 진학 확정</strong> 일정(예비대학 신청 완료 · KAIST 등록 취소 완료)과 오상고·윈터스쿨 잔여 일정을 한눈에 대조합니다.</p>
+    <p class="sub-title">2027.01.01 기준 <strong>서울대 첨단융합학부 진학 확정</strong> 일정과 <strong>오상고·윈터스쿨 재원 중 일정(졸업외출·퇴소)</strong>을 한눈에 대조합니다.</p>
     
     <nav class="nav-tabs" aria-label="메인 이동">
       <a href="index.html">🏠 메인으로 돌아가기</a>
@@ -961,8 +961,8 @@
       <div class="timeline-row">
         <div class="timeline-label">고1 (윈터스쿨)</div>
         <div class="timeline-track">
-          <div class="timeline-block" style="width:30%; background:#475569;" title="12월: X-ray, 외부현장학습(12.17), 교재·단체복비">12월: X-ray·현장학습·교재비</div>
-          <div class="timeline-block" style="width:40%; background:#059669;" title="12.31 ~ 1.30: 강남대성 윈터스쿨 재원 (1.5~6 졸업식 외출)">12.31~1.30: 윈터스쿨(1.5~6 졸업외출)</div>
+          <div class="timeline-block" style="width:30%; background:#475569;" title="12.31(목) 윈터스쿨 입소 완료">✅ 12.31 입소 완료</div>
+          <div class="timeline-block" style="width:40%; background:#059669;" title="12.31 ~ 1.30: 강남대성 윈터스쿨 재원 (1.5~6 졸업식 외출)">1.1~1.30: 윈터스쿨 재원(1.5~6 졸업외출)</div>
           <div class="timeline-block" style="width:30%; background:#10b981;" title="1.30 퇴소 및 자유시간">2월: 수료·완전 자유</div>
         </div>
       </div>
@@ -1057,15 +1057,12 @@ const HOLIDAYS = {
 const OFFICIAL_EVENTS = [
   // 12월 (12.20 이후)
   { s: '2026-12-18', e: '2026-12-28', cat: 'snu', title: '✅ 서울대 예비대학 신청 완료', desc: '✅ 2026.12.28 신청 완료! 기초교과 선행학습 프로그램 (수강 기간: 1.4~1.29, snu.html)' },
-  { s: '2026-12-21', e: '2026-12-21', cat: 'winter', title: '✅ 윈터스쿨 반배치고사 제출 완료', desc: '✅ 2026.12.21(월) 오전 8시 마감 전 영어·수학 반배치고사 답안 제출 완료! (winter.html)' },
   { s: '2026-12-21', e: '2026-12-22', cat: 'high', title: '비평준화 일반고 추가합격 등록', desc: '미등록 결원 발생 시 추가합격자 등록' },
   { s: '2026-12-21', e: '2026-12-23', cat: 'snu', title: '✅ 서울대 온라인 문서등록 완료', desc: '✅ 서울대 첨단융합학부 온라인 문서등록 완료! 최종 진학 확정 (KAIST 등록 취소 완료, snu.html)' },
   { s: '2026-12-24', e: '2026-12-25', cat: 'univ', title: '🎉 한양 1차 추합 · 연세 2차 추합 (미등록)', desc: '한양대(1차 추합)·연세대(2차 추합) 모두 합격! 미등록하고 서울대 첨단융합학부로 최종 진학 확정 (univ2027.html)' },
   { s: '2026-12-29', e: '2027-02-09', cat: 'snu', title: '⚠️ 서울대 특별시험(영어·수학) 접수', desc: '12.29(화) 10:00 ~ 2.9(화) 23:59 무료 접수 · 첨단융합학부 영어(TEPS)·수학 모두 필수(동일 고사장 선택, snu.html)' },
-  { s: '2026-12-30', e: '2027-01-12', cat: 'high', title: '👔 오상고 교복 치수 계측 (스쿨룩스 구미점)', desc: '12.30(수)~1.12(화) 11:00~18:00 (12.31 16시~1.1 휴무) · 동복 307,000원 · 윈터 입소 전날(12.30) 또는 졸업식 외출일(1.6) 방문 권장 (high.html)' },
-  { s: '2026-12-30', e: '2026-12-30', cat: 'winter', title: '윈터스쿨 짐 챙기기 & 서류 최종 확인', desc: '✅ 흉부 X-ray 촬영·예방접종증명서 출력 완료 — 입소일 지참 서류·침구·의류 최종 확인 (택배 발송 시 4~5일 전 확인)' },
-  { s: '2026-12-31', e: '2026-12-31', cat: 'winter', title: '❄️ 강남대성 QUETTA 윈터스쿨 입소', desc: '경기도 이천 기숙학원 입소 (결핵검사 확인서 및 개인 준비물 지참)' },
-  { s: '2026-12-31', e: '2027-01-30', cat: 'winter', title: '❄️ 윈터스쿨 기숙 재원 기간', desc: '고1 자녀 4주간 기숙학원 집중수업 (1.5~6 졸업식 외출 외 외출·외박·면회 제한)' },
+  { s: '2026-12-30', e: '2027-01-12', cat: 'high', title: '👔 오상고 교복 치수 계측 (스쿨룩스 구미점)', desc: '12.30(수)~1.12(화) 11:00~18:00 (1.1 휴무) · 동복 307,000원 · 졸업식 외출일(1.6) 방문 권장 (high.html)' },
+  { s: '2026-12-31', e: '2027-01-30', cat: 'winter', title: '❄️ 윈터스쿨 재원 중 (12.31 입소 완료)', desc: '고1 자녀 4주간 기숙학원 집중수업 재원 중 (1.5~6 졸업식 외출 외 외출·외박·면회 제한, winter.html)' },
 
   // 1월
   { s: '2027-01-04', e: '2027-01-04', cat: 'high', title: '고입 후기 추가모집 공고', desc: '결원 발생 고등학교 추가모집 인원 및 일정 공고' },
@@ -1148,7 +1145,7 @@ function renderCalendar() {
   const container = document.getElementById('calendarApp');
   container.innerHTML = '';
 
-  const todayStr = '2026-12-28';
+  const todayStr = '2027-01-01';
 
   MONTHS_CONFIG.forEach(cfg => {
     const monthKey = `${cfg.year}-${String(cfg.month).padStart(2, '0')}`;
@@ -1417,7 +1414,7 @@ function renderCalendar() {
 
 function getMonthSummaryText(monthKey) {
   const map = {
-    '2026-12': '✅ 반배치고사·서울대 문서등록 완료, 12.29 특별시험 접수, 12.31 윈터 입소',
+    '2026-12': '✅ 서울대 문서등록·예비대학 신청·윈터 입소 완료',
     '2027-01': '1.5~6 졸업식 외출, 1.5~7 서울대 OT신청, 1.4~29 예비대학, 1.30 윈터 퇴소',
     '2027-02': '2.1~11 서울대 기숙사, 2.6~9 설 연휴, 2.10~12 등록금, 2.13 특별시험, 2.19~24 수강신청'
   };
